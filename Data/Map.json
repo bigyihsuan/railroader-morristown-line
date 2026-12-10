@@ -6551,7 +6551,7 @@
   },
   "ops": {
     "areas": {
-      "area-main-0-dover": {
+      "area-main-00-dover": {
         "name": "Dover",
         "radius": 1000.0,
         "tagColor": "5f4690",
@@ -6756,7 +6756,7 @@
         },
         "reportStation": "station-dover"
       },
-      "area-main-1-denville": {
+      "area-main-01-denville": {
         "name": "Denville",
         "radius": 500.0,
         "tagColor": "1d6996",
@@ -6772,10 +6772,10 @@
         },
         "reportStation": "station-denville"
       },
-      "area-main-2-mount-tabor": {
+      "area-main-02-mount-tabor": {
         "name": "Mount Tabor",
         "radius": 300.0,
-        "tagColor": "789db2",
+        "tagColor": "1d6996",
         "position":[-630.2236,161.719467,8759.926],
         "industries": {
           "industry-mount-tabor": {
@@ -6788,7 +6788,7 @@
         },
         "reportStation": "station-mount-tabor"
       },
-      "area-main-3-morris-plains": {
+      "area-main-03-morris-plains": {
         "name": "Morris Plains",
         "radius": 1000.0,
         "tagColor": "38a6a5",
@@ -6804,7 +6804,7 @@
         },
         "reportStation": "station-morris-plains"
       },
-      "area-main-4-morristown": {
+      "area-main-04-morristown": {
         "name": "Morristown",
         "radius": 1000.0,
         "tagColor": "0f8554",
@@ -6922,10 +6922,10 @@
         },
         "reportStation": "station-morristown"
       },
-      "area-main-5-convent-station": {
+      "area-main-05-convent-station": {
         "name": "Convent Station",
         "radius": 1000.0,
-        "tagColor": "5ac398",
+        "tagColor": "0f8554",
         "position":[2607.39014,116.315689,-1982.98523],
         "industries": {
           "industry-convent-station": {
@@ -6937,6 +6937,34 @@
           }
         },
         "reportStation": "station-convent-station"
+      },
+      "area-main-06-madison": {
+        "name": "Madison",
+        "radius": 1000.0,
+        "tagColor": "73af48",
+        "position":[4966.44141,76.44424,-4424.67432],
+        "industries": {}
+      },
+      "area-main-07-chatham": {
+        "name": "Chatham",
+        "radius": 1000.0,
+        "tagColor": "73af48",
+        "position":[7548.16162,74.27948,-6314.941],
+        "industries": {}
+      },
+      "area-main-08-summit": {
+        "name": "Summit",
+        "radius": 1000.0,
+        "tagColor": "edad08",
+        "position":[9814.228,117.458649,-8940.162],
+        "industries": {}
+      },
+      "area-main-09-short-hills": {
+        "name": "Short Hills",
+        "radius": 1000.0,
+        "tagColor": "edad08",
+        "position":[12665.7646,64.4689255,-7978.798],
+        "industries": {}
       },
       "area-whippany-0-cedar-knolls": {
         "name": "Cedar Knolls",
@@ -7124,7 +7152,7 @@
       "area-whippany-1": {
         "name": "Whippany",
         "radius": 1000.0,
-        "tagColor": "663333",
+        "tagColor": "663355",
         "position":[5211.74658,60.1435,2915.03955],
         "industries": {
           "industry-channel-lumber": {
@@ -7480,7 +7508,7 @@
       "area-whippany-2-east-hanover": {
         "name": "East Hanover",
         "radius": 1000.0,
-        "tagColor": "663366",
+        "tagColor": "6633aa",
         "position":[9160.506,68.46569,2551.835],
         "industries": {
           "industry-east-hanover": {
@@ -7496,7 +7524,7 @@
       "area-whippany-3-roseland": {
         "name": "Roseland",
         "radius": 1000.0,
-        "tagColor": "663399",
+        "tagColor": "6633ee",
         "position":[12217.4521,63.0690346,2391.6875],
         "industries": {
           "industry-androl": {
