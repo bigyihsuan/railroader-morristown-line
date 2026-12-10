@@ -209,8 +209,8 @@
         "rotation":[0.0,81.86,0.0]
       },
       "Npsax2n8g": {
-        "position":[-49.039,101.38,134.059],
-        "rotation":[-0.1036,175.5142,-0.0946]
+        "position":[-49.193,101.375,136.023],
+        "rotation":[-0.1578,175.5145,-0.0946]
       },
       "Npsax2q62": {
         "position":[-491.321,161.152,9521.242],
@@ -400,8 +400,8 @@
         "rotation":[-1.0894,292.3306,-0.5266]
       },
       "Npsax4m49": {
-        "position":[35.429,93.24,291.498],
-        "rotation":[0.0,89.7112,0.0]
+        "position":[39.25,93.24,291.494],
+        "rotation":[0.0,90.3832,0.0]
       },
       "Npsax4n3a": {
         "position":[97.406,104.346,-67.219],
@@ -1479,8 +1479,8 @@
         "rotation":[0.0,351.01,0.0]
       },
       "Npsaxgtqa": {
-        "position":[-50.172,101.318,148.502],
-        "rotation":[-0.1675,175.5142,-0.0946]
+        "position":[-50.372,101.31,151.05],
+        "rotation":[-0.183,175.514,-0.0946]
       },
       "Npsaxgu70": {
         "position":[97.008,93.24,288.355],
@@ -2086,8 +2086,8 @@
         "rotation":[-0.4901,332.9562,-0.059]
       },
       "Npsaxp2y1": {
-        "position":[49.372,93.24,291.349],
-        "rotation":[0.0,90.8929,0.0]
+        "position":[47.347,93.24,291.382],
+        "rotation":[0.0,90.9728,0.0]
       },
       "Npsaxp6lu": {
         "position":[-51.809,101.35,114.452],
@@ -2429,6 +2429,10 @@
         "position":[-3410.817,169.644,9273.392],
         "rotation":[0.1024,297.4505,0.0124]
       },
+      "Npsaxtq2x": {
+        "position":[-55.102,101.922,200.172],
+        "rotation":[-0.5525,146.7492,0.0898]
+      },
       "Npsaxtv0o": {
         "position":[153.25,93.862,364.185],
         "rotation":[0.2775,210.0659,0.0]
@@ -2576,8 +2580,8 @@
         "rotation":[0.0,64.6923,0.0]
       },
       "Npsaxvk90": {
-        "position":[-58.478,101.896,201.675],
-        "rotation":[-0.5644,155.9393,0.0]
+        "position":[-59.702,101.866,204.416],
+        "rotation":[-0.5644,155.9374,0.0]
       },
       "Npsaxvmbk": {
         "position":[-7646.402,178.489,9864.927],
@@ -2991,6 +2995,7 @@
         "a": "Npsaxxrsh",
         "b": "Npsaxi32y",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsax145m": {
@@ -3078,6 +3083,7 @@
         "a": "Npsaxieut",
         "b": "Npsaxuzjs",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsax1zz2": {
@@ -3459,7 +3465,8 @@
       "Spsax62n9": {
         "a": "Npsaxgtqa",
         "b": "Npsaxvrjw",
-        "groupId": ""
+        "groupId": "",
+        "speedLimit": 15
       },
       "Spsax640u": {
         "a": "Npsax4qo5",
@@ -3556,6 +3563,12 @@
         "b": "Npsax8a04",
         "groupId": ""
       },
+      "Spsax703p": {
+        "a": "Npsaxi4g5",
+        "b": "Npsaxtq2x",
+        "groupId": "",
+        "speedLimit": 15
+      },
       "Spsax73gg": {
         "a": "Npsax78rh",
         "b": "Npsaxeeh2",
@@ -3586,6 +3599,7 @@
         "a": "Npsaxuzjs",
         "b": "Npsax2woi",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsax7iz0": {
@@ -3705,6 +3719,7 @@
         "a": "Npsax5jja",
         "b": "Npsaxl2l0",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsax8p4w": {
@@ -3733,11 +3748,6 @@
         "b": "Npsaxgse0",
         "groupId": "",
         "flags": 2
-      },
-      "Spsax8vkn": {
-        "a": "Npsaxi4g5",
-        "b": "Npsaxdosc",
-        "groupId": ""
       },
       "Spsax96b7": {
         "a": "Npsax4xz7",
@@ -3863,6 +3873,7 @@
         "a": "Npsaxgtqa",
         "b": "Npsax2n8g",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxafjn": {
@@ -4141,7 +4152,9 @@
       "Spsaxcogb": {
         "a": "Npsaxvk90",
         "b": "Npsaxxrsh",
-        "groupId": ""
+        "groupId": "",
+        "speedLimit": 15,
+        "flags": 16
       },
       "Spsaxcqay": {
         "a": "Npsaxh0xq",
@@ -4314,6 +4327,7 @@
         "a": "Npsax2n8g",
         "b": "Npsaxjbm3",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxelch": {
@@ -4527,6 +4541,7 @@
         "a": "Npsaxvqhi",
         "b": "Npsaxru9p",
         "groupId": "",
+        "speedLimit": 25,
         "flags": 2
       },
       "Spsaxgzsa": {
@@ -5077,6 +5092,7 @@
         "a": "Npsaxb1nq",
         "b": "Npsaxt8n6",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxmmgf": {
@@ -5143,7 +5159,8 @@
       "Spsaxn7ux": {
         "a": "Npsaxxrsh",
         "b": "Npsaxt8n6",
-        "groupId": ""
+        "groupId": "",
+        "speedLimit": 15
       },
       "Spsaxn91m": {
         "a": "Npsaxraq4",
@@ -5299,7 +5316,8 @@
       "Spsaxoyu6": {
         "a": "Npsaxp6lu",
         "b": "Npsax2n8g",
-        "groupId": ""
+        "groupId": "",
+        "speedLimit": 15
       },
       "Spsaxp1mq": {
         "a": "Npsaxu0t8",
@@ -5335,6 +5353,7 @@
         "a": "Npsaxi32y",
         "b": "Npsaxgtqa",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxpgqd": {
@@ -5377,7 +5396,8 @@
       "Spsaxpw4u": {
         "a": "Npsaxalqu",
         "b": "Npsaxzqou",
-        "groupId": ""
+        "groupId": "",
+        "speedLimit": 25
       },
       "Spsaxq0ev": {
         "a": "Npsaxpvnc",
@@ -5494,6 +5514,12 @@
         "b": "Npsaxekda",
         "groupId": ""
       },
+      "Spsaxqx5k": {
+        "a": "Npsaxtq2x",
+        "b": "Npsaxdosc",
+        "groupId": "",
+        "speedLimit": 15
+      },
       "Spsaxqx92": {
         "a": "Npsaxgxfl",
         "b": "Npsax6g7j",
@@ -5587,6 +5613,7 @@
         "a": "Npsax1x4k",
         "b": "Npsaxvrjw",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxruvu": {
@@ -6010,6 +6037,7 @@
         "a": "Npsaxjbm3",
         "b": "Npsax2woi",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxw3ys": {
@@ -6125,7 +6153,8 @@
       "Spsaxwzbz": {
         "a": "Npsaxi4g5",
         "b": "Npsaxvk90",
-        "groupId": ""
+        "groupId": "",
+        "speedLimit": 15
       },
       "Spsaxwzid": {
         "a": "Npsaxoct4",
@@ -6259,6 +6288,7 @@
         "a": "Npsax3m0j",
         "b": "Npsaxp6lu",
         "groupId": "",
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxyfkp": {
@@ -6397,7 +6427,8 @@
       "Spsaxzt8j": {
         "a": "Npsaxl2l0",
         "b": "Npsaxi32y",
-        "groupId": ""
+        "groupId": "",
+        "speedLimit": 15
       },
       "Spsaxzvip": {
         "a": "Npsax8elp",
@@ -6683,7 +6714,7 @@
                   "span2",
                   "span3"
                 ],
-                "carTypeFilter": "TM*"
+                "carTypeFilter": "T*"
               },
               "interchangedindustryloader-repair-parts": {
                 "kind": "InterchangedIndustryLoader",
@@ -6815,8 +6846,12 @@
             "usesContract": false,
             "trackSpans": {
               "span-coal-conveyor": [
-                "Spsaxknpw|a|0.9506727",
-                "Spsaxknpw|b|0.8729725"
+                "Spsaxknpw|a|0.5192374",
+                "Spsaxknpw|b|0.6489325"
+              ],
+              "span-diesel": [
+                "Spsaxnfam|a|1.187388",
+                "Spsaxnfam|b|35.16208"
               ],
               "span-shop-1": [
                 "Spsaxgjbk|a|5.841173",
@@ -6828,23 +6863,45 @@
               ],
               "span-shop-3": [
                 "Spsax4gaq|b|0.7960815",
-                "Spsaxaqey|b|21.95837"
+                "Spsaxaqey|b|31.59562"
+              ],
+              "span-shop-4": [
+                "Spsaxbyqa|a|2.538152",
+                "Spsaxly39|b|37.02475"
+              ],
+              "span-shop-5": [
+                "Spsax3co5|a|2.361187",
+                "Spsaxtbdk|b|7.500938"
               ]
             },
             "components": {
-              "industryunloader-whippany-shops-coal-conveyor": {
+              "industryunloader-whippany-shops-coal": {
                 "kind": "IndustryUnloader",
                 "loadId": "rr/coal",
                 "carUnloadRate": 100000.0,
                 "storageConsumptionRate": 0.0,
                 "maxStorage": 10000.0,
-                "orderAwayEmpties": true,
+                "orderAwayEmpties": false,
                 "orderLoads": false,
                 "name": "Whippany Shops Coal Conveyor",
                 "trackSpans": [
                   "span-coal-conveyor"
                 ],
                 "carTypeFilter": "HM,HMA,HT"
+              },
+              "industryunloader-whippany-shops-diesel": {
+                "kind": "IndustryUnloader",
+                "loadId": "rr/diesel-fuel",
+                "carUnloadRate": 8000.0,
+                "storageConsumptionRate": 0.0,
+                "maxStorage": 4000.0,
+                "orderAwayEmpties": false,
+                "orderLoads": false,
+                "name": "Whippany Shops Diesel Stand",
+                "trackSpans": [
+                  "span-diesel"
+                ],
+                "carTypeFilter": "T*"
               },
               "repairtrack-whippany-shops": {
                 "kind": "RepairTrack",
@@ -6854,7 +6911,9 @@
                 "trackSpans": [
                   "span-shop-1",
                   "span-shop-2",
-                  "span-shop-3"
+                  "span-shop-3",
+                  "span-shop-4",
+                  "span-shop-5"
                 ],
                 "carTypeFilter": "*"
               }
@@ -7825,6 +7884,43 @@
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsax27dm"
     },
+    "curvemask": {
+      "kind": "CurveMask",
+      "positionA":[-0.29125905,-0.0110321045,-22.9285164],
+      "rotationA":[0.0,0.0,0.0],
+      "sizeA": 1.0,
+      "positionB":[1.10868168,-0.212913513,69.08258],
+      "rotationB":[0.0,180.0,0.0],
+      "sizeB": 1.0,
+      "radiusNoise": 0.0,
+      "noiseScale": 1.0,
+      "order": 0,
+      "radius": 10.0,
+      "falloff": 0.0,
+      "flattenHeightmap": true,
+      "position":[-51.7792969,101.35,110.248833],
+      "rotation":[0.0,358.4442,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxkkxh"
+    },
+    "diesel-fueling-stand": {
+      "kind": "Builtin",
+      "builtinId": "diesel-fueling-stand",
+      "anchor": {
+        "location": "Spsax23hi|a|39.12402",
+        "offset":[0.0,0.0,0.0],
+        "angle": 180.0,
+        "snapToTerrain": false
+      },
+      "params": {
+        "supply": "industry",
+        "sourceIndustryId": "industryunloader-whippany-shops-diesel"
+      },
+      "position":[33.84297,93.24242,275.832062],
+      "rotation":[0.0031,277.1089,-0.0021],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxkkxh"
+    },
     "prop": {
       "kind": "Prop",
       "identifier": "rr/paperboard-debarking",
@@ -7936,6 +8032,14 @@
       "rotation":[0.0,36.21,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxv1ay"
+    },
+    "prop-22": {
+      "kind": "Prop",
+      "identifier": "rr/freight-house-general",
+      "position":[-63.4237442,101.060158,49.71338],
+      "rotation":[0.0,199.25,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxkkxh"
     },
     "prop-3": {
       "kind": "Prop",
@@ -8122,6 +8226,19 @@
       "rotation":[0.0,36.283,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxv1ay"
+    },
+    "rectanglemask-2": {
+      "kind": "RectangleMask",
+      "sizeX": 40.0,
+      "sizeZ": 70.0,
+      "order": 0,
+      "radius": 2.0,
+      "falloff": 0.0,
+      "flattenHeightmap": true,
+      "position":[-72.06703,101.35,58.4309921],
+      "rotation":[0.0,18.2171,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxkkxh"
     },
     "river-whippany": {
       "kind": "Builtin",

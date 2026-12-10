@@ -1,0 +1,144 @@
+# DL&W Morristown Line (Dover–Hoboken)
+
+This is a map mod modeling the DL&W's main line (present-day NJT Morristown line) from Dover to Hoboken, with the Morristown & Erie's Whippany branch from Morristown to Roseland.
+
+- [DL\&W Morristown Line (Dover–Hoboken)](#dlw-morristown-line-doverhoboken)
+  - [Time Period and Historicity](#time-period-and-historicity)
+  - [The Main Line](#the-main-line)
+    - [Dover](#dover)
+    - [Denville](#denville)
+    - [Mount Tabor](#mount-tabor)
+    - [Morris Plains](#morris-plains)
+    - [Morristown](#morristown)
+    - [Convent](#convent)
+    - [Madison](#madison)
+    - [Chatham](#chatham)
+    - [Summit](#summit)
+    - [Short Hills](#short-hills)
+    - [Maplewood](#maplewood)
+    - [South Orange](#south-orange)
+    - [Mountain Station](#mountain-station)
+    - [Highland Avenue](#highland-avenue)
+    - [Orange](#orange)
+    - [Brick Church](#brick-church)
+    - [East Orange](#east-orange)
+    - [Roseville](#roseville)
+    - [Newark](#newark)
+    - [Hoboken](#hoboken)
+  - [Whippany Branch](#whippany-branch)
+    - [Morristown](#morristown-1)
+    - [Cedar Knolls](#cedar-knolls)
+    - [Whippany](#whippany)
+    - [East Hanover](#east-hanover)
+    - [Roseland](#roseland)
+  - [Sources](#sources)
+
+## Time Period and Historicity
+
+The intended time period is 1950s transition-era DL&W.
+However, it's actually rather hard finding info online about this line for some reason, especially the M&E's Whippany branch.
+Industries included on the map are based on industries that exist now or existed in the past along the line.
+Specific track and building layouts for industries are somewhat hypothetical.
+
+## The Main Line
+
+### Dover
+
+Dover has a fictional interchange to the west, representing the rest of the DL&W's main line.
+
+The yard is based on the schematic in *Will Sheppard, Schematic Track Diagrams of the Erie Lackawanna Railway*.
+
+A turntable is included.
+(TODO) engine service etc
+
+### Denville
+
+The RoW is the present-day one, after the crossing elimination in 1903.
+
+- (TODO) Stub to Boonton branch
+
+### Mount Tabor
+
+### Morris Plains
+
+(for some reason the schematic has a "The Hill" east of this station?)
+
+### Morristown
+
+A small yard and freight house adjacent to the station are sat on top of Lafayette Avenue.
+(Lafayette Ave was built with I-287, and the yard was demolished by then.)
+
+Passenger yard is included.
+
+### Convent
+
+### Madison
+
+### Chatham
+
+### Summit
+
+- (TODO) A stub to the Gladstone branch is here.
+- (TODO) Interchange with the Rahway Valley to the east of the station.
+
+### Short Hills
+
+### Maplewood
+
+### South Orange
+
+- (TODO) Yard west of the station
+
+### Mountain Station
+
+### Highland Avenue
+
+### Orange
+
+- (TODO) MoW yard to the west of the station
+
+### Brick Church
+
+### East Orange
+
+### Roseville
+
+- (TODO) Stub to Montclair Branch
+
+### Newark
+
+- (TODO) Meadowlands yard, interchange from the PRR
+- (TODO) Newark Broad Street Yard
+
+### Hoboken
+
+- (TODO) Interchange from the Erie
+
+## Whippany Branch
+
+### Morristown
+
+The M&E headquarters is now an engine and car service yard, with coal, water, and diesel stands.
+A turntable is included for turning locomotives.
+
+### Cedar Knolls
+
+### Whippany
+
+### East Hanover
+
+### Roseland
+
+## Sources
+
+- Will Sheppard, Schematic Track Diagrams of the Erie Lackawanna Railway (PDF)
+- OpenStreetMap
+- OpenRailwayMap
+- rail.guide
+- historicarials.com
+- <https://jcrhs.org/m&e.html>
+- <https://upload.wikimedia.org/wikipedia/commons/6/67/A_history_of_paper-manufacturing_in_the_United_States%2C_1690-1916_%28IA_historyofpaperma00week_0%29.pdf>
+- <https://en.wikipedia.org/wiki/Morristown_and_Erie_Railway>
+- <https://railroad.net/customers-along-m-e-original-main-t79048.html>
+- <https://www.merail.com/transloading>
+- <https://www.american-rails.com/morristown.html>
