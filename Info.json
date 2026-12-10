@@ -1,0 +1,11 @@
+{
+  "identifier": "bigyihsuan/morristown-line",
+  "name": "DL&W Morristown Line (Dover–Hoboken)",
+  "author": "bigyihsuan",
+  "version": "1.0.0",
+  "dependencies": {
+    "required": [
+      "rr/game >=0.6.0"
+    ]
+  }
+}

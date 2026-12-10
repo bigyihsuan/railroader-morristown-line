@@ -1,0 +1,34 @@
+{
+  "objects": [
+    {
+      "identifier": "bigyihsuan/map-morristown-line",
+      "metadata": {
+        "name": "bigyihsuan/map-morristown-line",
+        "description": "A new item",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "Map",
+        "mapData": "./Map.json",
+        "terrainTileSets": [
+          "bigyihsuan/morristown-line-terrain"
+        ]
+      }
+    },
+    {
+      "identifier": "bigyihsuan/morristown-line-terrain",
+      "metadata": {
+        "name": "DL&W Morristown Line (Dover–Hoboken) Terrain",
+        "description": "Elevation tiles fetched from Mapterhorn.",
+        "tags": [],
+        "credits": ""
+      },
+      "definition": {
+        "kind": "TerrainTileSet",
+        "path": "Terrain",
+        "attribution": "Elevation: Mapterhorn (mapterhorn.com/attribution)"
+      }
+    }
+  ]
+}
