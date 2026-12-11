@@ -3,6 +3,7 @@
 This is a map mod modeling the DL&W's main line (present-day NJT Morristown line) from Dover to Hoboken, with the Morristown & Erie's Whippany branch from Morristown to Roseland.
 
 - [DL\&W Morristown Line (Dover–Hoboken)](#dlw-morristown-line-doverhoboken)
+  - [Mod Dependencies](#mod-dependencies)
   - [Time Period and Historicity](#time-period-and-historicity)
   - [The Main Line](#the-main-line)
     - [Dover](#dover)
@@ -32,6 +33,10 @@ This is a map mod modeling the DL&W's main line (present-day NJT Morristown line
     - [East Hanover](#east-hanover)
     - [Roseland](#roseland)
   - [Sources](#sources)
+
+## Mod Dependencies
+
+- [Standard Catalog Of Load IDs (SCOLD) >= 1.1.1](https://www.nexusmods.com/railroader/mods/434)
 
 ## Time Period and Historicity
 
