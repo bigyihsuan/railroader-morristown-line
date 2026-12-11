@@ -171,6 +171,10 @@
         "position":[-22.636,93.24,303.335],
         "rotation":[0.0,344.25,0.0]
       },
+      "Npsax2a8z": {
+        "position":[-595.32,160.839,9622.362],
+        "rotation":[0.1332,300.0792,-0.0146]
+      },
       "Npsax2acr": {
         "position":[5195.287,60.55,2711.72],
         "rotation":[0.0,267.3287,0.0]
@@ -548,6 +552,10 @@
         "position":[-6339.884,171.337,9644.875],
         "rotation":[0.0,59.36,0.0]
       },
+      "Npsax61eh": {
+        "position":[-589.829,160.847,9625.016],
+        "rotation":[0.1308,300.7942,-0.0725]
+      },
       "Npsax62ed": {
         "position":[-6328.96,171.337,9636.142],
         "rotation":[0.0,81.93,0.0]
@@ -768,6 +776,10 @@
       "Npsax8u3b": {
         "position":[1874.329,81.222,1883.777],
         "rotation":[0.0189,216.4255,0.0]
+      },
+      "Npsax8uee": {
+        "position":[-448.909,161.545,9704.057],
+        "rotation":[0.2773,259.5093,-0.0023]
       },
       "Npsax8vto": {
         "position":[229.271,89.846,489.177],
@@ -1215,6 +1227,10 @@
       "Npsaxdvkw": {
         "position":[-1675.179,160.321,9618.304],
         "rotation":[0.2032,263.4944,-0.0496]
+      },
+      "Npsaxdwuh": {
+        "position":[-425.147,161.657,9708.557],
+        "rotation":[0.2505,259.036,-0.002]
       },
       "Npsaxdybc": {
         "position":[3638.815,81.8,3386.565],
@@ -2959,11 +2975,6 @@
         "b": "Npsax54kk",
         "groupId": ""
       },
-      "Spsax02y8": {
-        "a": "Npsax2q62",
-        "b": "Npsaxmypg",
-        "groupId": ""
-      },
       "Spsax036d": {
         "a": "Npsaxcz3g",
         "b": "Npsaxtv0o",
@@ -3399,6 +3410,11 @@
         "b": "Npsaxc9ng",
         "groupId": ""
       },
+      "Spsax4pn5": {
+        "a": "Npsaxph1k",
+        "b": "Npsax2a8z",
+        "groupId": ""
+      },
       "Spsax4qa8": {
         "a": "Npsaxck78",
         "b": "Npsaxvfou",
@@ -3444,6 +3460,11 @@
         "a": "Npsaxthcx",
         "b": "Npsax7md1",
         "groupId": ""
+      },
+      "Spsax5dm6": {
+        "a": "Npsaxdwuh",
+        "b": "Npsax8uee",
+        "flags": 2
       },
       "Spsax5dr5": {
         "a": "Npsax5n9u",
@@ -3532,6 +3553,10 @@
         "a": "Npsax2t38",
         "b": "Npsax9r4e",
         "groupId": ""
+      },
+      "Spsax699i": {
+        "a": "Npsax8uee",
+        "b": "Npsaxm041"
       },
       "Spsax69gk": {
         "a": "Npsaxo966",
@@ -4702,11 +4727,6 @@
         "groupId": "",
         "flags": 16
       },
-      "Spsaxia1e": {
-        "a": "Npsaxph1k",
-        "b": "Npsaxco8q",
-        "groupId": ""
-      },
       "Spsaxia5d": {
         "a": "Npsaxevy1",
         "b": "Npsaxho2f",
@@ -4772,6 +4792,11 @@
       "Spsaxj3z2": {
         "a": "Npsax0ifg",
         "b": "Npsax381m",
+        "groupId": ""
+      },
+      "Spsaxj47w": {
+        "a": "Npsax2a8z",
+        "b": "Npsaxco8q",
         "groupId": ""
       },
       "Spsaxj60q": {
@@ -5124,6 +5149,11 @@
         "b": "Npsax1i7g",
         "groupId": ""
       },
+      "Spsaxmic9": {
+        "a": "Npsax61eh",
+        "b": "Npsaxmypg",
+        "groupId": ""
+      },
       "Spsaxmil4": {
         "a": "Npsax34iq",
         "b": "Npsaxnu38",
@@ -5170,9 +5200,18 @@
         "b": "Npsaxgt2l",
         "groupId": ""
       },
+      "Spsaxmsu9": {
+        "a": "Npsaxfc3b",
+        "b": "Npsaxdwuh"
+      },
       "Spsaxmthv": {
         "a": "Npsaxnu38",
         "b": "Npsaxrzdq",
+        "groupId": ""
+      },
+      "Spsaxmv2m": {
+        "a": "Npsax2q62",
+        "b": "Npsax61eh",
         "groupId": ""
       },
       "Spsaxmw7f": {
@@ -5666,10 +5705,6 @@
         "groupId": "",
         "speedLimit": 15,
         "flags": 16
-      },
-      "Spsaxrtng": {
-        "a": "Npsaxfc3b",
-        "b": "Npsaxm041"
       },
       "Spsaxruvu": {
         "a": "Npsax303u",
@@ -7749,12 +7784,12 @@
           "industry": "industry-denville",
           "trackSpans": {
             "span1": [
-              "Spsaxia1e|b|79.1264",
-              "Spsaxia1e|a|76.81831"
+              "Spsaxmic9|b|82.56863",
+              "Spsaxmic9|a|2.145621"
             ],
             "span2": [
-              "Spsax02y8|b|79.60262",
-              "Spsax02y8|a|77.93076"
+              "Spsaxj47w|b|79.81901",
+              "Spsaxj47w|a|1.969276"
             ]
           },
           "basePopulation": 6000
@@ -7998,6 +8033,105 @@
       "rotation":[0.0,358.4442,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxkkxh"
+    },
+    "den-rt53": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              2.147766,
+              -0.7633209,
+              108.993164
+            ],
+            "rotation": [
+              0.0,
+              -178.778091,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              0.0,
+              0.0,
+              20.0
+            ],
+            "rotation": [
+              0.0,
+              180.0,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              -6.93859863,
+              0.912879348,
+              -318.988281
+            ],
+            "rotation": [
+              -0.154256418,
+              -179.109222,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              -17.0285645,
+              1.22898865,
+              -435.771484
+            ],
+            "rotation": [
+              0.0,
+              190.522827,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              -112.0491,
+              2.93788147,
+              -944.1299
+            ],
+            "rotation": [
+              -0.709642231,
+              190.522827,
+              0.0
+            ]
+          },
+          "zh": {
+            "position": [
+              -120.434296,
+              4.61141968,
+              -987.9619
+            ],
+            "rotation": [
+              -1.56732345,
+              -166.601273,
+              0.0
+            ]
+          },
+          "zn": {
+            "position": [
+              -146.730316,
+              9.576233,
+              -1096.96875
+            ],
+            "rotation": [
+              -2.42501283,
+              193.280579,
+              0.0
+            ]
+          }
+        },
+        "width": 15.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[-437.693451,157.32373,9609.686],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsax454j"
     },
     "diesel-fueling-stand": {
       "kind": "Builtin",
@@ -8747,6 +8881,81 @@
       "rotation":[0.0,0.0,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxprxr"
+    },
+    "road": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              -16.48761,
+              -0.248672485,
+              -7.517578
+            ],
+            "rotation": [
+              0.0,
+              83.31004,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              -1.38946533,
+              -0.293777466,
+              -1.25195313
+            ],
+            "rotation": [
+              0.648765147,
+              40.2517242,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              31.9945679,
+              -0.8786926,
+              14.9736328
+            ],
+            "rotation": [
+              0.0,
+              89.1322861,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              144.281921,
+              -3.72550964,
+              6.211914
+            ],
+            "rotation": [
+              0.0,
+              92.90806,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              158.354218,
+              -3.725998,
+              5.49707031
+            ],
+            "rotation": [
+              0.0,
+              92.90806,
+              0.0
+            ]
+          }
+        },
+        "width": 8.5,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[-589.1412,161.044434,9623.808],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsax454j"
     },
     "road-2": {
       "kind": "Builtin",
