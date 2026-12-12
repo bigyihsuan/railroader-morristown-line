@@ -86,8 +86,8 @@ Passenger yard is included.
 
 ### Summit
 
-- (TODO) A stub to the Gladstone branch is here.
-- (TODO) Interchange with the Rahway Valley to the east of the station.
+- Stub to the Gladstone branch.
+- Interchange with the Rahway Valley.
 
 ### Short Hills
 

@@ -263,8 +263,8 @@
         "flipSwitchStand": true
       },
       "Npsax2eif": {
-        "position":[10150.9961,112.119,-9026.032],
-        "rotation":[-0.0601,106.6216,0.0]
+        "position":[10150.99,112.116,-9026.054],
+        "rotation":[-0.0585,106.6339,0.0]
       },
       "Npsax2ezc": {
         "position":[-51.696,99.539,255.775],
@@ -1703,8 +1703,8 @@
         "flipSwitchStand": true
       },
       "Npsaxfr9t": {
-        "position":[10152.87,112.086,-9019.069],
-        "rotation":[0.0903,108.1517,-0.0098]
+        "position":[10152.7451,112.124,-9018.966],
+        "rotation":[-0.0585,106.6341,0.0]
       },
       "Npsaxfrpu": {
         "position":[3822.097,78.961,3728.099],
@@ -2495,8 +2495,8 @@
         "rotation":[0.0,21.86,0.0]
       },
       "Npsaxnljw": {
-        "position":[9954.16,111.904,-8967.271],
-        "rotation":[0.0601,286.6216,0.0]
+        "position":[9954.166,111.907,-8967.251],
+        "rotation":[0.0585,286.6339,0.0]
       },
       "Npsaxnmll": {
         "position":[13141.6719,73.591,2523.443],
@@ -2658,8 +2658,8 @@
         "rotation":[-0.3914,309.599,-0.1709]
       },
       "Npsaxoyv8": {
-        "position":[9955.502,111.905,-8963.855],
-        "rotation":[0.0443,286.6212,0.0]
+        "position":[9955.499,111.908,-8963.862],
+        "rotation":[0.0585,286.6339,0.0]
       },
       "Npsaxoz2z": {
         "position":[-59.929,99.628,257.478],
@@ -2722,7 +2722,7 @@
         "rotation":[0.0,243.0,0.0]
       },
       "Npsaxptrb": {
-        "position":[9974.276,111.809,-8960.285],
+        "position":[9980.664,111.823,-8962.192],
         "rotation":[0.122,286.6225,0.0001],
         "flipSwitchStand": true
       },
@@ -2994,8 +2994,8 @@
         "rotation":[-0.2433,274.4962,0.0295]
       },
       "Npsaxskz1": {
-        "position":[10019.8564,111.988,-8979.249],
-        "rotation":[-0.0426,106.6203,0.0],
+        "position":[10026.24,111.997,-8981.17],
+        "rotation":[-0.0585,106.6341,0.0],
         "flipSwitchStand": true
       },
       "Npsaxsla4": {
@@ -3428,8 +3428,8 @@
         "rotation":[0.4411,175.4061,0.0]
       },
       "Npsaxxcte": {
-        "position":[10151.6748,112.043,-9022.479],
-        "rotation":[0.059,106.9525,-0.0141]
+        "position":[10151.6768,112.117,-9022.472],
+        "rotation":[-0.0585,106.6339,0.0]
       },
       "Npsaxxd2n": {
         "position":[12607.85,67.683,2431.296],
@@ -8599,7 +8599,7 @@
           "industry-dover-interchange": {
             "name": "Dover Interchange",
             "position":[-7744.8374,178.279572,10066.3906],
-            "usesContract": false,
+            "usesContract": true,
             "trackSpans": {
               "span1": [
                 "Spsax36ig|a|2.497782",
@@ -8894,9 +8894,40 @@
           "industry-hill-city": {
             "name": "Hill City ???",
             "position":[10096.1563,114.252548,-9020.877],
-            "usesContract": false,
+            "usesContract": true,
             "trackSpans": {},
             "components": {}
+          },
+          "interchange-rahway": {
+            "name": "Summit Interchange (Rahway Valley)",
+            "position":[10078.8271,111.831856,-8998.729],
+            "usesContract": true,
+            "trackSpans": {
+              "span-interchange": [
+                "Spsaxuknw|a|0.995483",
+                "Spsaxnkcg|b|75.26009"
+              ],
+              "span-wall": [
+                "Spsaxbprn|b|1.442108",
+                "Spsaxflse|a|32.01637"
+              ],
+              "span-yard": [
+                "Spsaxn758|a|1.239432",
+                "Spsaxvz9b|a|2.510118"
+              ]
+            },
+            "components": {
+              "interchange-rahway": {
+                "kind": "Interchange",
+                "name": "Summit Interchange",
+                "trackSpans": [
+                  "span-wall",
+                  "span-interchange",
+                  "span-yard"
+                ],
+                "carTypeFilter": "*"
+              }
+            }
           }
         }
       },
