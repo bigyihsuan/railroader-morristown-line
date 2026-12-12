@@ -32,6 +32,7 @@ This is a map mod modeling the DL&W's main line (present-day NJT Morristown line
     - [Whippany](#whippany)
     - [East Hanover](#east-hanover)
     - [Roseland](#roseland)
+  - [Milestones](#milestones)
   - [Sources](#sources)
 
 ## Mod Dependencies
@@ -134,6 +135,17 @@ A turntable is included for turning locomotives.
 
 ### Roseland
 
+## Milestones
+
+(TODO when the devs implement milestones)
+
+1. 1836: Newark + Meadowlands to Orange
+1. 1838: Newark to Morristown
+1. 1848: Morristown to Dover
+1. 1877: North Bergen Tunnel
+1. 1885: Hoboken Terminal
+1. 1910: South Bergen Tunnel
+
 ## Sources
 
 - Will Sheppard, Schematic Track Diagrams of the Erie Lackawanna Railway (PDF)
@@ -147,3 +159,6 @@ A turntable is included for turning locomotives.
 - <https://railroad.net/customers-along-m-e-original-main-t79048.html>
 - <https://www.merail.com/transloading>
 - <https://www.american-rails.com/morristown.html>
+- <https://en.wikipedia.org/wiki/Morris_and_Essex_Railroad>
+- <https://en.wikipedia.org/wiki/Bergen_Tunnels>
+- <https://en.wikipedia.org/wiki/Hoboken_Terminal>

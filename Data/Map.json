@@ -1,6 +1,19 @@
 {
   "graph": {
-    "groups": {},
+    "groups": {
+      "Boonton Branch": {
+        "enabled": true,
+        "available": true
+      },
+      "Dover-Morristown": {
+        "enabled": true,
+        "available": false
+      },
+      "West of Dover": {
+        "enabled": true,
+        "available": true
+      }
+    },
     "nodes": {
       "Npsax00pa": {
         "position":[-7639.497,178.461,9851.473],
@@ -20,7 +33,7 @@
         "flipSwitchStand": true
       },
       "Npsax04lw": {
-        "position":[-7835.619,180.888,10368.4863],
+        "position":[-7840.154,181.216,10397.082],
         "rotation":[0.6499,170.9893,0.0]
       },
       "Npsax06n9": {
@@ -71,10 +84,6 @@
       "Npsax0vei": {
         "position":[-28.306,93.24,277.492],
         "rotation":[0.0,220.5,0.0]
-      },
-      "Npsax0w47": {
-        "position":[-7719.178,178.793,9966.043],
-        "rotation":[0.0,146.7259,0.0001]
       },
       "Npsax0xeb": {
         "position":[7540.069,74.19,-7674.25],
@@ -146,8 +155,8 @@
         "rotation":[0.1046,286.5993,0.0002]
       },
       "Npsax1dm4": {
-        "position":[-6187.968,170.947,9681.165],
-        "rotation":[0.1519,237.1107,-0.0308]
+        "position":[-6170.312,170.949,9690.033],
+        "rotation":[0.1533,240.4991,-0.0299]
       },
       "Npsax1fkj": {
         "position":[-353.993,96.579,1091.48],
@@ -273,12 +282,12 @@
         "rotation":[0.0,336.86,0.0]
       },
       "Npsax2t38": {
-        "position":[-7816.509,180.263,10315.9531],
-        "rotation":[0.6335,157.2217,-0.1548]
+        "position":[-7817.788,180.359,10324.2539],
+        "rotation":[0.6409,160.334,-0.1202]
       },
       "Npsax2tjt": {
-        "position":[-7696.039,178.748,9944.326],
-        "rotation":[0.0,328.2,-0.0113]
+        "position":[-7695.938,178.748,9945.903],
+        "rotation":[-0.2474,329.5434,0.0]
       },
       "Npsax2upw": {
         "position":[-106.917,100.562,332.599],
@@ -373,6 +382,10 @@
         "position":[4844.249,81.818,-4181.833],
         "rotation":[-0.3923,331.1852,0.0024]
       },
+      "Npsax3jap": {
+        "position":[-7913.5,185.091,10832.09],
+        "rotation":[-0.4963,351.01,0.0]
+      },
       "Npsax3jsd": {
         "position":[-2562.912,164.483,9067.894],
         "rotation":[0.4439,49.5076,0.0]
@@ -442,6 +455,10 @@
       "Npsax4aee": {
         "position":[10374.9668,105.555,-9320.211],
         "rotation":[1.3053,179.8756,0.0]
+      },
+      "Npsax4ecg": {
+        "position":[-7947.363,186.81,10997.8652],
+        "rotation":[-0.2296,339.2022,0.0]
       },
       "Npsax4hm3": {
         "position":[-33.001,93.24,284.827],
@@ -544,8 +561,9 @@
         "rotation":[-0.2959,325.7257,0.0]
       },
       "Npsax55ff": {
-        "position":[-7848.392,181.432,10420.9873],
-        "rotation":[0.5246,170.9001,0.0002]
+        "position":[-7854.88,181.874,10461.7793],
+        "rotation":[-0.5246,350.9001,-0.0002],
+        "flipSwitchStand": true
       },
       "Npsax56dh": {
         "position":[9042.478,105.526,-8710.176],
@@ -556,7 +574,7 @@
         "rotation":[0.0,96.86,0.0]
       },
       "Npsax5arh": {
-        "position":[-6146.236,170.947,9714.952],
+        "position":[-6146.331,170.811,9715.232],
         "rotation":[0.0,251.2326,-0.0147]
       },
       "Npsax5dru": {
@@ -595,10 +613,6 @@
         "position":[174.562,93.137,393.472],
         "rotation":[2.0275,29.1355,0.0],
         "flipSwitchStand": true
-      },
-      "Npsax5owa": {
-        "position":[-6122.685,170.895,9725.756],
-        "rotation":[1.4505,79.5995,0.0]
       },
       "Npsax5q65": {
         "position":[-6320.257,171.337,9595.801],
@@ -914,8 +928,8 @@
         "rotation":[0.0328,124.6439,0.0]
       },
       "Npsax8wtz": {
-        "position":[-7844.059,181.432,10421.6016],
-        "rotation":[-0.5251,350.9919,0.0]
+        "position":[-7850.547,181.874,10462.3936],
+        "rotation":[0.5251,170.9919,0.0]
       },
       "Npsax8yzm": {
         "position":[818.553,89.652,534.739],
@@ -983,7 +997,7 @@
         "rotation":[-0.177,335.7625,0.0]
       },
       "Npsax9r4e": {
-        "position":[-7809.152,180.04,10286.5723],
+        "position":[-7810.527,180.263,10295.2451],
         "rotation":[0.0,350.9893,0.0]
       },
       "Npsax9w7t": {
@@ -1060,6 +1074,10 @@
         "position":[638.656,87.929,572.026],
         "rotation":[-0.0616,265.91,0.0]
       },
+      "Npsaxakh5": {
+        "position":[-7909.101,185.091,10832.5859],
+        "rotation":[-0.4998,351.0058,0.0]
+      },
       "Npsaxalqu": {
         "position":[-84.565,101.266,260.101],
         "rotation":[-0.5644,155.9393,0.0]
@@ -1117,8 +1135,8 @@
         "rotation":[0.0,19.25,0.0]
       },
       "Npsaxb31o": {
-        "position":[-7860.656,181.765,10498.0664],
-        "rotation":[0.0,171.01,0.0]
+        "position":[-7860.656,182.118,10498.0664],
+        "rotation":[-0.5036,351.01,0.0]
       },
       "Npsaxb46q": {
         "position":[-6363.514,171.337,9647.718],
@@ -1415,8 +1433,9 @@
         "rotation":[0.0,126.86,0.0]
       },
       "Npsaxe2hy": {
-        "position":[-7837.467,181.019,10380.1387],
-        "rotation":[-0.6258,350.9899,0.0]
+        "position":[-7842.001,181.347,10408.7344],
+        "rotation":[-0.6258,350.9899,0.0],
+        "flipSwitchStand": true
       },
       "Npsaxe2lb": {
         "position":[-364.671,125.888,4185.527],
@@ -1471,8 +1490,8 @@
         "rotation":[-0.3115,261.8232,0.0]
       },
       "Npsaxem52": {
-        "position":[-6151.314,170.943,9704.867],
-        "rotation":[-0.5939,237.1107,-0.0308]
+        "position":[-6132.321,170.556,9711.528],
+        "rotation":[-0.5925,240.4991,-0.0299]
       },
       "Npsaxem74": {
         "position":[110.33,150.208,7584.561],
@@ -1495,8 +1514,8 @@
         "rotation":[-0.3604,329.8997,0.0058]
       },
       "Npsaxevy1": {
-        "position":[-7664.913,178.477,9891.332],
-        "rotation":[0.0,328.195,-0.0113],
+        "position":[-7659.056,178.467,9882.839],
+        "rotation":[0.0813,330.3326,-0.0062],
         "flipSwitchStand": true
       },
       "Npsaxez7v": {
@@ -1528,16 +1547,16 @@
         "rotation":[0.4857,54.2616,0.0]
       },
       "Npsaxf8hw": {
-        "position":[-7856.257,181.765,10498.7266],
-        "rotation":[-0.0003,171.0058,0.0]
+        "position":[-7856.257,182.119,10498.7266],
+        "rotation":[-0.5038,351.0058,0.0]
       },
       "Npsaxf9eo": {
         "position":[-6499.36,171.582,9643.091],
         "rotation":[0.2206,108.0396,0.1034]
       },
       "Npsaxfaml": {
-        "position":[-6099.063,170.285,9730.092],
-        "rotation":[-1.1868,259.5995,0.0]
+        "position":[-6087.644,170.126,9732.743],
+        "rotation":[-0.414,255.0144,0.0667]
       },
       "Npsaxfc3b": {
         "position":[-391.867,161.791,9715.158],
@@ -1601,7 +1620,7 @@
         "rotation":[0.4296,10.5293,0.0]
       },
       "Npsaxfxfd": {
-        "position":[-7698.64,178.793,9943.04],
+        "position":[-7698.64,178.701,9943.04],
         "rotation":[0.0,324.67,0.0001]
       },
       "Npsaxfxv8": {
@@ -1653,7 +1672,7 @@
         "rotation":[-0.0927,199.6443,-0.0103]
       },
       "Npsaxgbux": {
-        "position":[-7841.722,181.018,10379.3867],
+        "position":[-7846.257,181.346,10407.9824],
         "rotation":[0.6257,170.8791,0.0001]
       },
       "Npsaxgcgi": {
@@ -1685,8 +1704,8 @@
         "rotation":[-0.1843,217.508,0.0]
       },
       "Npsaxgh7k": {
-        "position":[-6132.864,170.814,9716.475],
-        "rotation":[0.0,238.6666,-0.0266]
+        "position":[-6113.218,170.408,9722.024],
+        "rotation":[0.0014,242.055,-0.0256]
       },
       "Npsaxgj7m": {
         "position":[4670.037,63.091,2847.71],
@@ -1818,6 +1837,10 @@
         "position":[2367.999,116.566,-1765.469],
         "rotation":[0.0,312.09,0.0]
       },
+      "Npsaxhg80": {
+        "position":[-7951.566,186.79,10996.48],
+        "rotation":[0.0,339.2064,0.0]
+      },
       "Npsaxhivh": {
         "position":[5221.531,60.42,2929.41],
         "rotation":[0.1783,277.0424,-0.0129]
@@ -1839,8 +1862,8 @@
         "rotation":[0.0,216.86,0.0]
       },
       "Npsaxho2f": {
-        "position":[-7680.351,178.481,9917.521],
-        "rotation":[0.0,328.1965,-0.0113],
+        "position":[-7671.569,178.53,9904.454],
+        "rotation":[0.2912,149.6223,0.003],
         "flipSwitchStand": true
       },
       "Npsaxho44": {
@@ -2041,6 +2064,11 @@
         "position":[-6285.914,171.337,9642.245],
         "rotation":[0.0,81.93,0.0]
       },
+      "Npsaxjjzc": {
+        "position":[-6114.246,170.502,9725.354],
+        "rotation":[-0.9323,253.7328,0.0384],
+        "flipSwitchStand": true
+      },
       "Npsaxjlvj": {
         "position":[-2706.021,166.054,8974.886],
         "rotation":[0.5825,68.9843,0.034]
@@ -2066,8 +2094,8 @@
         "rotation":[0.0,350.9893,0.0]
       },
       "Npsaxk9v4": {
-        "position":[-7829.503,180.634,10346.8994],
-        "rotation":[0.6335,157.2217,-0.1548]
+        "position":[-7832.517,180.848,10365.4658],
+        "rotation":[0.641,160.3319,-0.1202]
       },
       "Npsaxkaos": {
         "position":[3944.68,77.694,3778.765],
@@ -2242,7 +2270,7 @@
         "rotation":[0.0785,273.9029,0.001]
       },
       "Npsaxm5yp": {
-        "position":[-6159.64,170.947,9704.883],
+        "position":[-6131.718,170.506,9714.372],
         "rotation":[-0.0116,71.2303,0.0]
       },
       "Npsaxmbgb": {
@@ -2411,7 +2439,7 @@
         "rotation":[0.0,81.86,0.0]
       },
       "Npsaxoct4": {
-        "position":[-6170.537,170.987,9707.183],
+        "position":[-6170.537,170.931,9707.183],
         "rotation":[0.1941,251.234,-0.0147]
       },
       "Npsaxoexx": {
@@ -3006,10 +3034,6 @@
         "position":[-50.615,101.35,69.019],
         "rotation":[0.0,19.2528,0.0]
       },
-      "Npsaxuzzh": {
-        "position":[-6117.711,170.738,9724.941],
-        "rotation":[0.0362,247.0511,-0.0167]
-      },
       "Npsaxv0x3": {
         "position":[13088.7285,72.476,2583.655],
         "rotation":[0.0,102.1551,0.0]
@@ -3378,12 +3402,12 @@
         "rotation":[0.0,130.11,0.0]
       },
       "Npsaxzkxn": {
-        "position":[-7822.385,180.431,10329.9463],
-        "rotation":[0.6335,157.2217,-0.1548]
+        "position":[-7825.515,180.616,10345.874],
+        "rotation":[0.641,160.3319,-0.1202]
       },
       "Npsaxzl0w": {
-        "position":[-7683.252,178.506,9915.716],
-        "rotation":[0.0,141.6838,0.0039]
+        "position":[-7675.937,178.534,9906.1],
+        "rotation":[0.1122,140.729,0.0091]
       },
       "Npsaxzl1p": {
         "position":[5743.834,66.719,2812.91],
@@ -3451,7 +3475,7 @@
       "Spsax02j4": {
         "a": "Npsaxib4w",
         "b": "Npsax54kk",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax036d": {
         "a": "Npsaxcz3g",
@@ -3470,11 +3494,6 @@
         "groupId": "",
         "flags": 16
       },
-      "Spsax05va": {
-        "a": "Npsaxlefj",
-        "b": "Npsax0w47",
-        "groupId": ""
-      },
       "Spsax063d": {
         "a": "Npsaxgse0",
         "b": "Npsaxalqu",
@@ -3483,7 +3502,7 @@
       "Spsax07kz": {
         "a": "Npsaxg5ld",
         "b": "Npsaxa4ls",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax0g9a": {
         "a": "Npsaxoj8i",
@@ -3495,12 +3514,13 @@
       "Spsax0gjp": {
         "a": "Npsax1alu",
         "b": "Npsaxvh96",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax0msr": {
         "a": "Npsaxnuwk",
         "b": "Npsaxlefj",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsax0p5r": {
         "a": "Npsaxha6j",
@@ -3515,7 +3535,7 @@
       "Spsax0uxt": {
         "a": "Npsaxznmq",
         "b": "Npsaxj46e",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax0vw9": {
         "a": "Npsaxdybc",
@@ -3547,17 +3567,17 @@
       "Spsax15lm": {
         "a": "Npsax3jsd",
         "b": "Npsaxuoea",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax1amf": {
         "a": "Npsax1alu",
         "b": "Npsaxem74",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax1anc": {
         "a": "Npsaxkdh2",
         "b": "Npsaxbkul",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax1c6a": {
         "a": "Npsaxqleg",
@@ -3587,7 +3607,7 @@
       "Spsax1f0n": {
         "a": "Npsax6teb",
         "b": "Npsax7ham",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax1ju6": {
         "a": "Npsaxi64y",
@@ -3605,7 +3625,8 @@
       "Spsax1loq": {
         "a": "Npsaxlboo",
         "b": "Npsaxkybm",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsax1lpa": {
         "a": "Npsaxliqk",
@@ -3615,7 +3636,7 @@
       "Spsax1o18": {
         "a": "Npsaxym8w",
         "b": "Npsaxe2lb",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax1pv5": {
         "a": "Npsax6zjh",
@@ -3643,12 +3664,6 @@
         "b": "Npsaxuzjs",
         "groupId": "",
         "speedLimit": 15,
-        "flags": 16
-      },
-      "Spsax1zz2": {
-        "a": "Npsaxuzzh",
-        "b": "Npsax5arh",
-        "groupId": "",
         "flags": 16
       },
       "Spsax22an": {
@@ -3687,7 +3702,7 @@
       "Spsax2519": {
         "a": "Npsax2upw",
         "b": "Npsaxvqhi",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax27le": {
         "a": "Npsaxiq30",
@@ -3713,7 +3728,7 @@
       "Spsax2bzh": {
         "a": "Npsax6sfe",
         "b": "Npsax5iiz",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax2cy9": {
         "a": "Npsax1w3w",
@@ -3723,12 +3738,14 @@
       "Spsax2f9p": {
         "a": "Npsax04lw",
         "b": "Npsaxk9v4",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsax2g4r": {
         "a": "Npsaxevy1",
         "b": "Npsaxzl0w",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsax2l9h": {
         "a": "Npsaxc9ng",
@@ -3764,7 +3781,7 @@
       "Spsax2trm": {
         "a": "Npsax6mhn",
         "b": "Npsax7t46",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax31kp": {
         "a": "Npsaxsnf6",
@@ -3779,7 +3796,7 @@
       "Spsax320i": {
         "a": "Npsax6e2t",
         "b": "Npsaxn6ce",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "priority": 1
       },
       "Spsax32em": {
@@ -3790,7 +3807,7 @@
       "Spsax32lo": {
         "a": "Npsaxbd3s",
         "b": "Npsaxbms2",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax32nh": {
         "a": "Npsaxct7b",
@@ -3807,7 +3824,8 @@
       "Spsax36ig": {
         "a": "Npsaxzl0w",
         "b": "Npsax9hg9",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsax38b4": {
         "a": "Npsaxoeyu",
@@ -3835,7 +3853,7 @@
       "Spsax3dde": {
         "a": "Npsax0xfc",
         "b": "Npsax1qas",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax3dpx": {
         "a": "Npsaxoykr",
@@ -3857,12 +3875,12 @@
       "Spsax3fof": {
         "a": "Npsaxhyd7",
         "b": "Npsaxn656",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax3iaj": {
         "a": "Npsaxmypg",
         "b": "Npsaxn6ce",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax3isu": {
         "a": "Npsax3z3o",
@@ -3873,7 +3891,7 @@
       "Spsax3j68": {
         "a": "Npsax8wcu",
         "b": "Npsaxlo2v",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax3l02": {
         "a": "Npsaxuymw",
@@ -3889,7 +3907,7 @@
       "Spsax3n3e": {
         "a": "Npsax19h6",
         "b": "Npsax5rj4",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 4
       },
       "Spsax3nge": {
@@ -3906,7 +3924,7 @@
       "Spsax3rut": {
         "a": "Npsaxiph6",
         "b": "Npsaxg8ey",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax3s6c": {
         "a": "Npsax22dq",
@@ -3916,7 +3934,7 @@
       "Spsax3u6a": {
         "a": "Npsax93de",
         "b": "Npsaxclaq",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsax3vjs": {
@@ -3966,7 +3984,7 @@
       "Spsax4oy9": {
         "a": "Npsaxq92x",
         "b": "Npsax4ztp",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax4pln": {
         "a": "Npsaxb10j",
@@ -3976,7 +3994,7 @@
       "Spsax4pn5": {
         "a": "Npsaxph1k",
         "b": "Npsax2a8z",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax4qa8": {
         "a": "Npsaxck78",
@@ -3991,12 +4009,12 @@
       "Spsax4ttt": {
         "a": "Npsaxbkul",
         "b": "Npsax2q62",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax4w2a": {
         "a": "Npsaxrxaf",
         "b": "Npsaxbejn",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax4y2b": {
         "a": "Npsaxw2sz",
@@ -4039,7 +4057,7 @@
       "Spsax5dm6": {
         "a": "Npsaxdwuh",
         "b": "Npsax8uee",
-        "groupId": "",
+        "groupId": "Boonton Branch",
         "flags": 2
       },
       "Spsax5dr5": {
@@ -4056,7 +4074,7 @@
       "Spsax5ejx": {
         "a": "Npsax9msn",
         "b": "Npsaxzmv5",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax5fc0": {
         "a": "Npsaxrcr8",
@@ -4082,7 +4100,7 @@
       "Spsax5oxa": {
         "a": "Npsaxzmv5",
         "b": "Npsaxzc4n",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax5p7l": {
         "a": "Npsaxkaos",
@@ -4092,7 +4110,7 @@
       "Spsax5pnt": {
         "a": "Npsaxzn2b",
         "b": "Npsax6xk9",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax5qzp": {
         "a": "Npsaxll2t",
@@ -4119,12 +4137,12 @@
       "Spsax640u": {
         "a": "Npsax4qo5",
         "b": "Npsax04lw",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsax65xe": {
         "a": "Npsax2qy4",
         "b": "Npsax5312",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax672a": {
         "a": "Npsax9p78",
@@ -4134,12 +4152,13 @@
       "Spsax67pt": {
         "a": "Npsax2t38",
         "b": "Npsax9r4e",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsax699i": {
         "a": "Npsax8uee",
         "b": "Npsaxm041",
-        "groupId": ""
+        "groupId": "Boonton Branch"
       },
       "Spsax69gk": {
         "a": "Npsaxo966",
@@ -4149,12 +4168,12 @@
       "Spsax6b3q": {
         "a": "Npsaxvcce",
         "b": "Npsaxpixn",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax6d08": {
         "a": "Npsaxno7h",
         "b": "Npsaxj6u8",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax6dh4": {
         "a": "Npsaxgse9",
@@ -4174,7 +4193,7 @@
       "Spsax6gdg": {
         "a": "Npsax63wa",
         "b": "Npsax3jsd",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax6gzo": {
         "a": "Npsaxgpws",
@@ -4214,7 +4233,7 @@
       "Spsax6ryk": {
         "a": "Npsaxtozr",
         "b": "Npsax4x6x",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax6tn0": {
         "a": "Npsaxhxul",
@@ -4231,10 +4250,14 @@
         "b": "Npsaxaj5n",
         "groupId": ""
       },
+      "Spsax6xpq": {
+        "a": "Npsaxjjzc",
+        "b": "Npsaxn0s9"
+      },
       "Spsax6zfy": {
         "a": "Npsaxbms2",
         "b": "Npsax8a04",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax703p": {
         "a": "Npsaxi4g5",
@@ -4251,6 +4274,10 @@
         "a": "Npsaxi2l0",
         "b": "Npsaxhwi7",
         "groupId": ""
+      },
+      "Spsax75m3": {
+        "a": "Npsaxfaml",
+        "b": "Npsaxjjzc"
       },
       "Spsax78ji": {
         "a": "Npsaxgh1p",
@@ -4294,12 +4321,13 @@
       "Spsax7iz0": {
         "a": "Npsaxho2f",
         "b": "Npsax2tjt",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsax7kuh": {
         "a": "Npsaxgy0h",
         "b": "Npsax7mce",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax7mis": {
         "a": "Npsaxhjea",
@@ -4316,7 +4344,7 @@
       "Spsax7o3q": {
         "a": "Npsaxx2rw",
         "b": "Npsaxzdw3",
-        "groupId": ""
+        "groupId": "Boonton Branch"
       },
       "Spsax7tk7": {
         "a": "Npsax1fkj",
@@ -4366,7 +4394,7 @@
       "Spsax86y5": {
         "a": "Npsaxgfyf",
         "b": "Npsax0xfc",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax88uy": {
         "a": "Npsax68dn",
@@ -4425,7 +4453,7 @@
       "Spsax8my1": {
         "a": "Npsax4ztp",
         "b": "Npsaxn8fu",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax8o41": {
         "a": "Npsax5jja",
@@ -4437,7 +4465,7 @@
       "Spsax8p4w": {
         "a": "Npsax8a04",
         "b": "Npsaxlmn2",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax8rkm": {
         "a": "Npsaxu4dq",
@@ -4467,6 +4495,11 @@
         "groupId": "",
         "flags": 2
       },
+      "Spsax8zw3": {
+        "a": "Npsaxb31o",
+        "b": "Npsax3jap",
+        "groupId": "West of Dover"
+      },
       "Spsax92ka": {
         "a": "Npsaxf4i1",
         "b": "Npsaxnyhp",
@@ -4480,7 +4513,7 @@
       "Spsax96b7": {
         "a": "Npsax4xz7",
         "b": "Npsaxwsbc",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax96yi": {
         "a": "Npsaxru73",
@@ -4496,7 +4529,7 @@
       "Spsax98h0": {
         "a": "Npsaxhku3",
         "b": "Npsaxco8q",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax98va": {
         "a": "Npsaxn54r",
@@ -4506,7 +4539,7 @@
       "Spsax98yz": {
         "a": "Npsax9msn",
         "b": "Npsaxbc85",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax99jn": {
         "a": "Npsaxgxfl",
@@ -4521,12 +4554,13 @@
       "Spsax9drj": {
         "a": "Npsaxuecf",
         "b": "Npsax36r6",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax9fn5": {
         "a": "Npsaxvmbk",
         "b": "Npsaxevy1",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsax9fyq": {
         "a": "Npsaxjpkv",
@@ -4553,7 +4587,7 @@
       "Spsax9qqh": {
         "a": "Npsaxbuyx",
         "b": "Npsaxx2rw",
-        "groupId": ""
+        "groupId": "Boonton Branch"
       },
       "Spsax9ry6": {
         "a": "Npsaxypat",
@@ -4563,12 +4597,18 @@
       "Spsax9s7v": {
         "a": "Npsax06n9",
         "b": "Npsaxfoka",
-        "groupId": ""
+        "groupId": "West of Dover"
+      },
+      "Spsax9vy0": {
+        "a": "Npsaxlefj",
+        "b": "Npsax9hg9",
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsax9yhs": {
         "a": "Npsax3boi",
         "b": "Npsaxtozr",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxa0c9": {
         "a": "Npsaxi60j",
@@ -4578,7 +4618,7 @@
       "Spsaxa21n": {
         "a": "Npsaxzh1u",
         "b": "Npsaxbrwb",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 4
       },
       "Spsaxa2qi": {
@@ -4590,7 +4630,7 @@
       "Spsaxa2x7": {
         "a": "Npsax7jns",
         "b": "Npsax8k5m",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxa36a": {
         "a": "Npsaxh5ml",
@@ -4612,12 +4652,12 @@
       "Spsaxa9ut": {
         "a": "Npsaxelt4",
         "b": "Npsax4stz",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxaa3j": {
         "a": "Npsax3qlg",
         "b": "Npsaxgt2l",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxaac7": {
         "a": "Npsaxum8m",
@@ -4627,7 +4667,7 @@
       "Spsaxac78": {
         "a": "Npsaxvh96",
         "b": "Npsaxuecf",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxafj7": {
         "a": "Npsaxgtqa",
@@ -4639,18 +4679,19 @@
       "Spsaxafjn": {
         "a": "Npsax14b0",
         "b": "Npsaxzh1u",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 4
       },
       "Spsaxahh5": {
         "a": "Npsax2tjt",
         "b": "Npsaxlboo",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxahms": {
         "a": "Npsaxpmcz",
         "b": "Npsaxn07b",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxakjv": {
         "a": "Npsaxnp0e",
@@ -4668,6 +4709,11 @@
         "b": "Npsax0ktc",
         "groupId": "",
         "flags": 16
+      },
+      "Spsaxanbt": {
+        "a": "Npsax3jap",
+        "b": "Npsaxhg80",
+        "groupId": "West of Dover"
       },
       "Spsaxantk": {
         "a": "Npsaxis0c",
@@ -4696,12 +4742,6 @@
         "a": "Npsax8czl",
         "b": "Npsax2hkq",
         "groupId": ""
-      },
-      "Spsaxatm4": {
-        "a": "Npsaxgh7k",
-        "b": "Npsaxuzzh",
-        "groupId": "",
-        "flags": 16
       },
       "Spsaxavr2": {
         "a": "Npsax02jg",
@@ -4733,7 +4773,7 @@
       "Spsaxb1t6": {
         "a": "Npsaxgqka",
         "b": "Npsaxyafp",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxb4mr": {
         "a": "Npsaxiq1u",
@@ -4749,7 +4789,7 @@
       "Spsaxb7y3": {
         "a": "Npsaxvmbk",
         "b": "Npsaxdqkd",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxbdnz": {
         "a": "Npsaxsh43",
@@ -4776,12 +4816,12 @@
       "Spsaxbknf": {
         "a": "Npsaxdqkd",
         "b": "Npsaxydpe",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxbl2y": {
         "a": "Npsaxno7h",
         "b": "Npsaxqqtr",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "speedLimit": 30
       },
       "Spsaxbnnh": {
@@ -4804,7 +4844,7 @@
       "Spsaxbsit": {
         "a": "Npsax7c96",
         "b": "Npsaxug93",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxbsq2": {
         "a": "Npsaxgml2",
@@ -4820,7 +4860,7 @@
       "Spsaxbv46": {
         "a": "Npsaxlo2v",
         "b": "Npsaxxkjb",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxbva2": {
         "a": "Npsaxyf3a",
@@ -4846,7 +4886,7 @@
       "Spsaxbxi8": {
         "a": "Npsaxrezc",
         "b": "Npsaxwyc7",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 6
       },
       "Spsaxbyqa": {
@@ -4859,7 +4899,7 @@
       "Spsaxc08b": {
         "a": "Npsax5rj4",
         "b": "Npsax14b0",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 4
       },
       "Spsaxc1mx": {
@@ -4871,7 +4911,7 @@
       "Spsaxc3i4": {
         "a": "Npsax6mhn",
         "b": "Npsaxno7h",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxc5rd": {
         "a": "Npsaxy33c",
@@ -4897,7 +4937,7 @@
       "Spsaxcaxd": {
         "a": "Npsaxpjgq",
         "b": "Npsax86zt",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxcc1i": {
         "a": "Npsaxzhpj",
@@ -4915,7 +4955,8 @@
       "Spsaxceb7": {
         "a": "Npsaxk9v4",
         "b": "Npsaxzkxn",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxcibx": {
         "a": "Npsaxr2fd",
@@ -4953,7 +4994,7 @@
       "Spsaxcyft": {
         "a": "Npsax6y6f",
         "b": "Npsax4j8s",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxcywk": {
         "a": "Npsax3mt6",
@@ -4964,7 +5005,7 @@
       "Spsaxcz66": {
         "a": "Npsax3etm",
         "b": "Npsaxn8fu",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxd0j5": {
         "a": "Npsaxstfl",
@@ -4995,7 +5036,7 @@
       "Spsaxd8zi": {
         "a": "Npsax86zt",
         "b": "Npsax8lhf",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxd96r": {
         "a": "Npsaxbej9",
@@ -5006,7 +5047,7 @@
       "Spsaxdb92": {
         "a": "Npsaxwsbc",
         "b": "Npsaxbms2",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxddrj": {
         "a": "Npsax9aal",
@@ -5067,7 +5108,7 @@
       "Spsaxdvqe": {
         "a": "Npsaxnxpx",
         "b": "Npsaxeciv",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxdx89": {
         "a": "Npsaxeita",
@@ -5104,7 +5145,7 @@
       "Spsaxe09y": {
         "a": "Npsaxhjde",
         "b": "Npsaxg6fn",
-        "groupId": ""
+        "groupId": "Boonton Branch"
       },
       "Spsaxe0cy": {
         "a": "Npsaxglae",
@@ -5125,7 +5166,7 @@
       "Spsaxebyu": {
         "a": "Npsaxcxlf",
         "b": "Npsaxcxyv",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxec7q": {
         "a": "Npsaxq8q5",
@@ -5140,7 +5181,7 @@
       "Spsaxeegs": {
         "a": "Npsax4j8s",
         "b": "Npsaxgfyf",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxefhs": {
         "a": "Npsaxa21j",
@@ -5177,7 +5218,7 @@
       "Spsaxejg3": {
         "a": "Npsaxlasf",
         "b": "Npsaxuoea",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxekgn": {
         "a": "Npsax2n8g",
@@ -5211,7 +5252,7 @@
       "Spsaxespm": {
         "a": "Npsaxvqhi",
         "b": "Npsax41q3",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 4
       },
       "Spsaxet67": {
@@ -5228,22 +5269,22 @@
       "Spsaxeu8w": {
         "a": "Npsax7mce",
         "b": "Npsaxlasf",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxeyjg": {
         "a": "Npsaxqqtr",
         "b": "Npsaxxe5x",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxezbk": {
         "a": "Npsaxba4w",
         "b": "Npsaxt0hx",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxf0la": {
         "a": "Npsaxrxaf",
         "b": "Npsaxgajv",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxf2i2": {
@@ -5285,7 +5326,7 @@
       "Spsaxffvz": {
         "a": "Npsax72m6",
         "b": "Npsax9w7t",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxfi81": {
         "a": "Npsaxsh43",
@@ -5295,13 +5336,13 @@
       "Spsaxfjho": {
         "a": "Npsaxyxvv",
         "b": "Npsaxgy0h",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxfk8s": {
         "a": "Npsaxf7mb",
         "b": "Npsax3yxn",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxfndk": {
         "a": "Npsaxgdeh",
@@ -5326,7 +5367,7 @@
       "Spsaxfx6c": {
         "a": "Npsaxapfd",
         "b": "Npsax3iao",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxfyu4": {
         "a": "Npsax7ih9",
@@ -5346,7 +5387,7 @@
       "Spsaxg3eb": {
         "a": "Npsaxhzso",
         "b": "Npsaxzn2b",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxg4hx": {
         "a": "Npsaxoz2z",
@@ -5371,7 +5412,7 @@
       "Spsaxg9wm": {
         "a": "Npsaxopcy",
         "b": "Npsaxg8ey",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxgfo4": {
         "a": "Npsaxdgai",
@@ -5406,7 +5447,7 @@
       "Spsaxgr5g": {
         "a": "Npsaxaoez",
         "b": "Npsaxn4jb",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxguzd": {
         "a": "Npsaxp7pf",
@@ -5425,7 +5466,7 @@
       "Spsaxgw7m": {
         "a": "Npsax75ji",
         "b": "Npsax4xz7",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxgwry": {
         "a": "Npsax4wya",
@@ -5441,7 +5482,7 @@
       "Spsaxgxl2": {
         "a": "Npsaxvqhi",
         "b": "Npsaxru9p",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "speedLimit": 25,
         "flags": 2
       },
@@ -5453,12 +5494,12 @@
       "Spsaxh8vx": {
         "a": "Npsax7t46",
         "b": "Npsaxyxvv",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxhapi": {
         "a": "Npsax3iao",
         "b": "Npsaxph1k",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxhbi8": {
         "a": "Npsaxkblt",
@@ -5483,7 +5524,7 @@
       "Spsaxhg30": {
         "a": "Npsaxgcgi",
         "b": "Npsax72m6",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxhhlg": {
         "a": "Npsaxhm2f",
@@ -5493,7 +5534,7 @@
       "Spsaxhjmt": {
         "a": "Npsaxib4w",
         "b": "Npsaxqbkj",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxhk6u": {
         "a": "Npsax2acr",
@@ -5513,7 +5554,7 @@
       "Spsaxhnbw": {
         "a": "Npsaxalvn",
         "b": "Npsaxlyiw",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxi00z": {
         "a": "Npsax0iaf",
@@ -5530,7 +5571,7 @@
       "Spsaxi28j": {
         "a": "Npsaxxr68",
         "b": "Npsaxe0lu",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxi2es": {
@@ -5554,12 +5595,12 @@
       "Spsaxi5u6": {
         "a": "Npsaxdrej",
         "b": "Npsaxhku3",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxi5ys": {
         "a": "Npsaxaf3m",
         "b": "Npsax41q3",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxi8m5": {
         "a": "Npsaxuutt",
@@ -5570,7 +5611,8 @@
       "Spsaxia5d": {
         "a": "Npsaxevy1",
         "b": "Npsaxho2f",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxicab": {
         "a": "Npsaxwlkf",
@@ -5581,13 +5623,13 @@
       "Spsaxicu2": {
         "a": "Npsaxdosc",
         "b": "Npsaxiezs",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 4
       },
       "Spsaxif5v": {
         "a": "Npsaxkdgl",
         "b": "Npsaxguy2",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxilex": {
         "a": "Npsaxurda",
@@ -5607,12 +5649,16 @@
       "Spsaximsi": {
         "a": "Npsaxe2hy",
         "b": "Npsax8wtz",
-        "groupId": ""
+        "groupId": "West of Dover"
+      },
+      "Spsaxiqpn": {
+        "a": "Npsaxfaml",
+        "b": "Npsaxgh7k"
       },
       "Spsaxit1k": {
         "a": "Npsax7s98",
         "b": "Npsaxru9p",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxitjt": {
         "a": "Npsax0v13",
@@ -5628,7 +5674,7 @@
       "Spsaxivvi": {
         "a": "Npsaxrezc",
         "b": "Npsax7s98",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxj2o8": {
         "a": "Npsax17ow",
@@ -5648,7 +5694,7 @@
       "Spsaxj47w": {
         "a": "Npsax2a8z",
         "b": "Npsaxco8q",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxj4br": {
         "a": "Npsax4aee",
@@ -5658,12 +5704,12 @@
       "Spsaxj60q": {
         "a": "Npsaxzqou",
         "b": "Npsaxdosc",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxj9re": {
         "a": "Npsax8wcu",
         "b": "Npsaxlp9u",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxjcbt": {
         "a": "Npsax484c",
@@ -5707,7 +5753,7 @@
       "Spsaxjipc": {
         "a": "Npsax4stz",
         "b": "Npsaxijxt",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxjj55": {
         "a": "Npsaxyqp7",
@@ -5718,7 +5764,7 @@
       "Spsaxjkmf": {
         "a": "Npsax4sib",
         "b": "Npsax6y6f",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxjlm8": {
         "a": "Npsaxvbvj",
@@ -5739,7 +5785,7 @@
       "Spsaxjx66": {
         "a": "Npsaxe2lb",
         "b": "Npsax4sib",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxk1t7": {
         "a": "Npsaxdhct",
@@ -5759,7 +5805,7 @@
       "Spsaxk3nb": {
         "a": "Npsaxbejn",
         "b": "Npsaxlp9u",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxk3pj": {
         "a": "Npsaxm58b",
@@ -5833,12 +5879,12 @@
       "Spsaxkq9n": {
         "a": "Npsaxijxt",
         "b": "Npsaxzcvb",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxkqiq": {
         "a": "Npsaxzdw3",
         "b": "Npsaxhjde",
-        "groupId": ""
+        "groupId": "Boonton Branch"
       },
       "Spsaxkrs9": {
         "a": "Npsaxipxi",
@@ -5848,7 +5894,7 @@
       "Spsaxksod": {
         "a": "Npsax00pa",
         "b": "Npsax3qlg",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxkto3": {
         "a": "Npsaxyddd",
@@ -5859,7 +5905,7 @@
       "Spsaxkwas": {
         "a": "Npsaxeciv",
         "b": "Npsaxq92x",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxl0t4": {
@@ -5902,7 +5948,7 @@
       "Spsaxl9or": {
         "a": "Npsaxn07b",
         "b": "Npsax2qy4",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxlaml": {
         "a": "Npsaxx5y6",
@@ -5913,7 +5959,7 @@
       "Spsaxlbrr": {
         "a": "Npsax8wtz",
         "b": "Npsaxf8hw",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxlbvu": {
         "a": "Npsaxgk7k",
@@ -5924,22 +5970,22 @@
       "Spsaxlcd8": {
         "a": "Npsaxm041",
         "b": "Npsaxubqd",
-        "groupId": ""
+        "groupId": "Boonton Branch"
       },
       "Spsaxlddj": {
         "a": "Npsaxe0lu",
         "b": "Npsaxzqou",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxldkc": {
         "a": "Npsaxjlvj",
         "b": "Npsaxuh8s",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxleuo": {
         "a": "Npsaxd9y7",
         "b": "Npsaxgajv",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxlf3o": {
         "a": "Npsaxr29h",
@@ -5954,7 +6000,7 @@
       "Spsaxlgd5": {
         "a": "Npsaxj6u8",
         "b": "Npsaxxk77",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxlh6l": {
         "a": "Npsaxoyv8",
@@ -5966,7 +6012,7 @@
       "Spsaxlhxy": {
         "a": "Npsaxu3az",
         "b": "Npsaxj46e",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxlihx": {
         "a": "Npsaxknly",
@@ -6010,7 +6056,7 @@
       "Spsaxlyll": {
         "a": "Npsaxznmq",
         "b": "Npsaxtwtq",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxm84b": {
         "a": "Npsax4x6j",
@@ -6027,12 +6073,13 @@
       "Spsaxmabg": {
         "a": "Npsaxkdh2",
         "b": "Npsax43f8",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxmajn": {
         "a": "Npsaxk9v4",
         "b": "Npsaxnuwk",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxmcq6": {
         "a": "Npsax5arh",
@@ -6059,7 +6106,7 @@
       "Spsaxmic9": {
         "a": "Npsax61eh",
         "b": "Npsaxmypg",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxmil4": {
         "a": "Npsax34iq",
@@ -6081,7 +6128,8 @@
       "Spsaxmmgf": {
         "a": "Npsaxkybm",
         "b": "Npsax9r4e",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxmnso": {
         "a": "Npsaxqw5l",
@@ -6105,12 +6153,12 @@
       "Spsaxms6n": {
         "a": "Npsaxgbux",
         "b": "Npsaxgt2l",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxmsu9": {
         "a": "Npsaxfc3b",
         "b": "Npsaxdwuh",
-        "groupId": ""
+        "groupId": "Boonton Branch"
       },
       "Spsaxmthv": {
         "a": "Npsaxnu38",
@@ -6120,7 +6168,7 @@
       "Spsaxmv2m": {
         "a": "Npsax2q62",
         "b": "Npsax61eh",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxmw7f": {
         "a": "Npsaxwnui",
@@ -6136,13 +6184,13 @@
       "Spsaxmyy3": {
         "a": "Npsaxwyc7",
         "b": "Npsaxydu6",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 4
       },
       "Spsaxmz8s": {
         "a": "Npsaxsbct",
         "b": "Npsaxg9n1",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxmzi5": {
         "a": "Npsaxkflr",
@@ -6193,7 +6241,7 @@
       "Spsaxncst": {
         "a": "Npsax26x3",
         "b": "Npsaxublt",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxndas": {
         "a": "Npsaxq4qw",
@@ -6211,7 +6259,7 @@
       "Spsaxnfi6": {
         "a": "Npsaxtwtq",
         "b": "Npsaxauq6",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxngxf": {
         "a": "Npsaxr3q3",
@@ -6274,7 +6322,7 @@
       "Spsaxnxco": {
         "a": "Npsaxuh8s",
         "b": "Npsaxf7mb",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxo0pe": {
@@ -6311,12 +6359,13 @@
       "Spsaxol28": {
         "a": "Npsax5iiz",
         "b": "Npsax4ijq",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxoobk": {
         "a": "Npsaxdqkd",
         "b": "Npsaxfoka",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxop15": {
         "a": "Npsaxfr9t",
@@ -6379,12 +6428,13 @@
       "Spsaxp27e": {
         "a": "Npsaxk8oz",
         "b": "Npsax54lv",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxp5ap": {
         "a": "Npsaxzmlu",
         "b": "Npsaxbd3s",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxp8dz": {
         "a": "Npsaxlcho",
@@ -6394,7 +6444,7 @@
       "Spsaxpe8n": {
         "a": "Npsaxfoka",
         "b": "Npsax00pa",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxpewe": {
         "a": "Npsaxiq30",
@@ -6417,13 +6467,13 @@
       "Spsaxpgzw": {
         "a": "Npsaxzc4n",
         "b": "Npsax2upw",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxpj8t": {
         "a": "Npsax54kk",
         "b": "Npsaxkdgl",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxpk31": {
         "a": "Npsaxej1t",
@@ -6433,17 +6483,17 @@
       "Spsaxplt8": {
         "a": "Npsaxbc85",
         "b": "Npsaxxvzb",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxpp58": {
         "a": "Npsaxgyrv",
         "b": "Npsaxnxpx",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxpw3y": {
         "a": "Npsaxesi0",
         "b": "Npsax4ijq",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxpw4u": {
         "a": "Npsaxalqu",
@@ -6482,12 +6532,12 @@
       "Spsaxq6j2": {
         "a": "Npsaxxk77",
         "b": "Npsax6e2t",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxq8rm": {
         "a": "Npsaxt0hx",
         "b": "Npsaxpoj6",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxqau2": {
         "a": "Npsax8jst",
@@ -6497,28 +6547,28 @@
       "Spsaxqbp9": {
         "a": "Npsaxmizw",
         "b": "Npsaxpjgq",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxqcaa": {
         "a": "Npsax4x6x",
         "b": "Npsaxd9y7",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxqewx": {
         "a": "Npsaxg9n1",
         "b": "Npsaxvmbk",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxqi8f": {
         "a": "Npsax70js",
         "b": "Npsaxcxlf",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxqj3z": {
         "a": "Npsaxdvkw",
         "b": "Npsaxp8jn",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxqjmq": {
@@ -6530,7 +6580,7 @@
       "Spsaxqjn0": {
         "a": "Npsaxaf3m",
         "b": "Npsax7s98",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "speedLimit": 25
       },
       "Spsaxqp82": {
@@ -6541,7 +6591,7 @@
       "Spsaxqpnj": {
         "a": "Npsaxzmlu",
         "b": "Npsaxg5ld",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxqppr": {
         "a": "Npsaxortf",
@@ -6561,7 +6611,7 @@
       "Spsaxqrqm": {
         "a": "Npsaxwcoz",
         "b": "Npsax75ji",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxqruw": {
         "a": "Npsax9ils",
@@ -6609,13 +6659,13 @@
       "Spsaxqz5a": {
         "a": "Npsax6xk9",
         "b": "Npsaxcfy0",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxr1cw": {
         "a": "Npsax04lw",
         "b": "Npsaxe2hy",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxr1lr": {
         "a": "Npsaxn73p",
@@ -6669,12 +6719,12 @@
       "Spsaxrj1q": {
         "a": "Npsaxwcoz",
         "b": "Npsax3etm",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxrjrz": {
         "a": "Npsaxn4jb",
         "b": "Npsaxopcy",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxrk0q": {
         "a": "Npsaxp8sr",
@@ -6708,7 +6758,7 @@
       "Spsaxroqc": {
         "a": "Npsaxydu6",
         "b": "Npsax19h6",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 4
       },
       "Spsaxrqbk": {
@@ -6751,7 +6801,7 @@
       "Spsaxrz0r": {
         "a": "Npsaxyafp",
         "b": "Npsaxmizw",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxrzk4": {
         "a": "Npsaxoeyu",
@@ -6762,13 +6812,13 @@
       "Spsaxs2qi": {
         "a": "Npsaxu3az",
         "b": "Npsax06n9",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxs4tg": {
         "a": "Npsaxa2gk",
         "b": "Npsaxgyrv",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxs5c8": {
         "a": "Npsax8u3b",
@@ -6783,7 +6833,7 @@
       "Spsaxs8p2": {
         "a": "Npsaxba4w",
         "b": "Npsaxqqtr",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxs90z": {
         "a": "Npsax02jg",
@@ -6804,22 +6854,22 @@
       "Spsaxsc2d": {
         "a": "Npsaxb31o",
         "b": "Npsax55ff",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxseuh": {
         "a": "Npsaxbd3s",
         "b": "Npsaxlmn2",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxsgyq": {
         "a": "Npsaxcfy0",
         "b": "Npsaxiph6",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxskt3": {
         "a": "Npsaxc1un",
         "b": "Npsaxesi0",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxsltf": {
         "a": "Npsaxrw4k",
@@ -6845,13 +6895,7 @@
       "Spsaxsr84": {
         "a": "Npsaxpoj6",
         "b": "Npsaxdvkw",
-        "groupId": ""
-      },
-      "Spsaxswe5": {
-        "a": "Npsaxn0s9",
-        "b": "Npsax5owa",
-        "groupId": "",
-        "flags": 16
+        "groupId": "Dover-Morristown"
       },
       "Spsaxsxty": {
         "a": "Npsax5zb5",
@@ -6866,7 +6910,7 @@
       "Spsaxszpa": {
         "a": "Npsax4qo5",
         "b": "Npsaxsbct",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxt4no": {
         "a": "Npsax2kp2",
@@ -6888,7 +6932,7 @@
       "Spsaxt767": {
         "a": "Npsax8lhf",
         "b": "Npsax26x3",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxtali": {
         "a": "Npsaxo9kv",
@@ -6910,7 +6954,7 @@
       "Spsaxtfe0": {
         "a": "Npsaxmn5c",
         "b": "Npsax1qas",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxth5f": {
         "a": "Npsaxqtth",
@@ -6920,18 +6964,13 @@
       "Spsaxti1l": {
         "a": "Npsaxlyiw",
         "b": "Npsaxndbi",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 6
-      },
-      "Spsaxtk53": {
-        "a": "Npsax9hg9",
-        "b": "Npsax0w47",
-        "groupId": ""
       },
       "Spsaxtm3e": {
         "a": "Npsaxbrwb",
         "b": "Npsaxaoez",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxtqg8": {
@@ -6947,12 +6986,12 @@
       "Spsaxtvg2": {
         "a": "Npsax7ham",
         "b": "Npsax18nu",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxtvmw": {
         "a": "Npsaxauq6",
         "b": "Npsaxcxyv",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxtw9g": {
         "a": "Npsax73xn",
@@ -6963,7 +7002,7 @@
       "Spsaxtx2y": {
         "a": "Npsax6sfe",
         "b": "Npsaxtaje",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxtx44": {
         "a": "Npsax202l",
@@ -6978,7 +7017,7 @@
       "Spsaxtyss": {
         "a": "Npsax93de",
         "b": "Npsaxzcvb",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxtz7u": {
         "a": "Npsaxcp3r",
@@ -6988,7 +7027,7 @@
       "Spsaxu029": {
         "a": "Npsaxym8w",
         "b": "Npsaxxctc",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxu1jz": {
@@ -6999,12 +7038,13 @@
       "Spsaxu86d": {
         "a": "Npsaxn656",
         "b": "Npsaxhzso",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxu9vf": {
         "a": "Npsax55ff",
         "b": "Npsaxe2hy",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxubv5": {
         "a": "Npsaxaj5n",
@@ -7052,7 +7092,7 @@
       "Spsaxupbn": {
         "a": "Npsaxndbi",
         "b": "Npsaxpixn",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxupv1": {
         "a": "Npsaxr11t",
@@ -7088,7 +7128,7 @@
       "Spsaxuy8l": {
         "a": "Npsaxug93",
         "b": "Npsax63wa",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsaxuye8": {
@@ -7099,12 +7139,13 @@
       "Spsaxv0pd": {
         "a": "Npsaxublt",
         "b": "Npsaxxctc",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxv0zt": {
         "a": "Npsaxfxfd",
         "b": "Npsaxho2f",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxv2pj": {
         "a": "Npsaxegna",
@@ -7114,7 +7155,7 @@
       "Spsaxv3g0": {
         "a": "Npsaxgqka",
         "b": "Npsaxvcce",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxv6u6": {
         "a": "Npsaxhivh",
@@ -7138,12 +7179,12 @@
       "Spsaxvbw2": {
         "a": "Npsax8k5m",
         "b": "Npsaxmn5c",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxvcl4": {
         "a": "Npsaxp0gh",
         "b": "Npsaxc1un",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxvdbo": {
         "a": "Npsaxcr86",
@@ -7173,12 +7214,17 @@
       "Spsaxvkqb": {
         "a": "Npsaxp8jn",
         "b": "Npsaxgcgi",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxvkvw": {
         "a": "Npsaxy33c",
         "b": "Npsaxsijt",
         "groupId": ""
+      },
+      "Spsaxvpf6": {
+        "a": "Npsaxf8hw",
+        "b": "Npsaxakh5",
+        "groupId": "West of Dover"
       },
       "Spsaxvrr1": {
         "a": "Npsaxqfa2",
@@ -7188,7 +7234,7 @@
       "Spsaxvux1": {
         "a": "Npsax9w7t",
         "b": "Npsax3yxn",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxw18f": {
         "a": "Npsaxpx04",
@@ -7221,7 +7267,7 @@
       "Spsaxw4ce": {
         "a": "Npsaxhyd7",
         "b": "Npsaxqbkj",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxw605": {
         "a": "Npsaxl40g",
@@ -7236,7 +7282,7 @@
       "Spsaxw7fn": {
         "a": "Npsax18nu",
         "b": "Npsaxjlvj",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxw921": {
         "a": "Npsaxg1z0",
@@ -7246,7 +7292,7 @@
       "Spsaxw9ly": {
         "a": "Npsaxa4ls",
         "b": "Npsaxxkjb",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxwa6y": {
         "a": "Npsaxcxyv",
@@ -7262,22 +7308,22 @@
       "Spsaxwccc": {
         "a": "Npsax3boi",
         "b": "Npsax6teb",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxwd0d": {
         "a": "Npsaxguy2",
         "b": "Npsaxp0gh",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxwd3x": {
         "a": "Npsaxaf3m",
         "b": "Npsaxalvn",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxwf5y": {
         "a": "Npsaxauq6",
         "b": "Npsax4stz",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxwfhe": {
         "a": "Npsaxcnr7",
@@ -7289,12 +7335,6 @@
         "a": "Npsaxzht5",
         "b": "Npsaxgm67",
         "groupId": ""
-      },
-      "Spsaxwgvb": {
-        "a": "Npsaxfaml",
-        "b": "Npsaxuzzh",
-        "groupId": "",
-        "flags": 16
       },
       "Spsaxwi43": {
         "a": "Npsax9zlu",
@@ -7319,7 +7359,7 @@
       "Spsaxwmc0": {
         "a": "Npsaxiezs",
         "b": "Npsaxa0j1",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 4
       },
       "Spsaxwmez": {
@@ -7347,7 +7387,7 @@
       "Spsaxx0n3": {
         "a": "Npsax6e2t",
         "b": "Npsaxjbmp",
-        "groupId": "",
+        "groupId": "Boonton Branch",
         "priority": -2
       },
       "Spsaxx16j": {
@@ -7363,7 +7403,7 @@
       "Spsaxx2oj": {
         "a": "Npsaxjbmp",
         "b": "Npsaxubqd",
-        "groupId": ""
+        "groupId": "Boonton Branch"
       },
       "Spsaxx3um": {
         "a": "Npsax3g6i",
@@ -7378,7 +7418,7 @@
       "Spsaxx6gq": {
         "a": "Npsax8a04",
         "b": "Npsaxelt4",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxx8ur": {
         "a": "Npsaxj4hq",
@@ -7403,7 +7443,7 @@
       "Spsaxxjck": {
         "a": "Npsax5312",
         "b": "Npsax7c96",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxxnze": {
         "a": "Npsaxh0vt",
@@ -7423,10 +7463,19 @@
         "groupId": "",
         "flags": 16
       },
+      "Spsaxxxi2": {
+        "a": "Npsaxjjzc",
+        "b": "Npsax5arh"
+      },
       "Spsaxxym6": {
         "a": "Npsax5w82",
         "b": "Npsax4sj7",
         "groupId": ""
+      },
+      "Spsaxxyw1": {
+        "a": "Npsaxakh5",
+        "b": "Npsax4ecg",
+        "groupId": "West of Dover"
       },
       "Spsaxxzgr": {
         "a": "Npsaxtcyi",
@@ -7488,7 +7537,8 @@
       "Spsaxy9fp": {
         "a": "Npsaxfxfd",
         "b": "Npsaxk8oz",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxydd5": {
         "a": "Npsaxbv93",
@@ -7510,7 +7560,8 @@
       "Spsaxyfkp": {
         "a": "Npsax54lv",
         "b": "Npsaxzkxn",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       },
       "Spsaxyfnc": {
         "a": "Npsax03x7",
@@ -7526,12 +7577,12 @@
       "Spsaxyhku": {
         "a": "Npsaxydpe",
         "b": "Npsaxclaq",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxyhlo": {
         "a": "Npsax55ff",
         "b": "Npsaxgbux",
-        "groupId": ""
+        "groupId": "West of Dover"
       },
       "Spsaxyiw0": {
         "a": "Npsaxrn3t",
@@ -7546,17 +7597,17 @@
       "Spsaxyo3j": {
         "a": "Npsax31o0",
         "b": "Npsaxfc3b",
-        "groupId": ""
+        "groupId": "Boonton Branch"
       },
       "Spsaxyp68": {
         "a": "Npsaxg6fn",
         "b": "Npsax31o0",
-        "groupId": ""
+        "groupId": "Boonton Branch"
       },
       "Spsaxysh2": {
         "a": "Npsaxtaje",
         "b": "Npsaxapfd",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxytps": {
         "a": "Npsaxztrd",
@@ -7573,7 +7624,7 @@
       "Spsaxyv34": {
         "a": "Npsaxem74",
         "b": "Npsax7jns",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxyx52": {
         "a": "Npsaxubgj",
@@ -7611,7 +7662,7 @@
       "Spsaxz6sv": {
         "a": "Npsaxpmcz",
         "b": "Npsaxa2gk",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxz7vt": {
         "a": "Npsaxdq13",
@@ -7634,17 +7685,10 @@
         "groupId": "",
         "flags": 16
       },
-      "Spsaxze1r": {
-        "a": "Npsax5owa",
-        "b": "Npsaxfaml",
-        "groupId": "",
-        "priority": -1,
-        "flags": 16
-      },
       "Spsaxzf1q": {
         "a": "Npsaxxe5x",
         "b": "Npsaxdrej",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxzgj0": {
         "a": "Npsax9ils",
@@ -7672,7 +7716,7 @@
       "Spsaxzmt8": {
         "a": "Npsaxlmn2",
         "b": "Npsax70js",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxzpk4": {
         "a": "Npsaxso02",
@@ -7682,7 +7726,7 @@
       "Spsaxzqg2": {
         "a": "Npsax43f8",
         "b": "Npsax36r6",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxzqrv": {
         "a": "Npsax6nu1",
@@ -7713,7 +7757,8 @@
       "Spsaxzyza": {
         "a": "Npsaxzkxn",
         "b": "Npsax2t38",
-        "groupId": ""
+        "groupId": "West of Dover",
+        "speedLimit": 25
       }
     },
     "turntables": {
@@ -7939,7 +7984,7 @@
             "usesContract": false,
             "trackSpans": {
               "span1": [
-                "Spsax2g4r|a|30.35476",
+                "Spsax36ig|a|2.497782",
                 "Spsax0msr|a|1.776993"
               ],
               "span2": [
@@ -7948,7 +7993,7 @@
               ],
               "span3": [
                 "Spsaxahh5|a|6.94942",
-                "Spsax67pt|a|10.45626"
+                "Spsaxmmgf|b|2.595528"
               ]
             },
             "components": {
