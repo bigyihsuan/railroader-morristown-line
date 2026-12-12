@@ -25,6 +25,8 @@ This is a map mod modeling the DL&W's main line (present-day NJT Morristown line
     - [East Orange](#east-orange)
     - [Roseville](#roseville)
     - [Newark](#newark)
+      - [Meadowlands](#meadowlands)
+      - [West End](#west-end)
     - [Hoboken](#hoboken)
   - [Whippany Branch](#whippany-branch)
     - [Morristown](#morristown-1)
@@ -113,8 +115,15 @@ Passenger yard is included.
 
 ### Newark
 
-- (TODO) Meadowlands yard, interchange from the PRR
 - (TODO) Newark Broad Street Yard
+
+#### Meadowlands
+
+- (TODO) Meadowlands yard, interchange from the PRR
+
+#### West End
+
+- (TODO) Stub to Boonton branch
 
 ### Hoboken
 

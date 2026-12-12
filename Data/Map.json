@@ -90,7 +90,7 @@
         "rotation":[-0.0432,218.852,0.0]
       },
       "Npsax0xfc": {
-        "position":[-246.982,138.316,6027.072],
+        "position":[-247.585,138.316,6027.536],
         "rotation":[0.4209,222.0079,0.0]
       },
       "Npsax0xta": {
@@ -130,6 +130,10 @@
         "position":[7929.653,59.489,2090.509],
         "rotation":[-0.5326,132.0307,0.0]
       },
+      "Npsax17am": {
+        "position":[-155.876,99.48,431.909],
+        "rotation":[-0.537,155.9218,0.0002]
+      },
       "Npsax17ow": {
         "position":[5538.175,64.047,2854.378],
         "rotation":[-1.0777,101.0781,0.0]
@@ -147,8 +151,8 @@
         "rotation":[0.1771,212.3649,0.0]
       },
       "Npsax1alu": {
-        "position":[10.986,151.372,7646.591],
-        "rotation":[-0.5884,295.85,0.0]
+        "position":[10.462,151.372,7645.508],
+        "rotation":[-0.6051,295.7578,0.0]
       },
       "Npsax1crm": {
         "position":[9736.675,111.463,-8889.38],
@@ -176,13 +180,13 @@
         "rotation":[0.0,186.75,0.0]
       },
       "Npsax1oh1": {
-        "position":[-909.266,160.953,9666.151],
-        "rotation":[0.0021,87.5152,0.0],
+        "position":[-910.628,160.953,9664.968],
+        "rotation":[0.0021,87.8805,0.0],
         "flipSwitchStand": true
       },
       "Npsax1qas": {
-        "position":[-138.755,140.828,6227.649],
-        "rotation":[-0.3974,17.9066,0.0]
+        "position":[-138.504,140.828,6227.534],
+        "rotation":[-0.3489,17.8955,0.0]
       },
       "Npsax1s1c": {
         "position":[-6343.792,171.337,9649.232],
@@ -218,7 +222,7 @@
         "rotation":[-0.3234,115.3779,0.4472]
       },
       "Npsax26x3": {
-        "position":[-227.336,114.101,2477.737],
+        "position":[-226.927,114.101,2477.712],
         "rotation":[0.4073,175.4053,0.0]
       },
       "Npsax28yp": {
@@ -230,7 +234,7 @@
         "rotation":[0.0,344.25,0.0]
       },
       "Npsax2a8z": {
-        "position":[-595.32,160.839,9622.362],
+        "position":[-594.978,160.839,9622.953],
         "rotation":[0.1332,300.0792,-0.0146]
       },
       "Npsax2acr": {
@@ -283,12 +287,12 @@
         "rotation":[-0.1578,175.5145,-0.0946]
       },
       "Npsax2q62": {
-        "position":[-491.321,161.152,9521.242],
+        "position":[-490.453,161.152,9521.738],
         "rotation":[0.0968,331.4261,-0.1458]
       },
       "Npsax2qy4": {
-        "position":[-3039.36,169.252,8987.64],
-        "rotation":[0.3309,114.1024,0.1785]
+        "position":[-3039.632,169.252,8987.389],
+        "rotation":[0.3309,114.0681,0.1785]
       },
       "Npsax2r88": {
         "position":[-6358.684,171.337,9651.023],
@@ -303,7 +307,7 @@
         "rotation":[-0.2474,329.5434,0.0]
       },
       "Npsax2upw": {
-        "position":[-106.917,100.562,332.599],
+        "position":[-107.366,100.562,333.793],
         "rotation":[0.5565,335.9494,0.0001]
       },
       "Npsax2vsw": {
@@ -368,8 +372,8 @@
         "rotation":[0.6214,270.321,-0.08]
       },
       "Npsax36r6": {
-        "position":[-713.424,161.874,8511.491],
-        "rotation":[-0.148,17.4758,0.0]
+        "position":[-713.949,161.874,8511.655],
+        "rotation":[-0.1371,17.4195,0.0]
       },
       "Npsax381m": {
         "position":[3698.52,81.913,3782.802],
@@ -380,8 +384,8 @@
         "rotation":[-0.029,136.4541,0.0]
       },
       "Npsax3etm": {
-        "position":[-4967.1,168.005,9258.419],
-        "rotation":[0.0252,124.6696,0.0]
+        "position":[-4967.553,168.005,9257.768],
+        "rotation":[0.0252,124.6416,0.0]
       },
       "Npsax3g39": {
         "position":[-31.652,93.24,296.228],
@@ -396,7 +400,7 @@
         "rotation":[-0.1985,216.6384,-0.0026]
       },
       "Npsax3iao": {
-        "position":[-465.421,161.337,9364.244],
+        "position":[-463.578,161.337,9364.135],
         "rotation":[0.0561,3.4,0.0091]
       },
       "Npsax3ibf": {
@@ -412,8 +416,8 @@
         "rotation":[-0.4963,351.01,0.0]
       },
       "Npsax3jsd": {
-        "position":[-2562.912,164.483,9067.894],
-        "rotation":[0.4439,49.5076,0.0]
+        "position":[-2562.955,164.483,9067.944],
+        "rotation":[0.4378,49.5076,0.0]
       },
       "Npsax3m0j": {
         "position":[-82.229,101.35,27.355],
@@ -458,16 +462,16 @@
         "rotation":[-0.1574,91.4612,-0.0268]
       },
       "Npsax41q3": {
-        "position":[-149.192,99.555,427.349],
-        "rotation":[-0.5561,155.9449,-0.0001]
+        "position":[-149.169,99.555,427.359],
+        "rotation":[-0.5558,155.921,0.0]
       },
       "Npsax42no": {
         "position":[9690.484,111.352,-8870.69],
         "rotation":[0.1435,286.5909,0.0001]
       },
       "Npsax43f8": {
-        "position":[-637.359,162.48,8753.096],
-        "rotation":[0.1371,197.4758,0.0]
+        "position":[-638.126,162.48,8753.337],
+        "rotation":[-0.1225,197.5837,0.0]
       },
       "Npsax45zm": {
         "position":[-6367.639,171.337,9635.106],
@@ -502,7 +506,7 @@
         "rotation":[0.7295,309.2961,0.2917]
       },
       "Npsax4j8s": {
-        "position":[-468.041,133.077,5416.443],
+        "position":[-467.555,133.077,5416.609],
         "rotation":[0.4549,170.6702,0.0]
       },
       "Npsax4jwd": {
@@ -535,7 +539,7 @@
         "rotation":[0.1714,279.7969,0.009]
       },
       "Npsax4sib": {
-        "position":[-360.112,127.462,4496.791],
+        "position":[-359.767,127.462,4496.666],
         "rotation":[0.2886,185.31,-0.0648]
       },
       "Npsax4sj7": {
@@ -563,8 +567,8 @@
         "rotation":[0.2224,81.95,0.0]
       },
       "Npsax4ztp": {
-        "position":[-4615.442,167.407,9138.381],
-        "rotation":[-0.0498,270.5536,0.0951]
+        "position":[-4615.992,167.401,9134.186],
+        "rotation":[-0.0498,270.5051,0.0951]
       },
       "Npsax5172": {
         "position":[-6345.435,171.337,9650.304],
@@ -575,15 +579,15 @@
         "rotation":[0.0,81.86,0.0]
       },
       "Npsax5312": {
-        "position":[-2875.228,167.842,8951.046],
-        "rotation":[0.5385,90.7893,0.1434]
+        "position":[-2875.671,167.842,8950.468],
+        "rotation":[0.5385,90.6944,0.1434]
       },
       "Npsax539v": {
         "position":[-6366.583,171.337,9631.336],
         "rotation":[0.0,246.86,0.0]
       },
       "Npsax54kk": {
-        "position":[-143.216,140.828,6229.055],
+        "position":[-142.565,140.828,6228.845],
         "rotation":[-0.398,17.8955,0.0]
       },
       "Npsax54lv": {
@@ -628,7 +632,7 @@
         "rotation":[0.0,284.36,0.0]
       },
       "Npsax5iiz": {
-        "position":[-745.982,160.925,8165.036],
+        "position":[-745.224,160.922,8165.21],
         "rotation":[0.3367,167.1029,0.2438]
       },
       "Npsax5jja": {
@@ -647,6 +651,10 @@
         "position":[174.562,93.137,393.472],
         "rotation":[2.0275,29.1355,0.0],
         "flipSwitchStand": true
+      },
+      "Npsax5pcu": {
+        "position":[-670.022,159.527,8011.962],
+        "rotation":[0.5591,141.2892,0.1598]
       },
       "Npsax5q65": {
         "position":[-6320.257,171.337,9595.801],
@@ -677,12 +685,12 @@
         "rotation":[0.0,59.36,0.0]
       },
       "Npsax61eh": {
-        "position":[-589.829,160.847,9625.016],
-        "rotation":[0.1308,300.7942,-0.0725]
+        "position":[-592.839,160.847,9626.646],
+        "rotation":[0.1308,300.0793,-0.0725]
       },
       "Npsax63wa": {
-        "position":[-2602.231,164.926,9036.677],
-        "rotation":[0.5093,54.0688,0.0]
+        "position":[-2605.384,164.926,9034.336],
+        "rotation":[0.5093,54.2616,0.0]
       },
       "Npsax64x8": {
         "position":[-5727.194,169.183,9728.691],
@@ -706,8 +714,8 @@
         "rotation":[-0.4411,300.0104,0.0]
       },
       "Npsax6e2t": {
-        "position":[-899.221,160.953,9666.587],
-        "rotation":[0.0021,87.5185,0.0]
+        "position":[-899.283,160.953,9665.36],
+        "rotation":[0.0021,88.1644,0.0]
       },
       "Npsax6fmf": {
         "position":[8254.832,63.044,1829.125],
@@ -722,7 +730,7 @@
         "rotation":[0.0,276.86,0.0]
       },
       "Npsax6mhn": {
-        "position":[-1408.407,160.971,9644.523],
+        "position":[-1408.208,160.971,9644.479],
         "rotation":[-0.0443,87.5191,0.0]
       },
       "Npsax6n6d": {
@@ -750,7 +758,7 @@
         "rotation":[0.1034,175.4053,0.0]
       },
       "Npsax6y6f": {
-        "position":[-374.265,129.222,4845.651],
+        "position":[-373.726,129.222,4845.492],
         "rotation":[-0.3464,350.6702,0.0]
       },
       "Npsax6zjh": {
@@ -815,8 +823,8 @@
         "rotation":[-0.5336,106.5858,0.0]
       },
       "Npsax7c96": {
-        "position":[-2707.445,166.054,8979.545],
-        "rotation":[0.5805,69.0695,0.034]
+        "position":[-2707.551,166.054,8978.869],
+        "rotation":[0.5805,68.9856,0.034]
       },
       "Npsax7dcu": {
         "position":[10482.39,108.353,-9180.561],
@@ -843,7 +851,7 @@
         "rotation":[0.0705,38.8519,0.0]
       },
       "Npsax7jns": {
-        "position":[184.405,149.133,7490.375],
+        "position":[183.424,149.133,7489.743],
         "rotation":[0.4785,153.0126,0.0594]
       },
       "Npsax7lmt": {
@@ -851,8 +859,8 @@
         "rotation":[0.0,118.5302,0.0]
       },
       "Npsax7mce": {
-        "position":[-1803.049,159.883,9600.64],
-        "rotation":[0.1215,255.1631,-0.0945]
+        "position":[-1802.33,159.883,9600.328],
+        "rotation":[0.1215,255.1911,-0.0945]
       },
       "Npsax7md1": {
         "position":[1050.052,92.6,730.749],
@@ -868,8 +876,8 @@
         "rotation":[-0.0478,295.5655,0.0002]
       },
       "Npsax7t46": {
-        "position":[-1596.071,160.598,9630.593],
-        "rotation":[0.1409,265.2413,-0.031]
+        "position":[-1595.593,160.598,9630.274],
+        "rotation":[0.1409,265.1597,-0.031]
       },
       "Npsax7twc": {
         "position":[8210.577,63.344,1848.906],
@@ -884,7 +892,7 @@
         "rotation":[0.4554,6.1757,0.3371]
       },
       "Npsax86zt": {
-        "position":[-247.687,109.231,2059.297],
+        "position":[-248.299,109.231,2059.342],
         "rotation":[-0.7475,12.196,-0.11]
       },
       "Npsax874s": {
@@ -942,11 +950,11 @@
         "rotation":[0.0,201.86,0.0]
       },
       "Npsax8k5m": {
-        "position":[214.159,148.207,7376.25],
-        "rotation":[0.4101,177.9719,0.0694]
+        "position":[213.464,148.207,7376.26],
+        "rotation":[0.4101,178.1532,0.0694]
       },
       "Npsax8lhf": {
-        "position":[-219.066,112.032,2271.266],
+        "position":[-215.927,112.031,2271.042],
         "rotation":[-0.7064,2.0162,-0.0115]
       },
       "Npsax8rlc": {
@@ -1023,8 +1031,8 @@
         "rotation":[0.0,111.86,0.0]
       },
       "Npsax9msn": {
-        "position":[-39.416,102.157,181.271],
-        "rotation":[0.5269,335.8496,0.0033]
+        "position":[-39.345,102.157,181.406],
+        "rotation":[0.5269,335.9381,0.0033]
       },
       "Npsax9p78": {
         "position":[5934.339,64.579,2760.495],
@@ -1059,7 +1067,7 @@
         "rotation":[0.0215,99.9215,0.0669]
       },
       "Npsaxa0j1": {
-        "position":[57.882,103.841,-15.732],
+        "position":[58.215,103.841,-15.511],
         "rotation":[-0.4342,146.5867,0.0]
       },
       "Npsaxa0l1": {
@@ -1071,8 +1079,8 @@
         "rotation":[-0.2688,262.0496,0.0]
       },
       "Npsaxa2gk": {
-        "position":[-3408.026,169.637,9278.087],
-        "rotation":[0.1029,297.4129,0.0117]
+        "position":[-3408.209,169.637,9278.412],
+        "rotation":[0.1029,297.4472,0.0117]
       },
       "Npsaxa2n1": {
         "position":[9866.331,111.714,-8936.242],
@@ -1112,8 +1120,8 @@
         "rotation":[0.0,111.86,0.0]
       },
       "Npsaxaf3m": {
-        "position":[-151.969,99.488,433.571],
-        "rotation":[0.5547,335.9392,0.0],
+        "position":[-151.949,99.488,433.58],
+        "rotation":[0.4856,335.9296,0.0],
         "flipSwitchStand": true
       },
       "Npsaxaj5n": {
@@ -1133,8 +1141,8 @@
         "rotation":[-0.5644,155.9393,0.0]
       },
       "Npsaxalvn": {
-        "position":[-172.25,99.067,478.918],
-        "rotation":[0.4034,335.8796,-0.0008]
+        "position":[-172.211,99.067,478.935],
+        "rotation":[0.2973,335.9715,0.0]
       },
       "Npsaxam15": {
         "position":[3121.778,79.484,2752.179],
@@ -1205,7 +1213,7 @@
         "rotation":[-0.4102,23.1885,0.0]
       },
       "Npsaxba4w": {
-        "position":[-1127.301,160.961,9651.219],
+        "position":[-1095.45,160.96,9652.599],
         "rotation":[-0.0021,267.5191,0.0]
       },
       "Npsaxbbjq": {
@@ -1229,11 +1237,11 @@
         "rotation":[0.2745,281.5373,0.0]
       },
       "Npsaxbejn": {
-        "position":[-4616.0,167.407,9133.311],
+        "position":[-4616.03,167.401,9129.919],
         "rotation":[0.0721,270.5023,0.0972]
       },
       "Npsaxbkul": {
-        "position":[-460.22,161.337,9363.901],
+        "position":[-459.319,161.337,9363.882],
         "rotation":[0.0555,3.4018,-0.0032]
       },
       "Npsaxbms2": {
@@ -1310,6 +1318,10 @@
       "Npsaxc9ng": {
         "position":[1559.388,82.92,1457.14],
         "rotation":[0.2746,36.4444,0.0]
+      },
+      "Npsaxcafx": {
+        "position":[-910.471,160.953,9660.703],
+        "rotation":[0.0025,87.8808,0.0]
       },
       "Npsaxcfy0": {
         "position":[-322.658,124.622,3607.215],
@@ -1407,7 +1419,7 @@
         "rotation":[0.0,81.86,0.0]
       },
       "Npsaxd9y7": {
-        "position":[-3784.019,168.962,9320.025],
+        "position":[-3784.123,168.962,9320.417],
         "rotation":[0.0182,255.1556,0.0]
       },
       "Npsaxdbs2": {
@@ -1500,8 +1512,8 @@
         "flipSwitchStand": true
       },
       "Npsaxe2lb": {
-        "position":[-364.671,125.888,4185.527],
-        "rotation":[0.1701,175.4053,0.0]
+        "position":[-364.634,125.888,4185.53],
+        "rotation":[0.1016,175.4086,0.0]
       },
       "Npsaxe2rv": {
         "position":[5029.304,61.274,2741.326],
@@ -1520,8 +1532,8 @@
         "rotation":[-0.3039,327.3628,0.0113]
       },
       "Npsaxeciv": {
-        "position":[-4272.966,168.901,9195.029],
-        "rotation":[0.0136,255.6072,0.0]
+        "position":[-4273.123,168.901,9195.632],
+        "rotation":[0.0069,255.2003,0.0]
       },
       "Npsaxeeh2": {
         "position":[7631.567,55.463,2436.492],
@@ -1560,8 +1572,8 @@
         "rotation":[-0.5925,240.4991,-0.0299]
       },
       "Npsaxem74": {
-        "position":[110.33,150.208,7584.561],
-        "rotation":[0.5387,130.7481,0.0136]
+        "position":[109.544,150.208,7583.898],
+        "rotation":[0.5387,130.5387,0.0136]
       },
       "Npsaxeng8": {
         "position":[-6248.135,170.795,9685.223],
@@ -1746,7 +1758,7 @@
         "rotation":[0.1365,140.6167,-0.0101]
       },
       "Npsaxgajv": {
-        "position":[-4271.994,168.901,9190.692],
+        "position":[-4272.196,168.901,9191.465],
         "rotation":[0.0136,255.6071,0.0]
       },
       "Npsaxganx": {
@@ -1778,7 +1790,7 @@
         "rotation":[0.0,344.36,0.0]
       },
       "Npsaxgfyf": {
-        "position":[-342.901,138.087,5920.574],
+        "position":[-343.539,138.087,5920.998],
         "rotation":[-0.4405,42.0079,0.0]
       },
       "Npsaxgh1p": {
@@ -1822,8 +1834,8 @@
         "rotation":[-0.3461,138.2805,0.0]
       },
       "Npsaxgqka": {
-        "position":[-305.059,102.836,1264.423],
-        "rotation":[-0.4519,12.2544,0.2972]
+        "position":[-305.054,102.836,1264.152],
+        "rotation":[-0.4519,12.3856,0.2972]
       },
       "Npsaxgsds": {
         "position":[9501.627,110.013,-8819.364],
@@ -1872,12 +1884,12 @@
         "flipSwitchStand": true
       },
       "Npsaxgy0h": {
-        "position":[-1690.375,160.268,9621.164],
-        "rotation":[0.1897,262.9689,-0.0534]
+        "position":[-1690.331,160.268,9620.797],
+        "rotation":[0.1684,263.2079,0.0]
       },
       "Npsaxgyrv": {
-        "position":[-3639.784,169.107,9337.625],
-        "rotation":[0.0997,272.2531,-0.0208]
+        "position":[-3640.229,169.107,9337.07],
+        "rotation":[0.0997,271.7999,-0.0208]
       },
       "Npsaxgz7c": {
         "position":[-6349.069,171.337,9651.762],
@@ -2047,8 +2059,8 @@
         "rotation":[0.0,19.2528,0.0]
       },
       "Npsaxiezs": {
-        "position":[17.206,103.255,54.772],
-        "rotation":[-0.4021,151.8504,-0.0133]
+        "position":[17.453,103.255,54.504],
+        "rotation":[-0.4021,151.6065,-0.0133]
       },
       "Npsaxih8x": {
         "position":[9997.675,111.851,-8971.471],
@@ -2143,8 +2155,8 @@
         "rotation":[0.0,118.7409,0.0]
       },
       "Npsaxj6u8": {
-        "position":[-1026.391,160.957,9661.075],
-        "rotation":[0.0021,87.5192,0.0]
+        "position":[-1026.339,160.957,9659.864],
+        "rotation":[0.0012,87.5196,0.0]
       },
       "Npsaxja1d": {
         "position":[7890.368,74.223,-6982.439],
@@ -2155,7 +2167,7 @@
         "rotation":[-0.0308,175.5142,-0.0946]
       },
       "Npsaxjbmp": {
-        "position":[-843.658,161.067,9668.995],
+        "position":[-843.658,161.155,9668.995],
         "rotation":[-0.1166,87.5185,0.0]
       },
       "Npsaxjfbm": {
@@ -2178,6 +2190,10 @@
       "Npsaxjqcv": {
         "position":[12781.3906,70.461,2482.941],
         "rotation":[-0.5111,70.2907,0.0]
+      },
+      "Npsaxjrdw": {
+        "position":[-130.119,100.075,374.271],
+        "rotation":[-0.5464,155.9244,0.0001]
       },
       "Npsaxjup2": {
         "position":[7019.827,75.636,-6113.86],
@@ -2216,12 +2232,12 @@
         "rotation":[0.0,209.36,0.0]
       },
       "Npsaxkdgl": {
-        "position":[190.551,147.443,7262.696],
+        "position":[191.202,147.443,7262.485],
         "rotation":[0.3516,197.8955,0.0]
       },
       "Npsaxkdh2": {
-        "position":[-494.788,161.468,9204.528],
-        "rotation":[-0.1028,197.5271,0.0]
+        "position":[-495.109,161.468,9204.63],
+        "rotation":[-0.1225,197.5837,0.0]
       },
       "Npsaxkflr": {
         "position":[7179.318,78.285,-8516.931],
@@ -2284,8 +2300,8 @@
         "rotation":[0.6137,269.6431,0.0171]
       },
       "Npsaxlasf": {
-        "position":[-1996.941,159.619,9524.694],
-        "rotation":[-0.0795,241.5931,-0.1125]
+        "position":[-1996.335,159.619,9524.336],
+        "rotation":[-0.0795,241.7213,-0.1125]
       },
       "Npsaxlb96": {
         "position":[7267.628,80.282,-8683.865],
@@ -2372,8 +2388,8 @@
         "rotation":[-0.7059,281.5407,0.0]
       },
       "Npsaxlyiw": {
-        "position":[-192.936,98.803,525.408],
-        "rotation":[0.2692,336.216,0.0]
+        "position":[-192.923,98.803,525.414],
+        "rotation":[0.2751,336.2618,0.0]
       },
       "Npsaxm041": {
         "position":[-621.978,160.72,9678.541],
@@ -2396,28 +2412,28 @@
         "rotation":[0.0,263.5484,0.0]
       },
       "Npsaxmizw": {
-        "position":[-272.724,105.926,1640.083],
-        "rotation":[-0.4973,357.13,0.2081]
+        "position":[-272.922,105.926,1640.04],
+        "rotation":[-0.4973,357.4888,0.2081]
       },
       "Npsaxmmgp": {
         "position":[5097.276,60.803,2932.924],
         "rotation":[0.922,83.5502,0.0197]
       },
       "Npsaxmn5c": {
-        "position":[195.181,147.442,7261.129],
-        "rotation":[0.3513,197.9066,0.0]
+        "position":[195.242,147.442,7261.109],
+        "rotation":[0.3489,197.8955,0.0]
       },
       "Npsaxmne8": {
         "position":[-3.611,93.24,290.075],
         "rotation":[0.0,85.5,0.0]
       },
       "Npsaxmypg": {
-        "position":[-743.218,160.546,9665.876],
-        "rotation":[0.0698,270.5642,0.0]
+        "position":[-743.049,160.546,9665.095],
+        "rotation":[-0.3319,270.6199,0.0]
       },
       "Npsaxn07b": {
-        "position":[-3176.443,169.797,9084.642],
-        "rotation":[0.1716,136.4541,0.0]
+        "position":[-3177.036,169.797,9083.889],
+        "rotation":[0.137,136.4244,0.0]
       },
       "Npsaxn0s9": {
         "position":[-6169.539,170.85,9714.839],
@@ -2440,8 +2456,8 @@
         "rotation":[0.3468,170.6702,0.0]
       },
       "Npsaxn6ce": {
-        "position":[-833.659,161.071,9667.023],
-        "rotation":[0.0769,90.7991,0.0011]
+        "position":[-833.672,161.071,9666.075],
+        "rotation":[0.3319,90.6199,0.0]
       },
       "Npsaxn73p": {
         "position":[3566.582,80.77,3247.013],
@@ -2449,12 +2465,12 @@
         "flipSwitchStand": true
       },
       "Npsaxn8fu": {
-        "position":[-4937.569,167.984,9237.995],
-        "rotation":[0.0906,124.6696,0.0]
+        "position":[-4937.59,167.984,9237.063],
+        "rotation":[0.0906,124.6416,0.0]
       },
       "Npsaxndbi": {
-        "position":[-202.006,98.695,545.988],
-        "rotation":[0.0881,156.216,0.0]
+        "position":[-201.976,98.695,546.001],
+        "rotation":[0.0012,156.2859,0.0]
       },
       "Npsaxnddb": {
         "position":[-6347.205,171.337,9651.152],
@@ -2469,7 +2485,7 @@
         "rotation":[-0.7587,173.204,0.0]
       },
       "Npsaxno7h": {
-        "position":[-1127.503,160.961,9656.694],
+        "position":[-1095.635,160.96,9656.862],
         "rotation":[-0.0021,267.5191,0.0]
       },
       "Npsaxnp0e": {
@@ -2505,8 +2521,8 @@
         "rotation":[0.0,179.36,0.0]
       },
       "Npsaxnxpx": {
-        "position":[-3785.027,168.962,9324.608],
-        "rotation":[0.0179,255.16,0.0]
+        "position":[-3785.216,168.962,9324.542],
+        "rotation":[0.0069,255.2003,0.0]
       },
       "Npsaxnydz": {
         "position":[30.019,93.24,273.094],
@@ -2596,7 +2612,7 @@
         "rotation":[0.0757,38.8519,0.0]
       },
       "Npsaxopcy": {
-        "position":[-223.506,112.035,2271.309],
+        "position":[-220.192,112.034,2271.192],
         "rotation":[-0.7074,2.02,-0.0138]
       },
       "Npsaxope6": {
@@ -2653,20 +2669,20 @@
         "rotation":[-0.2464,289.4983,0.0145]
       },
       "Npsaxph1k": {
-        "position":[-495.737,161.152,9518.86],
+        "position":[-494.2,161.152,9519.697],
         "rotation":[0.0984,331.43,-0.0139]
       },
       "Npsaxpixn": {
-        "position":[-240.973,98.697,635.543],
-        "rotation":[0.163,156.6196,0.0]
+        "position":[-241.255,98.697,635.419],
+        "rotation":[0.0012,156.2859,0.0]
       },
       "Npsaxpjgq": {
-        "position":[-273.558,106.067,1656.357],
-        "rotation":[-0.4475,357.13,0.0]
+        "position":[-273.65,106.067,1656.629],
+        "rotation":[-0.4475,357.4888,0.0]
       },
       "Npsaxpmcz": {
-        "position":[-3222.147,169.956,9132.727],
-        "rotation":[-0.029,136.4541,0.0]
+        "position":[-3222.859,169.956,9132.049],
+        "rotation":[0.137,136.4244,0.0]
       },
       "Npsaxpn0j": {
         "position":[-6263.422,170.746,9678.398],
@@ -2682,7 +2698,7 @@
       },
       "Npsaxpoj6": {
         "position":[-1595.233,160.605,9626.022],
-        "rotation":[0.1389,265.1594,-0.0316]
+        "rotation":[-0.1389,85.1594,0.0316]
       },
       "Npsaxpr8g": {
         "position":[-16.802,93.24,303.794],
@@ -2749,8 +2765,12 @@
         "rotation":[0.0,231.86,0.0]
       },
       "Npsaxq92x": {
-        "position":[-4287.179,168.839,9191.382],
-        "rotation":[-0.2421,75.6072,0.0]
+        "position":[-4287.337,168.839,9191.984],
+        "rotation":[-0.2421,75.6031,0.0]
+      },
+      "Npsaxqb1i": {
+        "position":[-899.146,160.953,9661.096],
+        "rotation":[0.0025,88.1644,0.0]
       },
       "Npsaxqba6": {
         "position":[5006.371,61.937,2917.914],
@@ -2760,13 +2780,17 @@
         "position":[-346.71,138.086,5923.854],
         "rotation":[0.4379,222.0079,0.0]
       },
+      "Npsaxqbx0": {
+        "position":[-666.692,159.544,8014.631],
+        "rotation":[-0.5579,321.2939,-0.1348]
+      },
       "Npsaxqfa2": {
         "position":[7173.432,78.069,-8497.923],
         "rotation":[0.5806,343.7607,0.3467]
       },
       "Npsaxqkiu": {
-        "position":[90.705,104.292,-65.486],
-        "rotation":[0.4342,326.5866,0.0]
+        "position":[93.85,104.292,-69.577],
+        "rotation":[0.4342,326.451,0.0]
       },
       "Npsaxqleg": {
         "position":[4913.652,80.954,-4301.105],
@@ -2883,7 +2907,7 @@
         "rotation":[0.1941,251.2354,-0.0147]
       },
       "Npsaxrxaf": {
-        "position":[-4286.074,168.839,9187.079],
+        "position":[-4286.276,168.839,9187.852],
         "rotation":[-0.2444,75.6071,0.0]
       },
       "Npsaxrxmu": {
@@ -3058,7 +3082,7 @@
         "rotation":[0.0,299.36,0.0]
       },
       "Npsaxtozr": {
-        "position":[-3410.817,169.644,9273.392],
+        "position":[-3410.176,169.644,9274.625],
         "rotation":[0.1024,297.4505,0.0124]
       },
       "Npsaxtq2x": {
@@ -3115,8 +3139,8 @@
         "flipSwitchStand": true
       },
       "Npsaxublt": {
-        "position":[-302.446,123.175,3418.606],
-        "rotation":[0.4073,175.4053,0.0]
+        "position":[-302.926,123.175,3418.566],
+        "rotation":[0.4417,175.3178,0.0]
       },
       "Npsaxubqd": {
         "position":[-711.955,160.72,9671.904],
@@ -3127,8 +3151,8 @@
         "rotation":[-0.1076,216.5207,0.0]
       },
       "Npsaxuecf": {
-        "position":[-739.934,160.921,8166.644],
-        "rotation":[-0.3404,346.9103,-0.1744]
+        "position":[-741.065,160.918,8166.163],
+        "rotation":[-0.3404,347.1021,-0.1744]
       },
       "Npsaxufcx": {
         "position":[-30.344,93.24,279.612],
@@ -3139,8 +3163,8 @@
         "rotation":[0.0177,329.2431,0.0193]
       },
       "Npsaxug93": {
-        "position":[-2630.782,165.25,9017.538],
-        "rotation":[0.5496,58.1671,0.0]
+        "position":[-2635.081,165.25,9014.603],
+        "rotation":[0.5496,58.3792,0.0]
       },
       "Npsaxuh8s": {
         "position":[-2632.844,165.25,9010.969],
@@ -3167,8 +3191,8 @@
         "rotation":[-0.0848,286.6144,0.0]
       },
       "Npsaxuoea": {
-        "position":[-2166.357,160.498,9406.573],
-        "rotation":[-0.3856,229.5076,0.0]
+        "position":[-2166.36,160.498,9406.577],
+        "rotation":[-0.4378,229.5076,0.0]
       },
       "Npsaxuof6": {
         "position":[-346.091,96.347,1248.098],
@@ -3237,8 +3261,8 @@
         "rotation":[0.5575,245.6622,0.0]
       },
       "Npsaxvh96": {
-        "position":[-534.828,157.771,7909.63],
-        "rotation":[0.4483,115.85,0.0]
+        "position":[-535.225,157.771,7908.808],
+        "rotation":[0.6051,115.7578,0.0]
       },
       "Npsaxvjvj": {
         "position":[740.504,88.572,491.856],
@@ -3254,8 +3278,8 @@
         "flipSwitchStand": true
       },
       "Npsaxvqhi": {
-        "position":[-126.178,100.103,375.758],
-        "rotation":[-0.5565,155.9514,-0.0001]
+        "position":[-126.121,100.103,375.784],
+        "rotation":[-0.5558,155.921,0.0]
       },
       "Npsaxvrjw": {
         "position":[-53.185,101.35,129.664],
@@ -3360,8 +3384,8 @@
         "rotation":[-0.1596,318.041,0.0]
       },
       "Npsaxxctc": {
-        "position":[-318.586,124.656,3610.042],
-        "rotation":[0.4417,175.4053,0.0]
+        "position":[-318.604,124.656,3610.041],
+        "rotation":[0.4411,175.4061,0.0]
       },
       "Npsaxxcte": {
         "position":[10132.7246,112.098,-9015.655],
@@ -3393,8 +3417,8 @@
         "rotation":[0.0,164.25,0.0]
       },
       "Npsaxxk77": {
-        "position":[-978.193,160.956,9663.164],
-        "rotation":[0.0021,87.5185,0.0]
+        "position":[-977.58,160.956,9661.978],
+        "rotation":[0.0012,87.5196,0.0]
       },
       "Npsaxxkjb": {
         "position":[-5452.5,168.258,9587.672],
@@ -3461,7 +3485,7 @@
         "rotation":[-2.0275,209.1355,0.0]
       },
       "Npsaxyafp": {
-        "position":[-268.556,104.69,1497.777],
+        "position":[-268.726,104.69,1497.537],
         "rotation":[-0.469,0.258,0.2081]
       },
       "Npsaxyato": {
@@ -3492,10 +3516,6 @@
         "position":[-6183.75,171.048,9707.15],
         "rotation":[0.1655,81.86,0.0]
       },
-      "Npsaxydu6": {
-        "position":[-225.223,98.66,588.299],
-        "rotation":[0.0416,336.2924,0.0]
-      },
       "Npsaxyf3a": {
         "position":[478.283,88.348,560.678],
         "rotation":[0.0616,265.91,0.0]
@@ -3509,8 +3529,8 @@
         "rotation":[0.0,304.2789,0.0]
       },
       "Npsaxym8w": {
-        "position":[-321.43,124.927,3645.129],
-        "rotation":[0.1015,175.4053,0.0]
+        "position":[-321.423,124.927,3645.129],
+        "rotation":[0.1016,175.4284,0.0]
       },
       "Npsaxyo4d": {
         "position":[-6467.841,171.481,9647.475],
@@ -3541,8 +3561,8 @@
         "rotation":[0.0,74.36,0.0]
       },
       "Npsaxyxvv": {
-        "position":[-1675.846,160.311,9622.896],
-        "rotation":[0.1995,263.438,-0.0494]
+        "position":[-1675.802,160.311,9622.527],
+        "rotation":[0.1684,263.2079,0.0]
       },
       "Npsaxyyxh": {
         "position":[-6345.178,171.337,9584.013],
@@ -3566,7 +3586,7 @@
         "rotation":[0.0,224.36,0.0]
       },
       "Npsaxzc4n": {
-        "position":[-96.757,100.804,309.832],
+        "position":[-96.689,100.804,309.863],
         "rotation":[0.5565,335.9548,0.0001]
       },
       "Npsaxzcvb": {
@@ -3576,6 +3596,10 @@
       "Npsaxzdw3": {
         "position":[65.851,159.226,9775.079],
         "rotation":[0.1551,257.8362,0.0]
+      },
+      "Npsaxzfkb": {
+        "position":[-153.052,99.545,425.588],
+        "rotation":[-0.5369,155.921,0.0002]
       },
       "Npsaxzgkr": {
         "position":[-6348.746,171.337,9622.786],
@@ -3624,10 +3648,6 @@
       "Npsaxzmlu": {
         "position":[-6234.822,171.257,9716.857],
         "rotation":[0.3347,81.95,0.0]
-      },
-      "Npsaxzmv5": {
-        "position":[-83.902,101.111,281.014],
-        "rotation":[0.5564,335.9655,0.0002]
       },
       "Npsaxzn2b": {
         "position":[-368.887,125.888,4185.188],
@@ -4112,7 +4132,8 @@
       },
       "Spsax3jkl": {
         "a": "Npsaxa30l",
-        "b": "Npsaxpxb7"
+        "b": "Npsaxpxb7",
+        "groupId": ""
       },
       "Spsax3l02": {
         "a": "Npsaxuymw",
@@ -4168,6 +4189,11 @@
         "b": "Npsaxnmll",
         "groupId": ""
       },
+      "Spsax40dz": {
+        "a": "Npsaxcafx",
+        "b": "Npsaxqb1i",
+        "groupId": "Dover-Morristown"
+      },
       "Spsax45sn": {
         "a": "Npsaxob81",
         "b": "Npsaxyo4d",
@@ -4211,6 +4237,7 @@
       "Spsax4lfq": {
         "a": "Npsax1yuk",
         "b": "Npsaxt47q",
+        "groupId": "",
         "flags": 2
       },
       "Spsax4oy9": {
@@ -4308,11 +4335,6 @@
         "groupId": "",
         "priority": 1
       },
-      "Spsax5ejx": {
-        "a": "Npsax9msn",
-        "b": "Npsaxzmv5",
-        "groupId": "Dover-Morristown"
-      },
       "Spsax5fc0": {
         "a": "Npsaxrcr8",
         "b": "Npsaxr2fd",
@@ -4334,9 +4356,9 @@
         "b": "Npsaxzova",
         "groupId": ""
       },
-      "Spsax5oxa": {
-        "a": "Npsaxzmv5",
-        "b": "Npsaxzc4n",
+      "Spsax5o4l": {
+        "a": "Npsaxvh96",
+        "b": "Npsaxqbx0",
         "groupId": "Dover-Morristown"
       },
       "Spsax5p7l": {
@@ -4424,7 +4446,8 @@
       },
       "Spsax6eu9": {
         "a": "Npsaxt47q",
-        "b": "Npsax2ic6"
+        "b": "Npsax2ic6",
+        "groupId": ""
       },
       "Spsax6frx": {
         "a": "Npsaxw1yu",
@@ -4440,6 +4463,11 @@
         "a": "Npsaxgpws",
         "b": "Npsax28yp",
         "groupId": ""
+      },
+      "Spsax6hmg": {
+        "a": "Npsaxqb1i",
+        "b": "Npsaxdrej",
+        "groupId": "Dover-Morristown"
       },
       "Spsax6j6v": {
         "a": "Npsax402t",
@@ -4493,7 +4521,8 @@
       },
       "Spsax6xpq": {
         "a": "Npsaxjjzc",
-        "b": "Npsaxn0s9"
+        "b": "Npsaxn0s9",
+        "groupId": ""
       },
       "Spsax6zfy": {
         "a": "Npsaxbms2",
@@ -4528,7 +4557,8 @@
       },
       "Spsax75m3": {
         "a": "Npsaxfaml",
-        "b": "Npsaxjjzc"
+        "b": "Npsaxjjzc",
+        "groupId": ""
       },
       "Spsax78ji": {
         "a": "Npsaxgh1p",
@@ -4597,6 +4627,11 @@
         "b": "Npsaxzdw3",
         "groupId": "Boonton Branch"
       },
+      "Spsax7tdk": {
+        "a": "Npsax5iiz",
+        "b": "Npsax5pcu",
+        "groupId": "Dover-Morristown"
+      },
       "Spsax7tk7": {
         "a": "Npsax1fkj",
         "b": "Npsaxso02",
@@ -4664,6 +4699,11 @@
         "a": "Npsax22dq",
         "b": "Npsaxuof6",
         "groupId": ""
+      },
+      "Spsax8bnm": {
+        "a": "Npsax9msn",
+        "b": "Npsaxzc4n",
+        "groupId": "Dover-Morristown"
       },
       "Spsax8cdw": {
         "a": "Npsax874s",
@@ -4858,6 +4898,7 @@
       "Spsax9tb9": {
         "a": "Npsaxodlm",
         "b": "Npsaxo9kv",
+        "groupId": "",
         "speedLimit": 25
       },
       "Spsax9vy0": {
@@ -4924,11 +4965,6 @@
         "a": "Npsaxum8m",
         "b": "Npsaxgwxr",
         "groupId": ""
-      },
-      "Spsaxac78": {
-        "a": "Npsaxvh96",
-        "b": "Npsaxuecf",
-        "groupId": "Dover-Morristown"
       },
       "Spsaxafj7": {
         "a": "Npsaxgtqa",
@@ -5230,6 +5266,11 @@
         "b": "Npsaxam15",
         "groupId": ""
       },
+      "Spsaxciv2": {
+        "a": "Npsax7s98",
+        "b": "Npsax17am",
+        "groupId": "Dover-Morristown"
+      },
       "Spsaxclgc": {
         "a": "Npsax5dru",
         "b": "Npsaxcz3g",
@@ -5395,7 +5436,8 @@
       },
       "Spsaxdxfa": {
         "a": "Npsaxvgiu",
-        "b": "Npsaxnqn4"
+        "b": "Npsaxnqn4",
+        "groupId": ""
       },
       "Spsaxdy9u": {
         "a": "Npsaxe97k",
@@ -5790,7 +5832,8 @@
       },
       "Spsaxgzu4": {
         "a": "Npsaxtjbz",
-        "b": "Npsaxexoc"
+        "b": "Npsaxexoc",
+        "groupId": ""
       },
       "Spsaxh8vx": {
         "a": "Npsax7t46",
@@ -5869,7 +5912,8 @@
       },
       "Spsaxhr0n": {
         "a": "Npsaxx8we",
-        "b": "Npsaxjvs7"
+        "b": "Npsaxjvs7",
+        "groupId": ""
       },
       "Spsaxi00z": {
         "a": "Npsax0iaf",
@@ -5897,7 +5941,8 @@
       },
       "Spsaxi2f4": {
         "a": "Npsaxkwhb",
-        "b": "Npsaxzgo3"
+        "b": "Npsaxzgo3",
+        "groupId": ""
       },
       "Spsaxi38x": {
         "a": "Npsaxlmqc",
@@ -5918,7 +5963,8 @@
       },
       "Spsaxi5di": {
         "a": "Npsaxlhr1",
-        "b": "Npsaxx8we"
+        "b": "Npsaxx8we",
+        "groupId": ""
       },
       "Spsaxi5u6": {
         "a": "Npsaxdrej",
@@ -5959,6 +6005,11 @@
         "groupId": "Dover-Morristown",
         "flags": 4
       },
+      "Spsaxicyn": {
+        "a": "Npsax17am",
+        "b": "Npsaxzfkb",
+        "groupId": "Dover-Morristown"
+      },
       "Spsaxif5v": {
         "a": "Npsaxkdgl",
         "b": "Npsaxguy2",
@@ -5986,12 +6037,8 @@
       },
       "Spsaxiqpn": {
         "a": "Npsaxfaml",
-        "b": "Npsaxgh7k"
-      },
-      "Spsaxit1k": {
-        "a": "Npsax7s98",
-        "b": "Npsaxru9p",
-        "groupId": "Dover-Morristown"
+        "b": "Npsaxgh7k",
+        "groupId": ""
       },
       "Spsaxitjt": {
         "a": "Npsax0v13",
@@ -6124,6 +6171,11 @@
         "a": "Npsaxo61x",
         "b": "Npsax402t",
         "groupId": ""
+      },
+      "Spsaxjnmo": {
+        "a": "Npsax5pcu",
+        "b": "Npsax4ijq",
+        "groupId": "Dover-Morristown"
       },
       "Spsaxjwro": {
         "a": "Npsax7twc",
@@ -6396,7 +6448,8 @@
       },
       "Spsaxlw3w": {
         "a": "Npsaxjvs7",
-        "b": "Npsax4r07"
+        "b": "Npsax4r07",
+        "groupId": ""
       },
       "Spsaxly39": {
         "a": "Npsaxs3u9",
@@ -6424,7 +6477,8 @@
       },
       "Spsaxm9sd": {
         "a": "Npsaxpxb7",
-        "b": "Npsaxfxhr"
+        "b": "Npsaxfxhr",
+        "groupId": ""
       },
       "Spsaxmabg": {
         "a": "Npsaxkdh2",
@@ -6483,7 +6537,8 @@
       },
       "Spsaxml2z": {
         "a": "Npsax7j2t",
-        "b": "Npsaxxfta"
+        "b": "Npsaxxfta",
+        "groupId": ""
       },
       "Spsaxmlvk": {
         "a": "Npsaxodlm",
@@ -6532,7 +6587,8 @@
       },
       "Spsaxmuuv": {
         "a": "Npsax2ic6",
-        "b": "Npsaxvgiu"
+        "b": "Npsaxvgiu",
+        "groupId": ""
       },
       "Spsaxmv2m": {
         "a": "Npsax2q62",
@@ -6549,12 +6605,6 @@
         "a": "Npsax1fkj",
         "b": "Npsaxwgo4",
         "groupId": ""
-      },
-      "Spsaxmyy3": {
-        "a": "Npsaxwyc7",
-        "b": "Npsaxydu6",
-        "groupId": "Dover-Morristown",
-        "flags": 4
       },
       "Spsaxmz8s": {
         "a": "Npsaxsbct",
@@ -6610,6 +6660,7 @@
       "Spsaxncdv": {
         "a": "Npsaxsmru",
         "b": "Npsax42no",
+        "groupId": "",
         "speedLimit": 25
       },
       "Spsaxncst": {
@@ -6666,6 +6717,11 @@
         "a": "Npsaxg96u",
         "b": "Npsaxfeh2",
         "groupId": ""
+      },
+      "Spsaxnn7k": {
+        "a": "Npsaxqbx0",
+        "b": "Npsaxuecf",
+        "groupId": "Dover-Morristown"
       },
       "Spsaxnpkf": {
         "a": "Npsax12z2",
@@ -6730,11 +6786,6 @@
         "b": "Npsax0jk5",
         "groupId": ""
       },
-      "Spsaxol28": {
-        "a": "Npsax5iiz",
-        "b": "Npsax4ijq",
-        "groupId": "Dover-Morristown"
-      },
       "Spsaxoobk": {
         "a": "Npsaxdqkd",
         "b": "Npsaxfoka",
@@ -6777,6 +6828,12 @@
         "a": "Npsaxe1bd",
         "b": "Npsax28yp",
         "groupId": ""
+      },
+      "Spsaxow5k": {
+        "a": "Npsaxwyc7",
+        "b": "Npsax19h6",
+        "groupId": "Dover-Morristown",
+        "flags": 4
       },
       "Spsaxow7e": {
         "a": "Npsaxzova",
@@ -6912,6 +6969,11 @@
         "groupId": "",
         "speedLimit": 15,
         "flags": 16
+      },
+      "Spsaxq6x2": {
+        "a": "Npsaxxe5x",
+        "b": "Npsaxcafx",
+        "groupId": "Dover-Morristown"
       },
       "Spsaxq8rm": {
         "a": "Npsaxt0hx",
@@ -7095,7 +7157,8 @@
       },
       "Spsaxreie": {
         "a": "Npsaxkwhb",
-        "b": "Npsax1yuk"
+        "b": "Npsax1yuk",
+        "groupId": ""
       },
       "Spsaxrghg": {
         "a": "Npsaxxcte",
@@ -7152,12 +7215,6 @@
         "a": "Npsax16yd",
         "b": "Npsaxsu3v",
         "groupId": ""
-      },
-      "Spsaxroqc": {
-        "a": "Npsaxydu6",
-        "b": "Npsax19h6",
-        "groupId": "Dover-Morristown",
-        "flags": 4
       },
       "Spsaxrqbk": {
         "a": "Npsaxlygd",
@@ -7362,7 +7419,8 @@
       },
       "Spsaxtc4o": {
         "a": "Npsaxlhr1",
-        "b": "Npsaxile8"
+        "b": "Npsaxile8",
+        "groupId": ""
       },
       "Spsaxtfe0": {
         "a": "Npsaxmn5c",
@@ -7433,6 +7491,11 @@
         "a": "Npsax202l",
         "b": "Npsaxwp4m",
         "groupId": ""
+      },
+      "Spsaxty2o": {
+        "a": "Npsaxjrdw",
+        "b": "Npsaxru9p",
+        "groupId": "Dover-Morristown"
       },
       "Spsaxtyoa": {
         "a": "Npsaxha6j",
@@ -7716,7 +7779,8 @@
       },
       "Spsaxw5nu": {
         "a": "Npsaxile8",
-        "b": "Npsaxa58d"
+        "b": "Npsaxa58d",
+        "groupId": ""
       },
       "Spsaxw605": {
         "a": "Npsaxl40g",
@@ -7852,7 +7916,8 @@
       },
       "Spsaxx121": {
         "a": "Npsaxm6i4",
-        "b": "Npsax79g4"
+        "b": "Npsax79g4",
+        "groupId": ""
       },
       "Spsaxx16j": {
         "a": "Npsax2ezc",
@@ -7917,7 +7982,8 @@
       },
       "Spsaxxl85": {
         "a": "Npsax2ztf",
-        "b": "Npsaxscr2"
+        "b": "Npsaxscr2",
+        "groupId": ""
       },
       "Spsaxxnze": {
         "a": "Npsaxh0vt",
@@ -7939,7 +8005,8 @@
       },
       "Spsaxxxi2": {
         "a": "Npsaxjjzc",
-        "b": "Npsax5arh"
+        "b": "Npsax5arh",
+        "groupId": ""
       },
       "Spsaxxym6": {
         "a": "Npsax5w82",
@@ -8159,11 +8226,6 @@
         "groupId": "",
         "flags": 16
       },
-      "Spsaxzf1q": {
-        "a": "Npsaxxe5x",
-        "b": "Npsaxdrej",
-        "groupId": "Dover-Morristown"
-      },
       "Spsaxzgj0": {
         "a": "Npsax9ils",
         "b": "Npsax65rq",
@@ -8212,6 +8274,11 @@
         "b": "Npsaxi32y",
         "groupId": "",
         "speedLimit": 15
+      },
+      "Spsaxztwy": {
+        "a": "Npsaxzfkb",
+        "b": "Npsaxjrdw",
+        "groupId": "Dover-Morristown"
       },
       "Spsaxzuyd": {
         "a": "Npsaxt934",
@@ -9716,12 +9783,12 @@
     },
     "curvemask": {
       "kind": "CurveMask",
-      "positionA":[-0.29125905,-0.0110321045,-22.9285164],
+      "positionA":[1.14903069,-0.0110321045,-22.51709],
       "rotationA":[0.0,0.0,0.0],
       "sizeA": 1.0,
-      "positionB":[1.10868168,-0.212913513,69.08258],
+      "positionB":[1.88396215,-0.212913513,54.824398],
       "rotationB":[0.0,180.0,0.0],
-      "sizeB": 1.0,
+      "sizeB": 0.5,
       "radiusNoise": 0.0,
       "noiseScale": 1.0,
       "order": 0,
