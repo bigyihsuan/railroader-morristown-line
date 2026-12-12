@@ -494,7 +494,8 @@
       },
       "Npsax4r07": {
         "position":[-5950.537,170.108,9751.561],
-        "rotation":[0.208,86.4756,-0.0563]
+        "rotation":[0.208,86.4756,-0.0563],
+        "flipSwitchStand": true
       },
       "Npsax4rgy": {
         "position":[5242.945,60.941,2913.183],
@@ -645,10 +646,6 @@
       "Npsax61eh": {
         "position":[-589.829,160.847,9625.016],
         "rotation":[0.1308,300.7942,-0.0725]
-      },
-      "Npsax62ed": {
-        "position":[-6328.96,171.337,9636.142],
-        "rotation":[0.0,81.93,0.0]
       },
       "Npsax63wa": {
         "position":[-2602.231,164.926,9036.677],
@@ -1040,6 +1037,10 @@
       "Npsaxa4ls": {
         "position":[-5725.903,169.183,9734.269],
         "rotation":[0.1685,106.4681,0.0]
+      },
+      "Npsaxa58d": {
+        "position":[-5610.037,168.349,9581.073],
+        "rotation":[0.0,302.3052,0.0]
       },
       "Npsaxa6pf": {
         "position":[-343.001,96.012,1231.679],
@@ -1636,8 +1637,8 @@
         "rotation":[0.0,276.75,0.0]
       },
       "Npsaxg1na": {
-        "position":[-6253.982,171.406,9664.171],
-        "rotation":[0.0,71.23,0.0]
+        "position":[-6241.092,171.317,9668.588],
+        "rotation":[0.6981,70.9576,0.0]
       },
       "Npsaxg1z0": {
         "position":[7202.331,75.01,-8122.611],
@@ -1976,6 +1977,10 @@
         "position":[-7118.978,175.672,9595.367],
         "rotation":[0.0,81.95,0.0]
       },
+      "Npsaxile8": {
+        "position":[-5653.222,168.349,9608.379],
+        "rotation":[0.0,122.3052,0.0]
+      },
       "Npsaxinqx": {
         "position":[-5650.252,168.754,9693.926],
         "rotation":[0.0,295.6169,0.0]
@@ -2060,10 +2065,6 @@
         "position":[-6217.027,170.861,9694.04],
         "rotation":[0.0,81.86,0.0]
       },
-      "Npsaxjiaj": {
-        "position":[-6285.914,171.337,9642.245],
-        "rotation":[0.0,81.93,0.0]
-      },
       "Npsaxjjzc": {
         "position":[-6114.246,170.502,9725.354],
         "rotation":[-0.9323,253.7328,0.0384],
@@ -2084,6 +2085,10 @@
       "Npsaxjup2": {
         "position":[7019.827,75.636,-6113.86],
         "rotation":[-0.185,287.4626,0.0006]
+      },
+      "Npsaxjvs7": {
+        "position":[-5898.102,169.944,9750.428],
+        "rotation":[-0.1502,275.7296,0.0612]
       },
       "Npsaxjxre": {
         "position":[5232.417,60.876,2909.898],
@@ -2212,6 +2217,10 @@
       "Npsaxlg55": {
         "position":[-301.641,96.474,1418.425],
         "rotation":[0.0,11.02,0.0]
+      },
+      "Npsaxlhr1": {
+        "position":[-5704.399,168.132,9654.276],
+        "rotation":[-0.1596,318.041,0.0]
       },
       "Npsaxliqk": {
         "position":[7867.932,58.717,2146.142],
@@ -3170,6 +3179,10 @@
         "position":[-6652.429,173.572,9648.051],
         "rotation":[0.8602,87.399,0.028],
         "flipSwitchStand": true
+      },
+      "Npsaxx8we": {
+        "position":[-5727.383,168.228,9679.84],
+        "rotation":[-0.1596,318.041,0.0]
       },
       "Npsaxxctc": {
         "position":[-318.586,124.656,3610.042],
@@ -5556,6 +5569,10 @@
         "b": "Npsaxlyiw",
         "groupId": "Dover-Morristown"
       },
+      "Spsaxhr0n": {
+        "a": "Npsaxx8we",
+        "b": "Npsaxjvs7"
+      },
       "Spsaxi00z": {
         "a": "Npsax0iaf",
         "b": "Npsaxumb6",
@@ -5591,6 +5608,10 @@
         "groupId": "",
         "speedLimit": 15,
         "flags": 16
+      },
+      "Spsaxi5di": {
+        "a": "Npsaxlhr1",
+        "b": "Npsaxx8we"
       },
       "Spsaxi5u6": {
         "a": "Npsaxdrej",
@@ -6045,6 +6066,10 @@
         "b": "Npsaxmmgp",
         "groupId": "",
         "flags": 16
+      },
+      "Spsaxlw3w": {
+        "a": "Npsaxjvs7",
+        "b": "Npsax4r07"
       },
       "Spsaxly39": {
         "a": "Npsaxs3u9",
@@ -6951,6 +6976,10 @@
         "b": "Npsaxyaxk",
         "groupId": ""
       },
+      "Spsaxtc4o": {
+        "a": "Npsaxlhr1",
+        "b": "Npsaxile8"
+      },
       "Spsaxtfe0": {
         "a": "Npsaxmn5c",
         "b": "Npsax1qas",
@@ -7268,6 +7297,10 @@
         "a": "Npsaxhyd7",
         "b": "Npsaxqbkj",
         "groupId": "Dover-Morristown"
+      },
+      "Spsaxw5nu": {
+        "a": "Npsaxile8",
+        "b": "Npsaxa58d"
       },
       "Spsaxw605": {
         "a": "Npsaxl40g",
