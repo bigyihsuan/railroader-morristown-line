@@ -9105,8 +9105,16 @@
                 "carTypeFilter": "*"
               }
             }
+          },
+          "station-summit": {
+            "name": "Summit",
+            "position":[9814.814,111.403282,-8903.619],
+            "usesContract": false,
+            "trackSpans": {},
+            "components": {}
           }
-        }
+        },
+        "reportStation": "station-summit"
       },
       "area-main-09-short-hills": {
         "name": "Short Hills",
@@ -9949,6 +9957,28 @@
           "basePopulation": 50
         }
       },
+      "station-summit": {
+        "code": "SUM",
+        "name": "Summit",
+        "passengerStop": {
+          "industry": "station-summit",
+          "trackSpans": {
+            "span-1": [
+              "Spsaxpcmm|b|7.086182",
+              "Spsaxpcmm|a|50.87632"
+            ],
+            "span-2": [
+              "Spsax9p5r|a|49.75585",
+              "Spsax9p5r|b|7.903595"
+            ],
+            "span-wall": [
+              "Spsaxkq4j|b|7.002258",
+              "Spsaxkq4j|a|1.343399"
+            ]
+          },
+          "basePopulation": 1700
+        }
+      },
       "station-whippany": {
         "code": "WHP",
         "name": "Whippany",
@@ -9972,6 +10002,9 @@
       "line-main": {
         "name": "Morristown Line",
         "stations": {
+          "k": {
+            "station": "station-summit"
+          },
           "u": {
             "station": "station-convent-station",
             "traverseTimeToNext": 240
@@ -10403,7 +10436,7 @@
     "prop-30": {
       "kind": "Prop",
       "identifier": "rr/depot-ridgeville",
-      "position":[9814.625,118.168327,-8893.853],
+      "position":[9823.245,111.403549,-8900.648],
       "rotation":[0.0,286.7809,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsax07ud"
@@ -11289,6 +11322,17 @@
       "rotation":[0.0,359.36,0.0],
       "scale":[1.37631571,2.45892644,1.41366518],
       "folder": "Fpsax7wx1"
+    },
+    "station-agent-summit": {
+      "kind": "Builtin",
+      "builtinId": "station-agent",
+      "params": {
+        "station": "station-summit"
+      },
+      "position":[9819.462,113.848892,-8903.717],
+      "rotation":[0.0,286.781,0.0],
+      "scale":[2.0,3.5,3.0],
+      "folder": "Fpsax07ud"
     },
     "station-agent-whippany": {
       "kind": "Builtin",
