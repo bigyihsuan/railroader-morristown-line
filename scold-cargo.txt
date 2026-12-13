@@ -19,6 +19,7 @@ scold/automobiles
 scold/automotive-frames
 scold/aviation-fuel
 scold/bag-firewood
+scold/barbed-wire
 scold/barley
 scold/barrels
 scold/beer
@@ -54,7 +55,6 @@ scold/bulk-molasses
 scold/bunker-c
 scold/bunker-c-oil
 scold/burlap-bags
-scold/barbed-wire
 scold/cabbage
 scold/cable-reel
 scold/camp-supplies
@@ -64,6 +64,7 @@ scold/car-bodies
 scold/cardboard-boxes
 scold/cast-iron
 scold/cement
+scold/ceramics
 scold/charcoal
 scold/charcoal-bags
 scold/charcoal-briquettes
@@ -71,6 +72,7 @@ scold/chickens
 scold/chickens-export
 scold/cinders
 scold/cinnabar
+scold/citrus-oil
 scold/clay
 scold/clothes
 scold/coal-gas
@@ -104,10 +106,8 @@ scold/cows
 scold/cows-export
 scold/crates
 scold/creosote
-scold/curly-fries
-scold/citrus-oil
-scold/ceramics
 scold/culm
+scold/curly-fries
 scold/dairy-product
 scold/davenport-cable
 scold/ddt
@@ -168,9 +168,9 @@ scold/high-carbon-coil-h
 scold/high-carbon-coil-l
 scold/high-carbon-coil-m
 scold/high-strength-steel
+scold/hinges
 scold/hops
 scold/hydrofluoric-acid
-scold/hinges
 scold/idahoforest
 scold/industrial-diamonds
 scold/ink
@@ -196,6 +196,7 @@ scold/low-carbon-coil-l
 scold/low-carbon-coil-m
 scold/lube-oil
 scold/lumber-veneer
+scold/magnesium-oxide
 scold/malt
 scold/meat
 scold/medicine
@@ -203,9 +204,9 @@ scold/mercury
 scold/metal-beam1
 scold/metal-beam2
 scold/metal-beam3
+scold/metal-hardware
 scold/metal-pipes
 scold/metal-pipes2
-scold/metal-hardware
 scold/mica
 scold/milk-bottled
 scold/milk-cans
@@ -227,13 +228,12 @@ scold/molten-slag
 scold/molten-tin
 scold/molten-titanium
 scold/munitions
-scold/magnesium-oxide
+scold/nails
 scold/naptha
 scold/nickle-concentrate
 scold/nickle-ore
 scold/nitric-acid
 scold/non-ferrous-metal
-scold/nails
 scold/none
 scold/oak-boat
 scold/oak-logs
@@ -255,6 +255,8 @@ scold/paint
 scold/pallets
 scold/paper-bags
 scold/paper-rolls
+scold/paper-rolls
+scold/paper-rolls-bleached
 scold/phosphate-mineral
 scold/pickle-brine
 scold/pig-iron
@@ -266,6 +268,7 @@ scold/pit-sand
 scold/plastic
 scold/plastic-bags
 scold/plastics
+scold/poly-pellets
 scold/polyethylene
 scold/potash
 scold/potatoes
@@ -276,9 +279,6 @@ scold/printed-paper
 scold/produce
 scold/propane
 scold/pyrite
-scold/paper-rolls
-scold/paper-rolls-bleached
-scold/poly-pellets
 scold/railway-bogie
 scold/raw-milk
 scold/raw-taconite
@@ -298,6 +298,7 @@ scold/rosin
 scold/rubber
 scold/sacks
 scold/salt
+scold/salt-cake
 scold/sand
 scold/sawdust
 scold/scrap-metal
@@ -318,6 +319,7 @@ scold/slag-small
 scold/slag-solid
 scold/small-metal-pipes
 scold/small-steel-pipes-short
+scold/smart-siding
 scold/soap
 scold/soda-ash
 scold/sodium-hydroxide
@@ -328,6 +330,7 @@ scold/stainess-coil-avg
 scold/stainess-coil-h
 scold/stainess-coil-l
 scold/stainess-coil-m
+scold/staples
 scold/steel
 scold/steel-bands
 scold/steel-bridge-girder
@@ -338,12 +341,10 @@ scold/sugar
 scold/sugar-beets
 scold/sulfur-pyrite
 scold/sulfuric-acid
-scold/staples
-scold/salt-cake
-scold/smart-siding
 scold/taconite-pellets
 scold/talc
 scold/talc2
+scold/tall-oil
 scold/tannin
 scold/tar
 scold/tarped-machinery-load
@@ -361,6 +362,7 @@ scold/tnt
 scold/tobacco
 scold/tobacco-products
 scold/toluene
+scold/tomato-paste
 scold/tools
 scold/tractors
 scold/train-trucks
@@ -368,8 +370,6 @@ scold/train-wheels
 scold/trash
 scold/trucks
 scold/turpentine
-scold/tall-oil
-scold/tomato-paste
 scold/untreated-ties
 scold/uranium-ore
 scold/urea-formaldehyde-resin
