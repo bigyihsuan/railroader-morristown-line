@@ -10035,14 +10035,31 @@
         "radius": 1000.0,
         "tagColor": "0f8554",
         "position":[4968.95459,79.4273758,-4411.794],
-        "industries": {}
+        "industries": {
+          "station-madison": {
+            "name": "Madison",
+            "position":[4981.025,79.9942,-4414.093],
+            "usesContract": false,
+            "trackSpans": {},
+            "components": {}
+          }
+        },
+        "reportStation": "main-06-madison"
       },
       "area-main-07-chatham": {
         "name": "Chatham",
         "radius": 1000.0,
         "tagColor": "0f8554",
         "position":[7548.16162,74.27948,-6314.941],
-        "industries": {}
+        "industries": {
+          "station-chatham": {
+            "name": "Chatham",
+            "position":[7517.83545,74.29345,-6297.512],
+            "usesContract": false,
+            "trackSpans": {},
+            "components": {}
+          }
+        }
       },
       "area-main-08-summit": {
         "name": "Summit",
@@ -10790,6 +10807,24 @@
       }
     },
     "stations": {
+      "area-main-07-chatham": {
+        "code": "CTM",
+        "name": "Chatham",
+        "passengerStop": {
+          "industry": "station-chatham",
+          "trackSpans": {
+            "span1": [
+              "Spsax2sd4|a|1.759219",
+              "Spsax2sd4|b|1.687027"
+            ],
+            "span2": [
+              "Spsaxxkwp|a|1.391358",
+              "Spsaxxkwp|b|1.451614"
+            ]
+          },
+          "basePopulation": 100
+        }
+      },
       "main-00-dover": {
         "code": "DOV",
         "name": "Dover",
@@ -10906,6 +10941,24 @@
           "basePopulation": 50
         }
       },
+      "main-06-madison": {
+        "code": "MAD",
+        "name": "Madison",
+        "passengerStop": {
+          "industry": "station-madison",
+          "trackSpans": {
+            "span1": [
+              "Spsaxgq8g|a|9.700478",
+              "Spsaxgq8g|b|10.38507"
+            ],
+            "span2": [
+              "Spsax6pxu|a|8.58141",
+              "Spsax6pxu|b|9.759583"
+            ]
+          },
+          "basePopulation": 100
+        }
+      },
       "main-08-summit": {
         "code": "SUM",
         "name": "Summit",
@@ -11011,11 +11064,17 @@
       "line-main": {
         "name": "Morristown Line",
         "stations": {
-          "f": {
+          "b": {
             "station": "main-09-short-hills"
           },
-          "k": {
+          "bn": {
             "station": "main-08-summit"
+          },
+          "c": {
+            "station": "area-main-07-chatham"
+          },
+          "d": {
+            "station": "main-06-madison"
           },
           "u": {
             "station": "main-05-convent-station",
@@ -11517,6 +11576,14 @@
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsax9mmo"
     },
+    "prop-39": {
+      "kind": "Prop",
+      "identifier": "rr/depot-ridgeville",
+      "position":[4980.80664,79.9892349,-4417.113],
+      "rotation":[0.0,144.4929,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxyz28"
+    },
     "prop-4": {
       "kind": "Prop",
       "identifier": "rr/power-house-stack",
@@ -11524,6 +11591,14 @@
       "rotation":[0.0,308.551,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxnbot"
+    },
+    "prop-40": {
+      "kind": "Prop",
+      "identifier": "rr/depot-ridgeville",
+      "position":[7519.931,74.46456,-6296.565],
+      "rotation":[0.0,115.49,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsax14gf"
     },
     "prop-5": {
       "kind": "Prop",
@@ -12255,6 +12330,28 @@
       "scale":[3.0,3.75,3.0],
       "folder": "Fpsax9mmo"
     },
+    "station-agent-2": {
+      "kind": "Builtin",
+      "builtinId": "station-agent",
+      "params": {
+        "station": "main-06-madison"
+      },
+      "position":[4985.365,81.90269,-4417.468],
+      "rotation":[0.0,144.493,0.0],
+      "scale":[3.0,3.5,3.0],
+      "folder": "Fpsaxyz28"
+    },
+    "station-agent-3": {
+      "kind": "Builtin",
+      "builtinId": "station-agent",
+      "params": {
+        "station": "area-main-07-chatham"
+      },
+      "position":[7523.949,76.35579,-6294.67432],
+      "rotation":[0.0,115.49,0.0],
+      "scale":[3.0,3.5,3.0],
+      "folder": "Fpsax14gf"
+    },
     "station-agent-cedar-knolls": {
       "kind": "Builtin",
       "builtinId": "station-agent",
@@ -12431,6 +12528,10 @@
       "name": "Summit",
       "parent": "Fpsax7olz"
     },
+    "Fpsax14gf": {
+      "name": "Chatham",
+      "parent": "Fpsax7olz"
+    },
     "Fpsax27dm": {
       "name": "Dover",
       "parent": "Fpsax7olz"
@@ -12488,6 +12589,10 @@
     },
     "Fpsaxy6mi": {
       "name": "Morris Plains",
+      "parent": "Fpsax7olz"
+    },
+    "Fpsaxyz28": {
+      "name": "Madison",
       "parent": "Fpsax7olz"
     }
   }
