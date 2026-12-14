@@ -143,8 +143,8 @@
         "rotation":[-0.537,155.9218,0.0002]
       },
       "Npsax17ow": {
-        "position":[5538.175,64.047,2854.378],
-        "rotation":[-1.0777,101.0781,0.0]
+        "position":[5538.176,64.056,2854.387],
+        "rotation":[-0.7271,101.4025,0.0]
       },
       "Npsax18nu": {
         "position":[-2875.723,167.842,8946.201],
@@ -180,8 +180,8 @@
         "flipSwitchStand": true
       },
       "Npsax1i7g": {
-        "position":[638.65,87.929,576.393],
-        "rotation":[-0.0674,266.172,0.0002]
+        "position":[638.65,88.537,576.393],
+        "rotation":[0.0669,266.172,0.0002]
       },
       "Npsax1itf": {
         "position":[11551.8643,57.732,2415.656],
@@ -305,6 +305,10 @@
       "Npsax2kp2": {
         "position":[-6514.103,171.659,9655.633],
         "rotation":[0.0,81.86,0.0]
+      },
+      "Npsax2m30": {
+        "position":[5952.948,63.965,2770.933],
+        "rotation":[-0.967,281.4332,0.0113]
       },
       "Npsax2n8g": {
         "position":[-49.193,101.375,136.023],
@@ -494,8 +498,8 @@
         "rotation":[0.0,320.9865,0.0]
       },
       "Npsax40i4": {
-        "position":[477.52,88.348,565.592],
-        "rotation":[-0.2101,266.1471,-0.0001]
+        "position":[477.52,88.677,565.592],
+        "rotation":[-0.026,266.1471,-0.0001]
       },
       "Npsax41iv": {
         "position":[2935.286,79.809,2710.472],
@@ -674,7 +678,7 @@
       },
       "Npsax5grf": {
         "position":[6629.511,55.97,2677.273],
-        "rotation":[0.0785,273.2073,0.0]
+        "rotation":[-0.2171,273.2073,0.0]
       },
       "Npsax5gva": {
         "position":[-6367.321,171.337,9640.95],
@@ -832,7 +836,7 @@
         "rotation":[0.8954,41.5295,0.1297]
       },
       "Npsax6zjh": {
-        "position":[6390.858,55.448,2688.158],
+        "position":[6390.858,55.477,2688.158],
         "rotation":[0.4835,264.0503,0.0403]
       },
       "Npsax70js": {
@@ -885,8 +889,8 @@
         "rotation":[0.9537,272.0785,0.0985]
       },
       "Npsax7aq6": {
-        "position":[5549.764,64.269,2852.109],
-        "rotation":[-0.7091,101.4192,0.0]
+        "position":[5549.754,64.206,2852.052],
+        "rotation":[-0.7271,101.4025,0.0]
       },
       "Npsax7bdg": {
         "position":[9204.475,107.319,-8730.859],
@@ -979,7 +983,7 @@
       },
       "Npsax874s": {
         "position":[6981.746,54.108,2658.914],
-        "rotation":[-0.5839,272.9799,0.0004]
+        "rotation":[-0.1363,272.9799,0.0004]
       },
       "Npsax882k": {
         "position":[10281.1318,111.178,-9076.358],
@@ -1231,8 +1235,8 @@
         "rotation":[-0.1736,93.0418,0.0]
       },
       "Npsaxajg9": {
-        "position":[638.656,87.929,572.026],
-        "rotation":[-0.0616,265.91,0.0]
+        "position":[638.656,88.536,572.026],
+        "rotation":[0.0669,265.91,0.0]
       },
       "Npsaxakh5": {
         "position":[-7909.101,185.091,10832.5859],
@@ -1340,7 +1344,7 @@
       },
       "Npsaxbej9": {
         "position":[5335.629,61.434,2895.237],
-        "rotation":[0.2745,281.5373,0.0]
+        "rotation":[0.7271,281.4025,0.0]
       },
       "Npsaxbejn": {
         "position":[-4616.03,167.401,9129.919],
@@ -1402,7 +1406,7 @@
       },
       "Npsaxbxuf": {
         "position":[5931.255,64.304,2770.381],
-        "rotation":[-0.8912,281.5407,0.0]
+        "rotation":[-0.8913,281.5407,0.0]
       },
       "Npsaxc1un": {
         "position":[106.771,150.222,7580.655],
@@ -1606,7 +1610,7 @@
       },
       "Npsaxdqs3": {
         "position":[7725.581,55.073,2619.349],
-        "rotation":[0.0404,273.0417,0.0]
+        "rotation":[0.1561,273.0417,0.0]
       },
       "Npsaxdrej": {
         "position":[-833.752,160.95,9661.81],
@@ -3053,7 +3057,7 @@
       },
       "Npsaxqtth": {
         "position":[5783.008,66.864,2805.021],
-        "rotation":[-0.9102,281.3575,0.0017]
+        "rotation":[-0.7742,281.3575,0.0017]
       },
       "Npsaxqutf": {
         "position":[5480.343,58.004,2638.304],
@@ -3093,7 +3097,7 @@
       },
       "Npsaxr3q3": {
         "position":[6116.525,61.05,2737.092],
-        "rotation":[0.9784,102.0036,-0.012]
+        "rotation":[1.0799,102.0036,-0.012]
       },
       "Npsaxr8xo": {
         "position":[12557.2451,66.27,-7900.795],
@@ -3247,8 +3251,8 @@
         "flipSwitchStand": true
       },
       "Npsaxsijt": {
-        "position":[6394.04,55.549,2690.822],
-        "rotation":[-0.2433,274.4962,0.0295]
+        "position":[6388.193,55.65,2691.294],
+        "rotation":[-0.9919,274.7425,0.0273]
       },
       "Npsaxskz1": {
         "position":[10026.24,111.997,-8981.17],
@@ -3560,7 +3564,7 @@
         "flipSwitchStand": true
       },
       "Npsaxvbvj": {
-        "position":[7771.188,54.608,2616.94],
+        "position":[7771.188,55.132,2616.94],
         "rotation":[0.0743,273.0233,0.0]
       },
       "Npsaxvc53": {
@@ -3829,6 +3833,10 @@
         "position":[11429.7813,84.369,-8144.387],
         "rotation":[-0.9336,208.82,-0.0555]
       },
+      "Npsaxy7xe": {
+        "position":[6527.816,55.831,2682.971],
+        "rotation":[0.0785,273.2074,0.0]
+      },
       "Npsaxy8gp": {
         "position":[11142.8008,61.019,2410.196],
         "rotation":[-0.4201,242.1362,0.0]
@@ -3874,8 +3882,8 @@
         "rotation":[0.1655,81.86,0.0]
       },
       "Npsaxyf3a": {
-        "position":[478.283,88.348,560.678],
-        "rotation":[0.0616,265.91,0.0]
+        "position":[478.283,88.712,560.678],
+        "rotation":[-0.0262,265.91,0.0]
       },
       "Npsaxyffj": {
         "position":[-5149.92,168.258,9373.033],
@@ -4012,7 +4020,7 @@
       },
       "Npsaxzl1p": {
         "position":[5743.834,66.719,2812.91],
-        "rotation":[0.7091,281.4192,0.0]
+        "rotation":[0.7271,281.4025,0.0]
       },
       "Npsaxzmlu": {
         "position":[-6234.822,171.257,9716.857],
@@ -4214,6 +4222,12 @@
         "b": "Npsaxbkul",
         "groupId": "Dover-Morristown"
       },
+      "Spsax1c0m": {
+        "a": "Npsaxy7xe",
+        "b": "Npsaxy33c",
+        "groupId": "Whippany Branch",
+        "speedLimit": 35
+      },
       "Spsax1c8y": {
         "a": "Npsaxnyhp",
         "b": "Npsaxhxjm",
@@ -4321,12 +4335,6 @@
         "b": "Npsaxu7m5",
         "groupId": "Whippany Branch",
         "speedLimit": 25
-      },
-      "Spsax238r": {
-        "a": "Npsax5grf",
-        "b": "Npsaxy33c",
-        "groupId": "Whippany Branch",
-        "speedLimit": 35
       },
       "Spsax23ao": {
         "a": "Npsaxfsxm",
@@ -5743,6 +5751,12 @@
         "speedLimit": 25,
         "flags": 16
       },
+      "Spsaxbsc0": {
+        "a": "Npsax2m30",
+        "b": "Npsaxqtth",
+        "groupId": "Whippany Branch",
+        "speedLimit": 35
+      },
       "Spsaxbsit": {
         "a": "Npsax7c96",
         "b": "Npsaxug93",
@@ -7090,12 +7104,6 @@
         "groupId": "",
         "flags": 2
       },
-      "Spsaxkcyg": {
-        "a": "Npsaxgse9",
-        "b": "Npsaxqtth",
-        "groupId": "Whippany Branch",
-        "speedLimit": 35
-      },
       "Spsaxkfec": {
         "a": "Npsaxbt0e",
         "b": "Npsax1ugp",
@@ -7380,6 +7388,12 @@
         "b": "Npsax6r3n",
         "groupId": "",
         "flags": 2
+      },
+      "Spsaxm9na": {
+        "a": "Npsax5grf",
+        "b": "Npsaxy7xe",
+        "groupId": "Whippany Branch",
+        "speedLimit": 35
       },
       "Spsaxm9sd": {
         "a": "Npsaxpxb7",
@@ -8807,6 +8821,12 @@
         "a": "Npsaxqfa2",
         "b": "Npsaxvzlm",
         "groupId": ""
+      },
+      "Spsaxvrt1": {
+        "a": "Npsaxgse9",
+        "b": "Npsax2m30",
+        "groupId": "Whippany Branch",
+        "speedLimit": 35
       },
       "Spsaxvt4r": {
         "a": "Npsaxgsds",
