@@ -1,16 +1,13 @@
-#5F4690 dover
-#1D6996 denville, mt tabor
-#38A6A5 morris plains
-#0F8554 morristown, convent
-#73AF48 madison, chatham
-#EDAD08 summit, short hills, maplewood
-#E17C05 south orange, mountain, highland
-#CC503E orange, brick church
-#94346E east orange, roseville
-#6F4070 newark
-#994E95 hoboken
+#1D6996 [dover]
+#38A6A5 denville, mt tabor, morris plains
+#0F8554 [morristown], convent, madison, chatham
+#73AF48 [summit], short hills, millburn, maplewood
+#EDAD08 [south orange], mountain, highland ave
+#E17C05 [orange], brick church, east orange, grove street
+#CC503E roseville avenue, newark, [harrison]
+#94346E [hoboken]
 
-#663300 cedar knolls
-#663355 whippany
-#6633aa east hanover
-#6633ee roseland
+#6F4070 cedar knolls
+#994E95 whippany
+#5F4690 east hanover
+#666666 roseland
