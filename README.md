@@ -148,8 +148,10 @@ A turntable is included for turning locomotives.
 
 (TODO when the devs implement milestones)
 
-1. 1836: Newark + Meadowlands to Orange
-1. 1838: Newark to Morristown
+1. 1836: Newark to Orange
+1. 1838: Orange to Morristown
+   1. Orange to Summit
+   1. Summit to Morristown
 1. 1848: Morristown to Dover
 1. 1877: North Bergen Tunnel
 1. 1885: Hoboken Terminal
