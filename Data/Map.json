@@ -10134,7 +10134,7 @@
       "area-whippany-0-cedar-knolls": {
         "name": "Cedar Knolls",
         "radius": 1000.0,
-        "tagColor": "663300",
+        "tagColor": "6f4070",
         "position":[2228.77539,79.91759,2374.62622],
         "industries": {
           "industry-abc": {
@@ -10317,7 +10317,7 @@
       "area-whippany-1": {
         "name": "Whippany",
         "radius": 1000.0,
-        "tagColor": "663355",
+        "tagColor": "994e95",
         "position":[5211.74658,60.1435,2915.03955],
         "industries": {
           "industry-channel-lumber": {
@@ -10673,7 +10673,7 @@
       "area-whippany-2-east-hanover": {
         "name": "East Hanover",
         "radius": 1000.0,
-        "tagColor": "6633aa",
+        "tagColor": "5f4690",
         "position":[9160.506,68.46569,2551.835],
         "industries": {
           "industry-east-hanover": {
@@ -10689,7 +10689,7 @@
       "area-whippany-3-roseland": {
         "name": "Roseland",
         "radius": 1000.0,
-        "tagColor": "6633ee",
+        "tagColor": "666666",
         "position":[12217.4521,63.0690346,2391.6875],
         "industries": {
           "industry-givaudan": {
