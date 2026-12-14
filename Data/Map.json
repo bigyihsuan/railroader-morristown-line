@@ -2208,7 +2208,7 @@
         "rotation":[0.0,96.75,0.0]
       },
       "Npsaxi4g5": {
-        "position":[-66.963,101.691,220.677],
+        "position":[-73.135,101.542,234.499],
         "rotation":[-0.5644,155.9393,0.0]
       },
       "Npsaxi60j": {
@@ -3393,10 +3393,6 @@
         "position":[-3410.176,169.644,9274.625],
         "rotation":[0.1024,297.4505,0.0124]
       },
-      "Npsaxtq2x": {
-        "position":[-55.102,101.922,200.172],
-        "rotation":[-0.5525,146.7492,0.0898]
-      },
       "Npsaxtq4p": {
         "position":[9910.989,111.737,-8936.774],
         "rotation":[0.0869,286.6124,0.0]
@@ -3601,7 +3597,7 @@
         "rotation":[0.0,64.6923,0.0]
       },
       "Npsaxvk90": {
-        "position":[-59.702,101.866,204.416],
+        "position":[-63.78,101.768,213.548],
         "rotation":[-0.5644,155.9374,0.0]
       },
       "Npsaxvmbk": {
@@ -4116,7 +4112,7 @@
       "Spsax063d": {
         "a": "Npsaxgse0",
         "b": "Npsaxalqu",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax07kz": {
         "a": "Npsaxg5ld",
@@ -4154,7 +4150,9 @@
       "Spsax0p5r": {
         "a": "Npsaxha6j",
         "b": "Npsax1fkj",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsax0qkj": {
         "a": "Npsaxamw1",
@@ -4596,7 +4594,9 @@
       "Spsax3qso": {
         "a": "Npsaxi2ic",
         "b": "Npsaxa6pf",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsax3rut": {
         "a": "Npsaxiph6",
@@ -4606,7 +4606,9 @@
       "Spsax3s6c": {
         "a": "Npsax22dq",
         "b": "Npsaxu8ka",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsax3sm9": {
         "a": "Npsaxleu8",
@@ -4622,7 +4624,9 @@
       "Spsax3vjs": {
         "a": "Npsaxwgo4",
         "b": "Npsaxi2ic",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsax3w4d": {
         "a": "Npsaxoz16",
@@ -4900,7 +4904,8 @@
         "a": "Npsaxgtqa",
         "b": "Npsaxvrjw",
         "groupId": "",
-        "speedLimit": 15
+        "speedLimit": 15,
+        "flags": 16
       },
       "Spsax640u": {
         "a": "Npsax4qo5",
@@ -4933,7 +4938,8 @@
       "Spsax69gk": {
         "a": "Npsaxo966",
         "b": "Npsax73xn",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25
       },
       "Spsax6b3q": {
         "a": "Npsaxvcce",
@@ -5058,12 +5064,6 @@
         "b": "Npsax7zc3",
         "groupId": ""
       },
-      "Spsax703p": {
-        "a": "Npsaxi4g5",
-        "b": "Npsaxtq2x",
-        "groupId": "",
-        "speedLimit": 15
-      },
       "Spsax72tb": {
         "a": "Npsaxtjbz",
         "b": "Npsaxm6i4",
@@ -5179,7 +5179,9 @@
       "Spsax7tk7": {
         "a": "Npsax1fkj",
         "b": "Npsaxso02",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsax7tww": {
         "a": "Npsaxhaam",
@@ -5225,7 +5227,9 @@
       "Spsax83pv": {
         "a": "Npsaxu8ka",
         "b": "Npsaxpy4i",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsax843g": {
         "a": "Npsaxdqs3",
@@ -5247,7 +5251,9 @@
       "Spsax8bfd": {
         "a": "Npsax22dq",
         "b": "Npsaxuof6",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsax8bnm": {
         "a": "Npsax9msn",
@@ -5282,7 +5288,7 @@
       "Spsax8k61": {
         "a": "Npsaxalqu",
         "b": "Npsaxi4g5",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsax8kd1": {
         "a": "Npsaxcy7m",
@@ -5336,7 +5342,7 @@
       "Spsax8svi": {
         "a": "Npsax3tfp",
         "b": "Npsaxgse0",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 2
       },
       "Spsax8xl1": {
@@ -5623,7 +5629,9 @@
       "Spsaxap7o": {
         "a": "Npsaxha6j",
         "b": "Npsaxinya",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxaqey": {
         "a": "Npsaxmbgb",
@@ -5918,7 +5926,7 @@
       "Spsaxcogb": {
         "a": "Npsaxvk90",
         "b": "Npsaxxrsh",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "speedLimit": 15,
         "flags": 16
       },
@@ -6518,7 +6526,9 @@
       "Spsaxgfo4": {
         "a": "Npsaxdgai",
         "b": "Npsaxinya",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxgg3n": {
         "a": "Npsaxkqpv",
@@ -6734,7 +6744,7 @@
       "Spsaxi00z": {
         "a": "Npsax0iaf",
         "b": "Npsaxumb6",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "flags": 6
       },
       "Spsaxi09a": {
@@ -7119,7 +7129,9 @@
       "Spsaxkie3": {
         "a": "Npsaxa6pf",
         "b": "Npsaxkbpc",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxkio5": {
         "a": "Npsaxwnj3",
@@ -7217,7 +7229,9 @@
       "Spsaxl5i6": {
         "a": "Npsax2xr4",
         "b": "Npsaxuof6",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxl6fl": {
         "a": "Npsaxy4u9",
@@ -7315,7 +7329,9 @@
       "Spsaxlnla": {
         "a": "Npsaxso9s",
         "b": "Npsaxlg55",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxlnlu": {
         "a": "Npsaxnydz",
@@ -7528,7 +7544,9 @@
       "Spsaxmwn5": {
         "a": "Npsax1fkj",
         "b": "Npsaxwgo4",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxmz8s": {
         "a": "Npsaxsbct",
@@ -7570,7 +7588,8 @@
         "a": "Npsaxxrsh",
         "b": "Npsaxt8n6",
         "groupId": "",
-        "speedLimit": 15
+        "speedLimit": 15,
+        "flags": 16
       },
       "Spsaxn8ew": {
         "a": "Npsax56dh",
@@ -7821,7 +7840,8 @@
         "a": "Npsaxp6lu",
         "b": "Npsax2n8g",
         "groupId": "",
-        "speedLimit": 15
+        "speedLimit": 15,
+        "flags": 16
       },
       "Spsaxp1mq": {
         "a": "Npsaxu0t8",
@@ -7942,7 +7962,7 @@
       "Spsaxpw4u": {
         "a": "Npsaxalqu",
         "b": "Npsaxzqou",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "speedLimit": 25
       },
       "Spsaxpzhr": {
@@ -8108,12 +8128,6 @@
         "b": "Npsaxekda",
         "groupId": ""
       },
-      "Spsaxqx5k": {
-        "a": "Npsaxtq2x",
-        "b": "Npsaxdosc",
-        "groupId": "",
-        "speedLimit": 15
-      },
       "Spsaxqx92": {
         "a": "Npsaxgxfl",
         "b": "Npsax6g7j",
@@ -8176,7 +8190,7 @@
       "Spsaxr9xr": {
         "a": "Npsax0iaf",
         "b": "Npsax3tfp",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxrdfa": {
         "a": "Npsaxem52",
@@ -8545,7 +8559,7 @@
       "Spsaxtw9g": {
         "a": "Npsax73xn",
         "b": "Npsaxwyc7",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "speedLimit": 25
       },
       "Spsaxtx2y": {
@@ -8568,7 +8582,8 @@
       "Spsaxtyoa": {
         "a": "Npsaxha6j",
         "b": "Npsaxo966",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25
       },
       "Spsaxtyss": {
         "a": "Npsax93de",
@@ -9035,7 +9050,7 @@
       "Spsaxwzbz": {
         "a": "Npsaxi4g5",
         "b": "Npsaxvk90",
-        "groupId": "",
+        "groupId": "Dover-Morristown",
         "speedLimit": 15
       },
       "Spsaxwzid": {
@@ -9092,7 +9107,7 @@
       "Spsaxx51m": {
         "a": "Npsax73xn",
         "b": "Npsaxumb6",
-        "groupId": ""
+        "groupId": "Dover-Morristown"
       },
       "Spsaxx6gq": {
         "a": "Npsax8a04",
@@ -9152,6 +9167,12 @@
         "groupId": "Whippany Branch",
         "speedLimit": 15,
         "flags": 16
+      },
+      "Spsaxxq0z": {
+        "a": "Npsaxi4g5",
+        "b": "Npsaxdosc",
+        "groupId": "Dover-Morristown",
+        "speedLimit": 15
       },
       "Spsaxxqsf": {
         "a": "Npsaxfpnp",
@@ -9375,7 +9396,9 @@
       "Spsaxz0kp": {
         "a": "Npsax22dq",
         "b": "Npsaxdgai",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxz1bo": {
         "a": "Npsaxcz3g",
@@ -9449,7 +9472,9 @@
       "Spsaxzpk4": {
         "a": "Npsaxso02",
         "b": "Npsaxso9s",
-        "groupId": ""
+        "groupId": "Dover-Morristown",
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxzqg2": {
         "a": "Npsax43f8",
@@ -9465,7 +9490,8 @@
         "a": "Npsaxl2l0",
         "b": "Npsaxi32y",
         "groupId": "",
-        "speedLimit": 15
+        "speedLimit": 15,
+        "flags": 16
       },
       "Spsaxztm6": {
         "a": "Npsaxog3y",
@@ -9620,7 +9646,7 @@
       "area-main-00-dover": {
         "name": "Dover",
         "radius": 1000.0,
-        "tagColor": "5f4690",
+        "tagColor": "1d6996",
         "position":[-6817.091,173.946671,9661.213],
         "industries": {
           "industry-dover": {
@@ -9825,7 +9851,7 @@
       "area-main-01-denville": {
         "name": "Denville",
         "radius": 500.0,
-        "tagColor": "1d6996",
+        "tagColor": "38a6a5",
         "position":[-625.812,160.4794,9655.045],
         "industries": {
           "industry-denville": {
@@ -9841,7 +9867,7 @@
       "area-main-02-mount-tabor": {
         "name": "Mount Tabor",
         "radius": 300.0,
-        "tagColor": "1d6996",
+        "tagColor": "38a6a5",
         "position":[-630.2236,161.719467,8759.926],
         "industries": {
           "industry-mount-tabor": {
@@ -10007,21 +10033,21 @@
       "area-main-06-madison": {
         "name": "Madison",
         "radius": 1000.0,
-        "tagColor": "73af48",
+        "tagColor": "0f8554",
         "position":[4968.95459,79.4273758,-4411.794],
         "industries": {}
       },
       "area-main-07-chatham": {
         "name": "Chatham",
         "radius": 1000.0,
-        "tagColor": "73af48",
+        "tagColor": "0f8554",
         "position":[7548.16162,74.27948,-6314.941],
         "industries": {}
       },
       "area-main-08-summit": {
         "name": "Summit",
         "radius": 1000.0,
-        "tagColor": "edad08",
+        "tagColor": "73af48",
         "position":[9814.228,117.458649,-8940.162],
         "industries": {
           "industry-hill-city": {
@@ -10075,7 +10101,7 @@
       "area-main-09-short-hills": {
         "name": "Short Hills",
         "radius": 1000.0,
-        "tagColor": "edad08",
+        "tagColor": "73af48",
         "position":[12665.7646,64.4689255,-7978.798],
         "industries": {
           "station-short-hills": {
