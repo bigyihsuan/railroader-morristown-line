@@ -9620,6 +9620,20 @@
   },
   "ops": {
     "areas": {
+      "area-101-hoboken": {
+        "name": "Hoboken",
+        "radius": 1000.0,
+        "tagColor": "ffffff",
+        "position":[37438.18,1.34531784,-6861.873],
+        "industries": {}
+      },
+      "area-102-newark": {
+        "name": "Newark",
+        "radius": 1000.0,
+        "tagColor": "ffffff",
+        "position":[25439.6152,17.7514725,-5462.468],
+        "industries": {}
+      },
       "area-main-00-dover": {
         "name": "Dover",
         "radius": 1000.0,
@@ -9823,7 +9837,7 @@
             }
           }
         },
-        "reportStation": "main-00-dover"
+        "reportStation": "station-dover"
       },
       "area-main-01-denville": {
         "name": "Denville",
@@ -9839,7 +9853,7 @@
             "components": {}
           }
         },
-        "reportStation": "main-01-denville"
+        "reportStation": "station-denville"
       },
       "area-main-02-mount-tabor": {
         "name": "Mount Tabor",
@@ -9855,7 +9869,7 @@
             "components": {}
           }
         },
-        "reportStation": "main-02-mount-tabor"
+        "reportStation": "station-mount-tabor"
       },
       "area-main-03-morris-plains": {
         "name": "Morris Plains",
@@ -9871,7 +9885,7 @@
             "components": {}
           }
         },
-        "reportStation": "main-03-morris-plains"
+        "reportStation": "station-morris-plains"
       },
       "area-main-04-morristown": {
         "name": "Morristown",
@@ -9989,7 +10003,7 @@
             }
           }
         },
-        "reportStation": "main-04-morristown"
+        "reportStation": "station-morristown"
       },
       "area-main-05-convent-station": {
         "name": "Convent Station",
@@ -10005,7 +10019,7 @@
             "components": {}
           }
         },
-        "reportStation": "main-05-convent-station"
+        "reportStation": "station-convent"
       },
       "area-main-06-madison": {
         "name": "Madison",
@@ -10021,7 +10035,7 @@
             "components": {}
           }
         },
-        "reportStation": "main-06-madison"
+        "reportStation": "station-madison"
       },
       "area-main-07-chatham": {
         "name": "Chatham",
@@ -10090,7 +10104,7 @@
             "components": {}
           }
         },
-        "reportStation": "main-08-summit"
+        "reportStation": "station-summit"
       },
       "area-main-09-short-hills": {
         "name": "Short Hills",
@@ -10106,7 +10120,7 @@
             "components": {}
           }
         },
-        "reportStation": "main-09-short-hills"
+        "reportStation": "station-short-hills"
       },
       "area-whippany-0-cedar-knolls": {
         "name": "Cedar Knolls",
@@ -10784,7 +10798,21 @@
       }
     },
     "stations": {
-      "area-main-07-chatham": {
+      "station-cedar-knolls": {
+        "code": "CDK",
+        "name": "Cedar Knolls",
+        "passengerStop": {
+          "industry": "industry-cedar-knolls",
+          "trackSpans": {
+            "span1": [
+              "Spsaxx3um|b|89.61843",
+              "Spsaxx3um|a|1.318195"
+            ]
+          },
+          "basePopulation": 20
+        }
+      },
+      "station-chatham": {
         "code": "CTM",
         "name": "Chatham",
         "passengerStop": {
@@ -10802,7 +10830,43 @@
           "basePopulation": 100
         }
       },
-      "main-00-dover": {
+      "station-convent": {
+        "code": "CON",
+        "name": "Convent",
+        "passengerStop": {
+          "industry": "industry-convent-station",
+          "trackSpans": {
+            "span1": [
+              "Spsaxdiby|b|0.2219238",
+              "Spsaxdiby|a|10.70296"
+            ],
+            "span2": [
+              "Spsaxufi1|a|148.7257",
+              "Spsaxqvl5|b|11.08525"
+            ]
+          },
+          "basePopulation": 50
+        }
+      },
+      "station-denville": {
+        "code": "DEN",
+        "name": "Denville",
+        "passengerStop": {
+          "industry": "industry-denville",
+          "trackSpans": {
+            "span1": [
+              "Spsaxmic9|b|82.56863",
+              "Spsaxmic9|a|2.145621"
+            ],
+            "span2": [
+              "Spsaxj47w|b|79.81901",
+              "Spsaxj47w|a|1.969276"
+            ]
+          },
+          "basePopulation": 60
+        }
+      },
+      "station-dover": {
         "code": "DOV",
         "name": "Dover",
         "passengerStop": {
@@ -10824,43 +10888,39 @@
           "basePopulation": 110
         }
       },
-      "main-01-denville": {
-        "code": "DEN",
-        "name": "Denville",
+      "station-east-hanover": {
+        "code": "EHV",
+        "name": "East Hanover",
         "passengerStop": {
-          "industry": "industry-denville",
+          "industry": "industry-east-hanover",
           "trackSpans": {
             "span1": [
-              "Spsaxmic9|b|82.56863",
-              "Spsaxmic9|a|2.145621"
-            ],
-            "span2": [
-              "Spsaxj47w|b|79.81901",
-              "Spsaxj47w|a|1.969276"
+              "Spsaxttlt|b|7.934082",
+              "Spsaxttlt|a|502.6588"
             ]
           },
-          "basePopulation": 60
+          "basePopulation": 50
         }
       },
-      "main-02-mount-tabor": {
-        "code": "MTT",
-        "name": "Mount Tabor",
+      "station-madison": {
+        "code": "MAD",
+        "name": "Madison",
         "passengerStop": {
-          "industry": "industry-mount-tabor",
+          "industry": "station-madison",
           "trackSpans": {
             "span1": [
-              "Spsaxmabg|a|392.9857",
-              "Spsaxmabg|b|7.928955"
+              "Spsaxgq8g|a|9.700478",
+              "Spsaxgq8g|b|10.38507"
             ],
             "span2": [
-              "Spsaxysh2|b|393.3021",
-              "Spsaxysh2|a|10.82463"
+              "Spsax6pxu|a|8.58141",
+              "Spsax6pxu|b|9.759583"
             ]
           },
-          "basePopulation": 10
+          "basePopulation": 100
         }
       },
-      "main-03-morris-plains": {
+      "station-morris-plains": {
         "code": "MOP",
         "name": "Morris Plains",
         "passengerStop": {
@@ -10878,7 +10938,7 @@
           "basePopulation": 50
         }
       },
-      "main-04-morristown": {
+      "station-morristown": {
         "code": "MOR",
         "name": "Morristown",
         "passengerStop": {
@@ -10900,43 +10960,57 @@
           "basePopulation": 170
         }
       },
-      "main-05-convent-station": {
-        "code": "CON",
-        "name": "Convent Station",
+      "station-mount-tabor": {
+        "code": "MTT",
+        "name": "Mount Tabor",
         "passengerStop": {
-          "industry": "industry-convent-station",
+          "industry": "industry-mount-tabor",
           "trackSpans": {
             "span1": [
-              "Spsaxdiby|b|0.2219238",
-              "Spsaxdiby|a|10.70296"
+              "Spsaxmabg|a|392.9857",
+              "Spsaxmabg|b|7.928955"
             ],
             "span2": [
-              "Spsaxufi1|a|148.7257",
-              "Spsaxqvl5|b|11.08525"
+              "Spsaxysh2|b|393.3021",
+              "Spsaxysh2|a|10.82463"
             ]
           },
-          "basePopulation": 50
+          "basePopulation": 10
         }
       },
-      "main-06-madison": {
-        "code": "MAD",
-        "name": "Madison",
+      "station-roseland": {
+        "code": "RSL",
+        "name": "Roseland",
         "passengerStop": {
-          "industry": "station-madison",
+          "industry": "industry-roseland",
           "trackSpans": {
             "span1": [
-              "Spsaxgq8g|a|9.700478",
-              "Spsaxgq8g|b|10.38507"
-            ],
-            "span2": [
-              "Spsax6pxu|a|8.58141",
-              "Spsax6pxu|b|9.759583"
+              "Spsaxn4of|b|113.3651",
+              "Spsaxhbi8|a|125.9884"
             ]
           },
-          "basePopulation": 100
+          "basePopulation": 20
         }
       },
-      "main-08-summit": {
+      "station-short-hills": {
+        "code": "SHH",
+        "name": "Short Hills",
+        "passengerStop": {
+          "industry": "station-short-hills",
+          "trackSpans": {
+            "span1": [
+              "Spsaxgn79|a|4.06045",
+              "Spsaxgn79|b|3.035873"
+            ],
+            "span2": [
+              "Spsaxowt0|a|2.66255",
+              "Spsaxowt0|b|1.635361"
+            ]
+          },
+          "basePopulation": 45
+        }
+      },
+      "station-summit": {
         "code": "SUM",
         "name": "Summit",
         "passengerStop": {
@@ -10956,66 +11030,6 @@
             ]
           },
           "basePopulation": 170
-        }
-      },
-      "main-09-short-hills": {
-        "code": "SHH",
-        "name": "Short Hills",
-        "passengerStop": {
-          "industry": "station-short-hills",
-          "trackSpans": {
-            "span1": [
-              "Spsaxgn79|a|4.06045",
-              "Spsaxgn79|b|3.035873"
-            ],
-            "span2": [
-              "Spsaxowt0|a|2.66255",
-              "Spsaxowt0|b|1.635361"
-            ]
-          },
-          "basePopulation": 45
-        }
-      },
-      "station-cedar-knolls": {
-        "code": "CDK",
-        "name": "Cedar Knolls",
-        "passengerStop": {
-          "industry": "industry-cedar-knolls",
-          "trackSpans": {
-            "span1": [
-              "Spsaxx3um|b|89.61843",
-              "Spsaxx3um|a|1.318195"
-            ]
-          },
-          "basePopulation": 20
-        }
-      },
-      "station-east-hanover": {
-        "code": "EHV",
-        "name": "East Hanover",
-        "passengerStop": {
-          "industry": "industry-east-hanover",
-          "trackSpans": {
-            "span1": [
-              "Spsaxttlt|b|7.934082",
-              "Spsaxttlt|a|502.6588"
-            ]
-          },
-          "basePopulation": 50
-        }
-      },
-      "station-roseland": {
-        "code": "RSL",
-        "name": "Roseland",
-        "passengerStop": {
-          "industry": "industry-roseland",
-          "trackSpans": {
-            "span1": [
-              "Spsaxn4of|b|113.3651",
-              "Spsaxhbi8|a|125.9884"
-            ]
-          },
-          "basePopulation": 20
         }
       },
       "station-whippany": {
@@ -11042,39 +11056,39 @@
         "name": "Morristown Line",
         "stations": {
           "b": {
-            "station": "main-09-short-hills"
+            "station": "station-short-hills"
           },
           "bn": {
-            "station": "main-08-summit"
+            "station": "station-summit"
           },
           "c": {
-            "station": "area-main-07-chatham"
+            "station": "station-chatham"
           },
           "d": {
-            "station": "main-06-madison"
+            "station": "station-madison"
           },
           "u": {
-            "station": "main-05-convent-station",
+            "station": "station-convent",
             "traverseTimeToNext": 240
           },
           "x": {
-            "station": "main-04-morristown",
+            "station": "station-morristown",
             "traverseTimeToNext": 240
           },
           "xn": {
-            "station": "main-03-morris-plains",
+            "station": "station-morris-plains",
             "traverseTimeToNext": 360
           },
           "xu": {
-            "station": "main-02-mount-tabor",
+            "station": "station-mount-tabor",
             "traverseTimeToNext": 120
           },
           "y": {
-            "station": "main-01-denville",
+            "station": "station-denville",
             "traverseTimeToNext": 420
           },
           "z": {
-            "station": "main-00-dover"
+            "station": "station-dover"
           }
         }
       },
@@ -11099,13 +11113,21 @@
             "traverseTimeToNext": 300
           },
           "x": {
-            "station": "main-04-morristown"
+            "station": "station-morristown"
           }
         }
       }
     }
   },
   "objects": {
+    "brick-church": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[21488.3672,61.35,-3483.62549],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
+    },
     "coal-conveyor-whippany-shops": {
       "kind": "Builtin",
       "builtinId": "coal-conveyor",
@@ -11296,6 +11318,62 @@
       "rotation":[0.003,276.8961,-0.0021],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxkkxh"
+    },
+    "east orange": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[22176.8555,58.61757,-3972.90137],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
+    },
+    "grove-st": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[22833.3867,50.49601,-4257.54443],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
+    },
+    "highland": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[19412.832,59.7872925,-3316.211],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
+    },
+    "maplewood": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[16738.9121,42.34366,-7289.73535],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
+    },
+    "millburn": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[14369.585,49.21557,-7897.252],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
+    },
+    "mountain": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[18619.8145,48.0670547,-4606.039],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
+    },
+    "orange": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[20291.498,61.59384,-2766.49878],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
     },
     "prop": {
       "kind": "Prop",
@@ -12296,11 +12374,27 @@
       "rotation":[0.0,0.0,0.0],
       "scale":[1.0,1.0,1.0]
     },
+    "roseville": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[23751.8418,43.9800873,-4578.784],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
+    },
+    "south-orange": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[17989.92,48.76729,-5638.3335],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
+    },
     "station-agent": {
       "kind": "Builtin",
       "builtinId": "station-agent",
       "params": {
-        "station": "main-09-short-hills"
+        "station": "station-short-hills"
       },
       "position":[12670.3086,66.7127151,-7951.671],
       "rotation":[0.0,110.12,0.0],
@@ -12311,7 +12405,7 @@
       "kind": "Builtin",
       "builtinId": "station-agent",
       "params": {
-        "station": "main-06-madison"
+        "station": "station-madison"
       },
       "position":[4985.365,81.90269,-4417.468],
       "rotation":[0.0,144.493,0.0],
@@ -12322,7 +12416,7 @@
       "kind": "Builtin",
       "builtinId": "station-agent",
       "params": {
-        "station": "area-main-07-chatham"
+        "station": "station-chatham"
       },
       "position":[7523.949,76.35579,-6294.67432],
       "rotation":[0.0,115.49,0.0],
@@ -12344,7 +12438,7 @@
       "kind": "Builtin",
       "builtinId": "station-agent",
       "params": {
-        "station": "main-05-convent-station"
+        "station": "station-convent"
       },
       "position":[2611.051,118.99659,-1987.51929],
       "rotation":[0.0,220.11,0.0],
@@ -12355,7 +12449,7 @@
       "kind": "Builtin",
       "builtinId": "station-agent",
       "params": {
-        "station": "main-01-denville"
+        "station": "station-denville"
       },
       "position":[-644.007568,162.465149,9657.836],
       "rotation":[0.0,288.892,0.0],
@@ -12366,7 +12460,7 @@
       "kind": "Builtin",
       "builtinId": "station-agent",
       "params": {
-        "station": "main-00-dover"
+        "station": "station-dover"
       },
       "position":[-6805.643,175.745773,9644.054],
       "rotation":[0.0,261.81,0.0],
@@ -12388,7 +12482,7 @@
       "kind": "Builtin",
       "builtinId": "station-agent",
       "params": {
-        "station": "main-03-morris-plains"
+        "station": "station-morris-plains"
       },
       "position":[-322.206848,126.173195,3515.11646],
       "rotation":[0.0,265.41,0.0],
@@ -12399,7 +12493,7 @@
       "kind": "Builtin",
       "builtinId": "station-agent",
       "params": {
-        "station": "main-04-morristown"
+        "station": "station-morristown"
       },
       "position":[11.92067,106.684341,53.60122],
       "rotation":[0.0,62.46,0.0],
@@ -12410,7 +12504,7 @@
       "kind": "Builtin",
       "builtinId": "station-agent",
       "params": {
-        "station": "main-02-mount-tabor"
+        "station": "station-mount-tabor"
       },
       "position":[-629.368958,163.157578,8759.442],
       "rotation":[0.0,287.669,0.0],
@@ -12432,7 +12526,7 @@
       "kind": "Builtin",
       "builtinId": "station-agent",
       "params": {
-        "station": "main-08-summit"
+        "station": "station-summit"
       },
       "position":[9819.462,113.848892,-8903.717],
       "rotation":[0.0,286.781,0.0],

@@ -6,28 +6,29 @@ This is a map mod modeling the DL&W's main line (present-day NJT Morristown line
   - [Mod Dependencies](#mod-dependencies)
   - [Time Period and Historicity](#time-period-and-historicity)
   - [The Main Line](#the-main-line)
-    - [Dover](#dover)
-    - [Denville](#denville)
-    - [Mount Tabor](#mount-tabor)
-    - [Morris Plains](#morris-plains)
-    - [Morristown](#morristown)
-    - [Convent](#convent)
-    - [Madison](#madison)
-    - [Chatham](#chatham)
-    - [Summit](#summit)
-    - [Short Hills](#short-hills)
-    - [Maplewood](#maplewood)
-    - [South Orange](#south-orange)
-    - [Mountain Station](#mountain-station)
-    - [Highland Avenue](#highland-avenue)
-    - [Orange](#orange)
-    - [Brick Church](#brick-church)
-    - [East Orange](#east-orange)
-    - [Roseville](#roseville)
-    - [Newark](#newark)
-      - [Meadowlands](#meadowlands)
-      - [West End](#west-end)
     - [Hoboken](#hoboken)
+    - [West End](#west-end)
+    - [Harrison](#harrison)
+    - [Newark](#newark)
+    - [Roseville Avenue](#roseville-avenue)
+    - [Grove Street](#grove-street)
+    - [East Orange](#east-orange)
+    - [Brick Church](#brick-church)
+    - [Orange](#orange)
+    - [Highland Avenue](#highland-avenue)
+    - [Mountain Station](#mountain-station)
+    - [South Orange](#south-orange)
+    - [Maplewood](#maplewood)
+    - [Short Hills](#short-hills)
+    - [Summit](#summit)
+    - [Chatham](#chatham)
+    - [Madison](#madison)
+    - [Convent](#convent)
+    - [Morristown](#morristown)
+    - [Morris Plains](#morris-plains)
+    - [Mount Tabor](#mount-tabor)
+    - [Denville](#denville)
+    - [Dover](#dover)
   - [Whippany Branch](#whippany-branch)
     - [Morristown](#morristown-1)
     - [Cedar Knolls](#cedar-knolls)
@@ -50,26 +51,56 @@ Specific track and building layouts for industries are somewhat hypothetical.
 
 ## The Main Line
 
-### Dover
+### Hoboken
 
-Dover has a fictional interchange to the west, representing the rest of the DL&W's main line.
+- (TODO) Interchange from the Erie
 
-The yard is based on the schematic in *Will Sheppard, Schematic Track Diagrams of the Erie Lackawanna Railway*.
-
-A turntable is included.
-(TODO) engine service etc
-
-### Denville
-
-The RoW is the present-day one, after the crossing elimination in 1903.
+### West End
 
 - (TODO) Stub to Boonton branch
 
-### Mount Tabor
+### Harrison
 
-### Morris Plains
+### Newark
 
-(for some reason the schematic has a "The Hill" east of this station?)
+- (TODO) Newark Broad Street Yard
+
+### Roseville Avenue
+
+- (TODO) Stub to Montclair Branch
+
+### Grove Street
+
+### East Orange
+
+### Brick Church
+
+### Orange
+
+- (TODO) MoW yard to the west of the station
+
+### Highland Avenue
+
+### Mountain Station
+
+### South Orange
+
+- (TODO) Yard west of the station
+
+### Maplewood
+
+### Short Hills
+
+### Summit
+
+- Stub to the Gladstone branch.
+- Interchange with the Rahway Valley.
+
+### Chatham
+
+### Madison
+
+### Convent
 
 ### Morristown
 
@@ -78,56 +109,24 @@ A small yard and freight house adjacent to the station are sat on top of Lafayet
 
 Passenger yard is included.
 
-### Convent
+### Morris Plains
 
-### Madison
+### Mount Tabor
 
-### Chatham
+### Denville
 
-### Summit
-
-- Stub to the Gladstone branch.
-- Interchange with the Rahway Valley.
-
-### Short Hills
-
-### Maplewood
-
-### South Orange
-
-- (TODO) Yard west of the station
-
-### Mountain Station
-
-### Highland Avenue
-
-### Orange
-
-- (TODO) MoW yard to the west of the station
-
-### Brick Church
-
-### East Orange
-
-### Roseville
-
-- (TODO) Stub to Montclair Branch
-
-### Newark
-
-- (TODO) Newark Broad Street Yard
-
-#### Meadowlands
-
-- (TODO) Meadowlands yard, interchange from the PRR
-
-#### West End
+The RoW is the present-day one, after the crossing elimination in 1903.
 
 - (TODO) Stub to Boonton branch
 
-### Hoboken
+### Dover
 
-- (TODO) Interchange from the Erie
+Dover has a fictional interchange to the west, representing the rest of the DL&W's main line.
+
+The yard is based on the schematic in *Will Sheppard, Schematic Track Diagrams of the Erie Lackawanna Railway*.
+
+A turntable is included.
+(TODO) engine service etc
 
 ## Whippany Branch
 
