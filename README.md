@@ -4,6 +4,7 @@ This is a map mod modeling the DL&W's main line (present-day NJT Morristown line
 
 - [DL\&W Morristown Line (Dover–Hoboken)](#dlw-morristown-line-doverhoboken)
   - [Mod Dependencies](#mod-dependencies)
+    - [Recommendations](#recommendations)
   - [Time Period and Historicity](#time-period-and-historicity)
   - [The Main Line](#the-main-line)
     - [Hoboken](#hoboken)
@@ -43,6 +44,11 @@ This is a map mod modeling the DL&W's main line (present-day NJT Morristown line
 - [Standard Catalog Of Load IDs (SCOLD) >= 1.1.1](https://www.nexusmods.com/railroader/mods/434)
 - [Katers Girder Bridges (MOW) >= 0.6.0](https://www.nexusmods.com/railroader/mods/2635)
 - [RTM ASSET PACK >= 6.8.3](https://www.nexusmods.com/railroader/mods/1020)
+- [RR EDITOR TOOLS (RET) >= 0.22.3](https://www.nexusmods.com/railroader/mods/2094)
+
+### Recommendations
+
+- [Boonton Coaches](https://www.nexusmods.com/railroader/mods/2147) + dependencies
 
 ## Time Period and Historicity
 
