@@ -41,6 +41,8 @@ This is a map mod modeling the DL&W's main line (present-day NJT Morristown line
 ## Mod Dependencies
 
 - [Standard Catalog Of Load IDs (SCOLD) >= 1.1.1](https://www.nexusmods.com/railroader/mods/434)
+- [Katers Girder Bridges (MOW) >= 0.6.0](https://www.nexusmods.com/railroader/mods/2635)
+- [RTM ASSET PACK >= 6.8.3](https://www.nexusmods.com/railroader/mods/1020)
 
 ## Time Period and Historicity
 

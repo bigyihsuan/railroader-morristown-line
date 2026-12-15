@@ -6,7 +6,9 @@
   "dependencies": {
     "required": [
       "rr/game >=0.6.0",
-      "scold/scold >=1.1.1"
+      "scold/scold >=1.1.1",
+      "kater/girderbridges >=0.6.0",
+      "rtm.mow/asset-pack >= 6.8.3"
     ]
   }
 }
