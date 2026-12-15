@@ -390,6 +390,10 @@
         "position":[11411.5371,85.025,-8180.695],
         "rotation":[-0.9383,204.8761,-0.0385]
       },
+      "Npsax2zfp": {
+        "position":[5727.481,66.719,2816.208],
+        "rotation":[0.0,281.4021,0.0]
+      },
       "Npsax2ztf": {
         "position":[9042.47,105.526,-8714.443],
         "rotation":[0.6264,269.6935,0.0]
@@ -436,8 +440,8 @@
         "rotation":[0.1283,98.541,0.0923]
       },
       "Npsax35cb": {
-        "position":[4217.768,77.884,3810.622],
-        "rotation":[0.6214,270.321,-0.08]
+        "position":[4217.768,77.242,3810.622],
+        "rotation":[0.2522,270.321,-0.08]
       },
       "Npsax36r6": {
         "position":[-713.949,161.874,8511.655],
@@ -705,8 +709,8 @@
         "rotation":[-0.2774,216.4354,0.0]
       },
       "Npsax5grf": {
-        "position":[6629.511,55.97,2677.273],
-        "rotation":[-0.2171,273.2073,0.0]
+        "position":[6618.407,56.001,2677.895],
+        "rotation":[0.0009,93.1839,0.0]
       },
       "Npsax5gva": {
         "position":[-6367.321,171.337,9640.95],
@@ -792,7 +796,7 @@
       },
       "Npsax65rq": {
         "position":[4535.049,78.099,3810.57],
-        "rotation":[-0.5566,269.6711,0.0]
+        "rotation":[-0.077,269.6711,0.0]
       },
       "Npsax6bjq": {
         "position":[10285.4609,111.14,-9078.859],
@@ -1169,8 +1173,8 @@
         "rotation":[-0.4082,324.6675,-0.002]
       },
       "Npsax9ils": {
-        "position":[4336.445,80.028,3809.823],
-        "rotation":[-0.0387,89.6711,0.0]
+        "position":[4336.445,77.964,3809.823],
+        "rotation":[-0.1548,89.6711,0.0]
       },
       "Npsax9ixk": {
         "position":[4725.5,83.7,-3949.806],
@@ -1335,8 +1339,8 @@
         "rotation":[-0.0672,114.8744,-0.0001]
       },
       "Npsaxaxws": {
-        "position":[4082.537,76.417,3805.531],
-        "rotation":[-0.1247,265.3808,-0.1181]
+        "position":[4082.537,76.846,3805.531],
+        "rotation":[0.0521,265.3808,-0.1181]
       },
       "Npsaxaxxj": {
         "position":[8471.361,99.282,-8713.231],
@@ -1855,8 +1859,8 @@
         "rotation":[0.2031,258.5787,0.0]
       },
       "Npsaxfcoc": {
-        "position":[4043.424,76.731,3801.311],
-        "rotation":[-0.4546,262.0819,-0.1772]
+        "position":[4043.424,77.083,3801.311],
+        "rotation":[-0.3447,262.0819,-0.1772]
       },
       "Npsaxfeh2": {
         "position":[7812.993,58.015,2238.257],
@@ -2463,8 +2467,8 @@
         "rotation":[0.641,160.3319,-0.1202]
       },
       "Npsaxkaos": {
-        "position":[3944.68,77.694,3778.765],
-        "rotation":[0.5475,67.5436,0.2619]
+        "position":[3944.68,77.897,3778.765],
+        "rotation":[0.4594,67.5436,0.2619]
       },
       "Npsaxkblt": {
         "position":[12352.1094,64.967,2389.1],
@@ -3967,6 +3971,10 @@
         "position":[11188.5938,58.243,2387.837],
         "rotation":[-1.5033,44.3346,-0.004]
       },
+      "Npsaxyq6s": {
+        "position":[6641.212,56.001,2676.627],
+        "rotation":[-0.0009,273.1839,0.0]
+      },
       "Npsaxyqp7": {
         "position":[5165.148,61.024,2917.02],
         "rotation":[0.0785,273.9029,0.001]
@@ -4078,7 +4086,7 @@
       },
       "Npsaxzl1p": {
         "position":[5743.834,66.719,2812.91],
-        "rotation":[0.7271,281.4025,0.0]
+        "rotation":[0.0,281.4025,0.0]
       },
       "Npsaxzmlu": {
         "position":[-6234.822,171.257,9716.857],
@@ -4202,6 +4210,12 @@
         "a": "Npsax1alu",
         "b": "Npsaxvh96",
         "groupId": "01 Dover-Morristown"
+      },
+      "Spsax0kdp": {
+        "a": "Npsax2zfp",
+        "b": "Npsax7aq6",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 35
       },
       "Spsax0msr": {
         "a": "Npsaxnuwk",
@@ -4944,7 +4958,7 @@
         "a": "Npsaxrcp7",
         "b": "Npsaxrer8",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsax5tyz": {
@@ -4989,7 +5003,7 @@
         "a": "Npsax9p78",
         "b": "Npsaxu9d0",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsax67pt": {
@@ -5077,7 +5091,7 @@
         "a": "Npsaxrer8",
         "b": "Npsax7lmt",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsax6pxu": {
@@ -5271,7 +5285,7 @@
         "a": "Npsaxpvnc",
         "b": "Npsaxrcp7",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsax815q": {
@@ -5327,12 +5341,6 @@
         "a": "Npsax9msn",
         "b": "Npsaxzc4n",
         "groupId": "01 Dover-Morristown"
-      },
-      "Spsax8cdw": {
-        "a": "Npsax874s",
-        "b": "Npsax5grf",
-        "groupId": "80 Whippany Branch",
-        "speedLimit": 35
       },
       "Spsax8g9v": {
         "a": "Npsaxdfao",
@@ -5903,7 +5911,13 @@
         "a": "Npsaxbof8",
         "b": "Npsaxfifw",
         "groupId": "02 Morristown-Summit",
-        "flags": 6
+        "flags": 36831238
+      },
+      "Spsaxc2m8": {
+        "a": "Npsax874s",
+        "b": "Npsaxyq6s",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 35
       },
       "Spsaxc3i4": {
         "a": "Npsax6mhn",
@@ -6014,7 +6028,7 @@
         "a": "Npsaxh0xq",
         "b": "Npsax381m",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxctgu": {
@@ -6048,7 +6062,7 @@
         "a": "Npsaxstfl",
         "b": "Npsaxawyx",
         "groupId": "02 Morristown-Summit",
-        "flags": 6
+        "flags": 36831238
       },
       "Spsaxd0vd": {
         "a": "Npsax6o8m",
@@ -6092,7 +6106,7 @@
         "a": "Npsax9p78",
         "b": "Npsaxlygd",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxd8zi": {
@@ -6339,11 +6353,17 @@
         "groupId": "",
         "flags": 16
       },
+      "Spsaxelng": {
+        "a": "Npsaxyq6s",
+        "b": "Npsax5grf",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 35
+      },
       "Spsaxeo4i": {
         "a": "Npsax8rlc",
         "b": "Npsax2c0o",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxeoka": {
@@ -6556,12 +6576,6 @@
         "groupId": "80 Whippany Branch",
         "speedLimit": 25,
         "flags": 16
-      },
-      "Spsaxg39k": {
-        "a": "Npsaxzl1p",
-        "b": "Npsax7aq6",
-        "groupId": "80 Whippany Branch",
-        "speedLimit": 35
       },
       "Spsaxg3eb": {
         "a": "Npsaxhzso",
@@ -6793,7 +6807,7 @@
         "a": "Npsaxh0xq",
         "b": "Npsaxipap",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxhm1s": {
@@ -6944,7 +6958,7 @@
         "a": "Npsax4sj7",
         "b": "Npsaxrcp7",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaximsi": {
@@ -6990,7 +7004,7 @@
         "a": "Npsax0ifg",
         "b": "Npsax381m",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxj47w": {
@@ -7097,7 +7111,7 @@
         "b": "Npsaxdqs3",
         "groupId": "80 Whippany Branch",
         "speedLimit": 35,
-        "flags": 2
+        "flags": 536870914
       },
       "Spsaxjmwt": {
         "a": "Npsaxo61x",
@@ -8068,7 +8082,7 @@
         "a": "Npsaxpvnc",
         "b": "Npsaxh0xq",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxq0gr": {
@@ -8367,7 +8381,7 @@
         "a": "Npsaxlygd",
         "b": "Npsaxljim",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxrqmr": {
@@ -8862,6 +8876,12 @@
         "b": "Npsaxxctc",
         "groupId": "01 Dover-Morristown"
       },
+      "Spsaxv0vy": {
+        "a": "Npsaxzl1p",
+        "b": "Npsax2zfp",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 35
+      },
       "Spsaxv0zt": {
         "a": "Npsaxfxfd",
         "b": "Npsaxho2f",
@@ -9037,7 +9057,7 @@
         "a": "Npsaxljim",
         "b": "Npsax8rlc",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxw7fn": {
@@ -9231,7 +9251,7 @@
         "a": "Npsaxj4hq",
         "b": "Npsaxipap",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxxa6c": {
@@ -9313,7 +9333,7 @@
         "a": "Npsax5w82",
         "b": "Npsax4sj7",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25,
+        "speedLimit": 15,
         "flags": 16
       },
       "Spsaxxyw1": {
@@ -10521,120 +10541,14 @@
               }
             }
           },
-          "industry-suburban-propane": {
-            "name": "Suburban Heating Oil",
-            "position":[6116.271,55.2554474,2383.4314],
+          "industry-eden-paper": {
+            "name": "Eden Paper Mill",
+            "position":[4185.45,67.3166962,2797.60913],
             "usesContract": true,
-            "trackSpans": {
-              "span1": [
-                "Spsaxy4d9|a|3.202206",
-                "Spsaxy4d9|b|246.1534"
-              ]
-            },
-            "components": {
-              "industryunloader": {
-                "kind": "IndustryUnloader",
-                "loadId": "scold/fuel-oil",
-                "carUnloadRate": 16000.0,
-                "storageConsumptionRate": 8000.0,
-                "maxStorage": 16000.0,
-                "orderAwayEmpties": true,
-                "orderLoads": true,
-                "name": "Suburban Heating Oil",
-                "trackSpans": [
-                  "span1"
-                ],
-                "carTypeFilter": "T*"
-              }
-            }
-          },
-          "industry-troy-transload": {
-            "name": "Troy Hills Team Tracks",
-            "position":[5894.89551,65.37096,2749.62134],
-            "usesContract": true,
-            "trackSpans": {
-              "east": [
-                "Spsaxd8ay|b|1.580116",
-                "Spsaxd8ay|a|1.087171"
-              ],
-              "west": [
-                "Spsax672a|a|2.105509",
-                "Spsax672a|b|2.302834"
-              ]
-            },
-            "components": {
-              "teamtrack-bulk": {
-                "kind": "TeamTrack",
-                "idealCars": 5.0,
-                "profileEntries": [
-                  {
-                    "tag": "a",
-                    "export": false,
-                    "loadId": "rr/grain",
-                    "loadingTime": 1.5,
-                    "carTypeFilter": "HMR*"
-                  },
-                  {
-                    "tag": "b",
-                    "export": true,
-                    "loadId": "rr/boxcar-generic",
-                    "loadingTime": 1.0,
-                    "carTypeFilter": "XM*"
-                  },
-                  {
-                    "tag": null,
-                    "export": true,
-                    "loadId": "rr/debris",
-                    "loadingTime": 2.0,
-                    "carTypeFilter": "GB*"
-                  }
-                ],
-                "name": "Troy Hills Team Bulk",
-                "trackSpans": [
-                  "east"
-                ]
-              },
-              "teamtrack-fluid": {
-                "kind": "TeamTrack",
-                "idealCars": 4.0,
-                "profileEntries": [
-                  {
-                    "tag": "a",
-                    "export": false,
-                    "loadId": "rr/chemicals",
-                    "loadingTime": 0.5,
-                    "carTypeFilter": "T*"
-                  },
-                  {
-                    "tag": null,
-                    "export": false,
-                    "loadId": "rr/diesel-fuel",
-                    "loadingTime": 1.0,
-                    "carTypeFilter": "T*"
-                  },
-                  {
-                    "tag": "c",
-                    "export": true,
-                    "loadId": "rr/tall-oil",
-                    "loadingTime": 3.0,
-                    "carTypeFilter": "T*"
-                  }
-                ],
-                "name": "Troy Hills Team Fluid",
-                "trackSpans": [
-                  "west"
-                ]
-              }
-            }
-          },
-          "industry-whippany": {
-            "name": "Whippany",
-            "position":[5224.31348,60.75505,2905.105],
-            "usesContract": false,
             "trackSpans": {},
             "components": {}
           },
-          "industry-whippany-hanover-brick": {
+          "industry-hanover-brick": {
             "name": "Hanover Brick Company",
             "position":[5283.608,77.7931442,4241.4375],
             "usesContract": true,
@@ -10661,14 +10575,7 @@
               }
             }
           },
-          "industry-whippany-paperboard-eden": {
-            "name": "Eden Paper Mill",
-            "position":[4185.45,67.3166962,2797.60913],
-            "usesContract": true,
-            "trackSpans": {},
-            "components": {}
-          },
-          "industry-whippany-paperboard-jefferson": {
+          "industry-mcewan-paper": {
             "name": "McEwan Bros. Paperboard",
             "position":[3711.81421,79.27157,3758.51953],
             "usesContract": true,
@@ -10828,10 +10735,123 @@
               }
             }
           },
-          "industry-whippany-paperboard-melville": {
+          "industry-melville-paper": {
             "name": "Melville Paperboard and Paper",
             "position":[4932.621,61.1728973,2742.649],
             "usesContract": true,
+            "trackSpans": {},
+            "components": {}
+          },
+          "industry-suburban-propane": {
+            "name": "Suburban Heating Oil",
+            "position":[6116.271,55.2554474,2383.4314],
+            "usesContract": true,
+            "trackSpans": {
+              "span1": [
+                "Spsaxy4d9|a|3.202206",
+                "Spsaxy4d9|b|246.1534"
+              ]
+            },
+            "components": {
+              "industryunloader": {
+                "kind": "IndustryUnloader",
+                "loadId": "scold/fuel-oil",
+                "carUnloadRate": 16000.0,
+                "storageConsumptionRate": 8000.0,
+                "maxStorage": 16000.0,
+                "orderAwayEmpties": true,
+                "orderLoads": true,
+                "name": "Suburban Heating Oil",
+                "trackSpans": [
+                  "span1"
+                ],
+                "carTypeFilter": "T*"
+              }
+            }
+          },
+          "industry-troy-transload": {
+            "name": "Troy Hills Team Tracks",
+            "position":[5894.89551,65.37096,2749.62134],
+            "usesContract": true,
+            "trackSpans": {
+              "east": [
+                "Spsaxd8ay|b|1.580116",
+                "Spsaxd8ay|a|1.087171"
+              ],
+              "west": [
+                "Spsax672a|a|2.105509",
+                "Spsax672a|b|2.302834"
+              ]
+            },
+            "components": {
+              "teamtrack-bulk": {
+                "kind": "TeamTrack",
+                "idealCars": 10.0,
+                "profileEntries": [
+                  {
+                    "tag": "a",
+                    "export": false,
+                    "loadId": "rr/grain",
+                    "loadingTime": 1.5,
+                    "carTypeFilter": "HMR*"
+                  },
+                  {
+                    "tag": "b",
+                    "export": true,
+                    "loadId": "scold/boxcar-general-goods",
+                    "loadingTime": 1.0,
+                    "carTypeFilter": "XM*"
+                  },
+                  {
+                    "tag": null,
+                    "export": true,
+                    "loadId": "rr/debris",
+                    "loadingTime": 2.0,
+                    "carTypeFilter": "GB*"
+                  }
+                ],
+                "name": "Troy Hills Team Bulk",
+                "trackSpans": [
+                  "east"
+                ]
+              },
+              "teamtrack-fluid": {
+                "kind": "TeamTrack",
+                "idealCars": 8.0,
+                "profileEntries": [
+                  {
+                    "tag": "a",
+                    "export": false,
+                    "loadId": "rr/chemicals",
+                    "loadingTime": 0.5,
+                    "carTypeFilter": "T*"
+                  },
+                  {
+                    "tag": null,
+                    "export": false,
+                    "loadId": "rr/diesel-fuel",
+                    "loadingTime": 1.0,
+                    "carTypeFilter": "T*"
+                  },
+                  {
+                    "tag": "c",
+                    "export": true,
+                    "loadId": "rr/tall-oil",
+                    "loadingTime": 3.0,
+                    "carTypeFilter": "T*"
+                  }
+                ],
+                "name": "Troy Hills Team Fluid",
+                "trackSpans": [
+                  "west"
+                ]
+              }
+            }
+          },
+          "industry-whippany": {
+            "name": "Whippany",
+            "position":[5224.31348,60.75505,2905.105],
+            "usesContract": false,
             "trackSpans": {},
             "components": {}
           }
@@ -11297,6 +11317,129 @@
     }
   },
   "objects": {
+    "algonquin-parkway": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "b": {
+            "position": [
+              -580.7705,
+              -1.48390961,
+              -597.4651
+            ],
+            "rotation": [
+              -1.25342345,
+              44.22886,
+              0.0
+            ]
+          },
+          "c": {
+            "position": [
+              -484.8086,
+              1.52621078,
+              -498.884277
+            ],
+            "rotation": [
+              -0.719583035,
+              44.22886,
+              0.0
+            ]
+          },
+          "e": {
+            "position": [
+              -465.301758,
+              0.595237732,
+              -478.845459
+            ],
+            "rotation": [
+              0.132874265,
+              44.22886,
+              0.0
+            ]
+          },
+          "i": {
+            "position": [
+              -1.48828125,
+              -0.0831642151,
+              -0.8984375
+            ],
+            "rotation": [
+              -0.351068139,
+              44.22886,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              12.9335938,
+              0.0427207947,
+              13.734375
+            ],
+            "rotation": [
+              -0.351068139,
+              44.22886,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              39.418457,
+              0.123920441,
+              40.2731934
+            ],
+            "rotation": [
+              -0.351068139,
+              44.22886,
+              0.0
+            ]
+          },
+          "x": {
+            "position": [
+              88.93555,
+              1.43802035,
+              110.3584
+            ],
+            "rotation": [
+              -0.8721735,
+              25.85673,
+              359.9431
+            ]
+          },
+          "y": {
+            "position": [
+              147.2832,
+              5.04151154,
+              337.91748
+            ],
+            "rotation": [
+              -0.8721738,
+              29.3257961,
+              0.0902887359
+            ]
+          },
+          "z": {
+            "position": [
+              256.8794,
+              2.20378113,
+              533.2285
+            ],
+            "rotation": [
+              -0.8721738,
+              29.3257961,
+              0.0902887359
+            ]
+          }
+        },
+        "width": 15.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[6623.65625,55.89751,2670.85059],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
+    },
     "brick-church": {
       "kind": "Prop",
       "identifier": "rr/station-flag-stop",
@@ -11304,6 +11447,14 @@
       "rotation":[0.0,21.5734,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxprxr"
+    },
+    "bridge-parsippany-road-over-route-10": {
+      "kind": "Prop",
+      "identifier": "girderbridgeroad",
+      "position":[4747.403,68.93988,3082.994],
+      "rotation":[0.0,271.7753,2.4632],
+      "scale":[3.22678137,1.0,1.3103267],
+      "folder": "Fpsax7sfg"
     },
     "cedar-knolls-road": {
       "kind": "Builtin",
@@ -11439,6 +11590,150 @@
       "rotation":[0.0,171.8607,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsax27dm"
+    },
+    "crossing-algonquin-parkway": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 16.0,
+      "roadLength": 18.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[6629.25244,56.0010376,2676.88647],
+      "rotation":[0.0,308.1696,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
+    },
+    "crossing-cedar-knolls-road": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 15.0,
+      "roadLength": 15.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[2239.531,79.9909439,2377.02612],
+      "rotation":[0.0,216.5896,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
+    },
+    "crossing-east-frederick-place": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 10.0,
+      "roadLength": 15.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[1769.04,81.21775,1741.10291],
+      "rotation":[0.0,36.4349,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
+    },
+    "crossing-east-hanover-ave": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 15.0,
+      "roadLength": 15.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[1251.12939,93.68834,1040.6853],
+      "rotation":[0.0,19.0347,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
+    },
+    "crossing-eden-lane/elm-place": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 20.0,
+      "roadLength": 20.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[2731.39746,79.24866,2700.2627],
+      "rotation":[0.0,20.2131,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
+    },
+    "crossing-parsippany-road": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 18.0,
+      "roadLength": 18.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[4746.16064,62.4710541,2863.81348],
+      "rotation":[0.0,293.2619,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
+    },
+    "crossing-route-10": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 25.0,
+      "roadLength": 18.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[4960.44141,61.99086,2912.33984],
+      "rotation":[0.0,204.5091,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
+    },
+    "crossing-south-jefferson-road": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 18.0,
+      "roadLength": 18.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[3001.60718,79.984436,2740.09644],
+      "rotation":[0.0,110.6755,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
+    },
+    "crossing-troy-hills-road": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 16.0,
+      "roadLength": 18.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[5735.737,66.719,2814.392],
+      "rotation":[0.0,281.4033,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
     },
     "curvemask": {
       "kind": "CurveMask",
@@ -11621,6 +11916,117 @@
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxprxr"
     },
+    "east-frederick-place": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "b": {
+            "position": [
+              160.7561,
+              -0.78012085,
+              -112.490356
+            ],
+            "rotation": [
+              359.6371,
+              261.244537,
+              0.4670653
+            ]
+          },
+          "c": {
+            "position": [
+              86.3208,
+              -1.10005188,
+              -87.60889
+            ],
+            "rotation": [
+              -0.5913992,
+              312.4075,
+              0.0102174189
+            ]
+          },
+          "e": {
+            "position": [
+              69.02759,
+              -0.8593292,
+              -71.96277
+            ],
+            "rotation": [
+              -0.591447532,
+              312.4075,
+              0.0102174189
+            ]
+          },
+          "i": {
+            "position": [
+              13.3394775,
+              -0.045211792,
+              -16.2510986
+            ],
+            "rotation": [
+              -0.07450962,
+              320.289246,
+              1.66752823E-09
+            ]
+          },
+          "r": {
+            "position": [
+              -10.050293,
+              0.00239562988,
+              11.9112549
+            ],
+            "rotation": [
+              -0.47460708,
+              320.289246,
+              1.66752823E-09
+            ]
+          },
+          "w": {
+            "position": [
+              -49.2615967,
+              0.776062,
+              60.6234131
+            ],
+            "rotation": [
+              -0.425181359,
+              320.289246,
+              1.66752823E-09
+            ]
+          },
+          "y": {
+            "position": [
+              -103.258423,
+              1.002388,
+              108.20752
+            ],
+            "rotation": [
+              -0.179561928,
+              306.748474,
+              0.0174480919
+            ]
+          },
+          "z": {
+            "position": [
+              -151.305054,
+              1.84863281,
+              142.635376
+            ],
+            "rotation": [
+              -0.820198357,
+              306.748474,
+              0.0174480919
+            ]
+          }
+        },
+        "width": 10.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[1786.1604,80.84508,1720.78992],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
+    },
     "east-hanover-ave": {
       "kind": "Builtin",
       "builtinId": "road",
@@ -11744,6 +12150,141 @@
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxvqnx"
     },
+    "eden-lane/elm-place": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              -591.9922,
+              4.37854,
+              178.459229
+            ],
+            "rotation": [
+              1.096955,
+              120.195129,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              -435.5918,
+              0.965652466,
+              93.01465
+            ],
+            "rotation": [
+              0.8230238,
+              117.687347,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              -329.750977,
+              -0.08969116,
+              16.0266113
+            ],
+            "rotation": [
+              0.1167843,
+              102.250366,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              -228.376953,
+              0.480484,
+              36.0888672
+            ],
+            "rotation": [
+              -0.04836867,
+              72.22183,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              -96.34546,
+              0.112197876,
+              37.0134277
+            ],
+            "rotation": [
+              0.126222551,
+              100.545593,
+              0.0
+            ]
+          },
+          "zn": {
+            "position": [
+              -17.182373,
+              0.0,
+              10.2348633
+            ],
+            "rotation": [
+              0.0,
+              120.793732,
+              0.0
+            ]
+          },
+          "zu": {
+            "position": [
+              17.182373,
+              0.0,
+              -10.2348633
+            ],
+            "rotation": [
+              0.0,
+              120.793732,
+              0.0
+            ]
+          },
+          "zx": {
+            "position": [
+              56.2106934,
+              0.0757904053,
+              -33.2373047
+            ],
+            "rotation": [
+              0.0,
+              120.793732,
+              0.0
+            ]
+          },
+          "zz": {
+            "position": [
+              77.09253,
+              0.123901367,
+              -37.3396
+            ],
+            "rotation": [
+              0.7594407,
+              88.94659,
+              0.0
+            ]
+          },
+          "zzn": {
+            "position": [
+              299.756348,
+              -3.16337585,
+              -33.3569336
+            ],
+            "rotation": [
+              0.84568435,
+              88.94659,
+              0.0
+            ]
+          }
+        },
+        "width": 14.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[2877.56665,78.5697,2655.43555],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
+    },
     "grove-st": {
       "kind": "Prop",
       "identifier": "rr/station-flag-stop",
@@ -11767,6 +12308,81 @@
       "rotation":[0.0,21.5734,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxprxr"
+    },
+    "melanie-lane": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              -44.871582,
+              1.32328415,
+              50.2478027
+            ],
+            "rotation": [
+              0.867729843,
+              138.56131,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              12.97168,
+              0.0,
+              -15.2314453
+            ],
+            "rotation": [
+              0.867729843,
+              138.56131,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              80.50391,
+              0.2931473,
+              -91.7402344
+            ],
+            "rotation": [
+              -0.164586574,
+              138.56131,
+              0.0
+            ]
+          },
+          "x": {
+            "position": [
+              190.475586,
+              0.6313039,
+              -169.670166
+            ],
+            "rotation": [
+              -0.141964927,
+              111.66378,
+              359.674622
+            ]
+          },
+          "y": {
+            "position": [
+              336.5996,
+              1.00102615,
+              -190.200684
+            ],
+            "rotation": [
+              0.5310208,
+              86.29095,
+              359.313721
+            ]
+          }
+        },
+        "width": 15.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[6568.7583,53.8262253,2513.057],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
     },
     "millburn": {
       "kind": "Prop",
@@ -11887,6 +12503,93 @@
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxvqnx"
     },
+    "mount-pleasant-ave": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              48.3188477,
+              0.673965454,
+              -8.89624
+            ],
+            "rotation": [
+              0.5585671,
+              280.311157,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              -19.675293,
+              0.0,
+              3.57958984
+            ],
+            "rotation": [
+              0.5585671,
+              280.311157,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              -142.807129,
+              3.30062866,
+              39.6582031
+            ],
+            "rotation": [
+              0.351338774,
+              292.148651,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              -156.4834,
+              3.210083,
+              45.2250977
+            ],
+            "rotation": [
+              0.351338774,
+              292.148651,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              -323.140625,
+              3.02317047,
+              129.911865
+            ],
+            "rotation": [
+              0.347346127,
+              300.794861,
+              0.0528174527
+            ]
+          },
+          "zn": {
+            "position": [
+              -433.684082,
+              6.110977,
+              195.5874
+            ],
+            "rotation": [
+              0.347346127,
+              300.794861,
+              0.0528174527
+            ]
+          }
+        },
+        "width": 10.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[4902.03857,61.15821,2919.226],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
+    },
     "mountain": {
       "kind": "Prop",
       "identifier": "rr/station-flag-stop",
@@ -11910,98 +12613,98 @@
         "points": {
           "i": {
             "position": [
-              -4.1875,
-              5.308098,
-              86.4331055
+              166.255859,
+              8.069962,
+              -378.561768
             ],
             "rotation": [
-              -357.694946,
-              177.728638,
-              0.0
+              2.29547119,
+              -24.25885,
+              -359.137115
             ]
           },
           "r": {
-            "position": [
-              1.66357422,
-              -0.63451767,
-              -61.0852051
-            ],
-            "rotation": [
-              1.72901368,
-              177.728638,
-              0.0
-            ]
-          },
-          "w": {
-            "position": [
-              -6.382324,
-              -0.332859039,
-              -99.16528
-            ],
-            "rotation": [
-              2.15463018,
-              198.553528,
-              0.8192889
-            ]
-          },
-          "y": {
-            "position": [
-              -11.5546875,
-              0.890330255,
-              -160.91626
-            ],
-            "rotation": [
-              -1.106595,
-              163.232651,
-              359.423126
-            ]
-          },
-          "z": {
-            "position": [
-              26.3515625,
-              2.074016,
-              -207.4314
-            ],
-            "rotation": [
-              -1.3659004,
-              128.875046,
-              358.264374
-            ]
-          },
-          "zn": {
-            "position": [
-              86.6689453,
-              4.00024652,
-              -260.36084
-            ],
-            "rotation": [
-              -1.33444512,
-              145.9702,
-              358.786926
-            ]
-          },
-          "zu": {
             "position": [
               144.92627,
               6.297822,
               -339.922852
             ],
             "rotation": [
-              -2.29546785,
-              145.9702,
-              358.786926
+              2.29546785,
+              -34.0297852,
+              -358.786926
+            ]
+          },
+          "w": {
+            "position": [
+              86.6689453,
+              4.00024652,
+              -260.36084
+            ],
+            "rotation": [
+              1.33444512,
+              -34.0297852,
+              -358.786926
+            ]
+          },
+          "y": {
+            "position": [
+              26.3515625,
+              2.074016,
+              -207.4314
+            ],
+            "rotation": [
+              1.3659004,
+              -51.12494,
+              -358.264374
+            ]
+          },
+          "z": {
+            "position": [
+              -11.5546875,
+              0.890330255,
+              -160.91626
+            ],
+            "rotation": [
+              1.106595,
+              -16.767334,
+              -359.423126
+            ]
+          },
+          "zn": {
+            "position": [
+              -6.382324,
+              -0.332859039,
+              -99.16528
+            ],
+            "rotation": [
+              -2.15463018,
+              18.5535278,
+              -0.8192889
+            ]
+          },
+          "zu": {
+            "position": [
+              1.66357422,
+              0.8515909,
+              -61.0852051
+            ],
+            "rotation": [
+              -1.72901011,
+              -2.2713623,
+              0.0
             ]
           },
           "zx": {
             "position": [
-              166.255859,
-              8.069962,
-              -378.561768
+              -4.1875,
+              5.308098,
+              86.4331055
             ],
             "rotation": [
-              -2.29547119,
-              155.74115,
-              359.137115
+              357.694946,
+              -2.2713623,
+              0.0
             ]
           }
         },
@@ -12293,22 +12996,6 @@
       "rotation":[0.0,115.49,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsax14gf"
-    },
-    "prop-41": {
-      "kind": "Prop",
-      "identifier": "girderbridge",
-      "position":[450.1685,105.689949,-306.726044],
-      "rotation":[0.0,205.0901,0.0],
-      "scale":[0.9053379,1.0,0.5949563],
-      "folder": "Fpsax7sfg"
-    },
-    "prop-42": {
-      "kind": "Prop",
-      "identifier": "girderbridge",
-      "position":[448.396149,105.654396,-310.6072],
-      "rotation":[0.0,205.0901,0.0],
-      "scale":[0.9053379,1.0,0.5949563],
-      "folder": "Fpsax7sfg"
     },
     "prop-5": {
       "kind": "Prop",
@@ -13151,7 +13838,114 @@
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxvqnx"
     },
-    "south park place": {
+    "south-jefferson-road": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              220.633057,
+              2.21714783,
+              430.4839
+            ],
+            "rotation": [
+              0.0,
+              -151.832916,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              109.250488,
+              1.08765221,
+              217.494141
+            ],
+            "rotation": [
+              0.269235849,
+              -151.208908,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              5.773926,
+              7.62939453E-06,
+              10.4882813
+            ],
+            "rotation": [
+              0.1827257,
+              -152.85849,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              -12.4819336,
+              7.62939453E-06,
+              -25.1030273
+            ],
+            "rotation": [
+              0.3748215,
+              -152.85849,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              -57.25464,
+              -1.047645,
+              -117.702393
+            ],
+            "rotation": [
+              0.5835313,
+              -152.85849,
+              0.0
+            ]
+          },
+          "zn": {
+            "position": [
+              -68.14307,
+              -1.11271071,
+              -138.942383
+            ],
+            "rotation": [
+              0.1561897,
+              -152.85849,
+              0.0
+            ]
+          },
+          "zu": {
+            "position": [
+              -146.519775,
+              -1.52980042,
+              -270.2141
+            ],
+            "rotation": [
+              0.15618968,
+              213.574081,
+              0.0
+            ]
+          }
+        },
+        "width": 15.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[3005.72046,79.75174,2749.42017],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
+    },
+    "south-orange": {
+      "kind": "Prop",
+      "identifier": "rr/station-flag-stop",
+      "position":[17989.92,48.76729,-5638.3335],
+      "rotation":[0.0,21.5734,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxprxr"
+    },
+    "south-park-place": {
       "kind": "Builtin",
       "builtinId": "road",
       "params": {
@@ -13225,14 +14019,6 @@
       "rotation":[0.0,0.0,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxvqnx"
-    },
-    "south-orange": {
-      "kind": "Prop",
-      "identifier": "rr/station-flag-stop",
-      "position":[17989.92,48.76729,-5638.3335],
-      "rotation":[0.0,21.5734,0.0],
-      "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxprxr"
     },
     "spring-street": {
       "kind": "Builtin",
@@ -13755,6 +14541,10 @@
     "Fpsaxkkxh": {
       "name": "Morristown",
       "parent": "Fpsax7olz"
+    },
+    "Fpsaxn1zi": {
+      "name": "Crossings",
+      "parent": "Fpsaxvqnx"
     },
     "Fpsaxnbot": {
       "name": "brick",
