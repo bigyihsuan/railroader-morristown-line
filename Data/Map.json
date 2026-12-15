@@ -5771,7 +5771,8 @@
         "a": "Npsax34iq",
         "b": "Npsax72h7",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxbknf": {
         "a": "Npsaxdqkd",
@@ -7506,7 +7507,8 @@
         "a": "Npsax34iq",
         "b": "Npsaxnu38",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxmk3k": {
         "a": "Npsaxxww3",
@@ -7569,7 +7571,8 @@
         "a": "Npsaxnu38",
         "b": "Npsaxrzdq",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxmuuv": {
         "a": "Npsax2ic6",
@@ -8928,7 +8931,8 @@
         "a": "Npsaxw5nj",
         "b": "Npsax34iq",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxw3si": {
         "a": "Npsaxjbm3",
@@ -9325,7 +9329,8 @@
         "a": "Npsaxw5nj",
         "b": "Npsaxnqhz",
         "groupId": "80 Whippany Branch",
-        "speedLimit": 25
+        "speedLimit": 25,
+        "flags": 16
       },
       "Spsaxy8yq": {
         "a": "Npsaxdhra",
@@ -10205,7 +10210,7 @@
         "industries": {
           "industry-abc": {
             "name": "ABC Roofing",
-            "position":[1929.16528,80.67957,1679.77954],
+            "position":[1921.55884,80.67957,1688.06262],
             "usesContract": true,
             "trackSpans": {
               "span1": [
@@ -10216,8 +10221,8 @@
             "components": {
               "industryunloader": {
                 "kind": "IndustryUnloader",
-                "loadId": "rr/building-supplies",
-                "carUnloadRate": 500000.0,
+                "loadId": "rr/lumber-dimensional",
+                "carUnloadRate": 300000.0,
                 "storageConsumptionRate": 100000.0,
                 "maxStorage": 500000.0,
                 "orderAwayEmpties": true,
@@ -10226,7 +10231,21 @@
                 "trackSpans": [
                   "span1"
                 ],
-                "carTypeFilter": "FM*,XM*"
+                "carTypeFilter": "FM*"
+              },
+              "industryunloader-2": {
+                "kind": "IndustryUnloader",
+                "loadId": "scold/wood-shingles",
+                "carUnloadRate": 100000.0,
+                "storageConsumptionRate": 50000.0,
+                "maxStorage": 300000.0,
+                "orderAwayEmpties": true,
+                "orderLoads": true,
+                "name": "ABC Roofing",
+                "trackSpans": [
+                  "span1"
+                ],
+                "carTypeFilter": "XM*"
               }
             }
           },
@@ -10443,8 +10462,28 @@
             "name": "Suburban Heating Oil",
             "position":[6116.271,55.2554474,2383.4314],
             "usesContract": true,
-            "trackSpans": {},
-            "components": {}
+            "trackSpans": {
+              "span1": [
+                "Spsaxy4d9|a|3.202206",
+                "Spsaxy4d9|b|246.1534"
+              ]
+            },
+            "components": {
+              "industryunloader": {
+                "kind": "IndustryUnloader",
+                "loadId": "scold/fuel-oil",
+                "carUnloadRate": 16000.0,
+                "storageConsumptionRate": 8000.0,
+                "maxStorage": 16000.0,
+                "orderAwayEmpties": true,
+                "orderLoads": true,
+                "name": "Suburban Heating Oil",
+                "trackSpans": [
+                  "span1"
+                ],
+                "carTypeFilter": "T*"
+              }
+            }
           },
           "industry-troy-transload": {
             "name": "Troy Hills Team Tracks",
