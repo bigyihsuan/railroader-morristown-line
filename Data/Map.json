@@ -9968,7 +9968,7 @@
           "industry-dover-interchange": {
             "name": "Dover Interchange",
             "position":[-7744.8374,178.279572,10066.3906],
-            "usesContract": true,
+            "usesContract": false,
             "trackSpans": {
               "span1": [
                 "Spsax36ig|a|2.497782",
@@ -10840,9 +10840,9 @@
               "industryunloader": {
                 "kind": "IndustryUnloader",
                 "loadId": "scold/fuel-oil",
-                "carUnloadRate": 16000.0,
-                "storageConsumptionRate": 8000.0,
-                "maxStorage": 16000.0,
+                "carUnloadRate": 32000.0,
+                "storageConsumptionRate": 32000.0,
+                "maxStorage": 32000.0,
                 "orderAwayEmpties": true,
                 "orderLoads": true,
                 "name": "Suburban Heating Oil",
