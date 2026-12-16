@@ -6,6 +6,7 @@ This is a map mod modeling the DL&W's main line (present-day NJT Morristown line
   - [Mod Dependencies](#mod-dependencies)
     - [Recommendations](#recommendations)
   - [Time Period and Historicity](#time-period-and-historicity)
+  - [Economy](#economy)
   - [The Main Line](#the-main-line)
     - [Dover](#dover)
     - [Denville](#denville)
@@ -56,6 +57,18 @@ The intended time period is 1950s transition-era DL&W.
 However, it's actually rather hard finding info online about this line for some reason, especially the M&E's Whippany branch.
 Industries included on the map are based on industries that exist now or existed in the past along the line.
 Specific track and building layouts for industries are somewhat hypothetical.
+
+## Economy
+
+Unlike the base game, the early-game money maker is commuter service along the line.
+You will need to use these passengers to get enough money
+to either start building west (more commuters, and eventually the Whippany Branch),
+or building east (towards Hoboken, its massive freight yard, and the Harrison Branch).
+(Supplemental income from the team tracks is also a thing.)
+
+Once you reach Morristown, you can build the Whippany Branch, which has four more passenger stations,
+and many, many industries to service.
+
 
 ## The Main Line
 
