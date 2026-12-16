@@ -162,6 +162,8 @@ A turntable is included for turning locomotives.
 
 ### East Hanover
 
+- Murray Industrial Park: An industrial park off Ridgedale Ave. Has several warehouse spurs.
+
 ### Roseland
 
 - Givaudan Flavors: flavoring and perfume manufacturer.

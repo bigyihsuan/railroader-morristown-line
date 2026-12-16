@@ -10968,6 +10968,13 @@
             "usesContract": false,
             "trackSpans": {},
             "components": {}
+          },
+          "industry-murray-park": {
+            "name": "(TODO)Murray Industrial Park",
+            "position":[8075.072,63.1694946,1943.8396],
+            "usesContract": false,
+            "trackSpans": {},
+            "components": {}
           }
         },
         "reportStation": "station-east-hanover"
