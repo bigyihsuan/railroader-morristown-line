@@ -10538,7 +10538,7 @@
           },
           "industry-morristown-lumber": {
             "name": "Morristown Lumber",
-            "position":[800.6166,89.37374,539.430542],
+            "position":[784.6328,88.7603,522.613953],
             "usesContract": true,
             "trackSpans": {
               "span1": [
@@ -11102,7 +11102,7 @@
                 "productionRate": 0.0,
                 "maxStorage": 16000.0,
                 "orderEmpties": true,
-                "name": "Royal Lubricants Lubricant",
+                "name": "Royal Lubricants TW",
                 "trackSpans": [
                   "west-facing"
                 ],
@@ -11116,7 +11116,7 @@
                 "maxStorage": 30000.0,
                 "orderAwayEmpties": true,
                 "orderLoads": true,
-                "name": "Royal Lubricants Additives",
+                "name": "Royal Lubricants TW",
                 "trackSpans": [
                   "west-facing"
                 ],
@@ -11130,7 +11130,7 @@
                 "maxStorage": 8000.0,
                 "orderAwayEmpties": true,
                 "orderLoads": true,
-                "name": "Royal Lubricants Base Oil",
+                "name": "Royal Lubricants TE",
                 "trackSpans": [
                   "east-facing"
                 ],
