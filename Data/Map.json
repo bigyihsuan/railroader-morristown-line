@@ -10315,7 +10315,7 @@
           "interchange-rahway": {
             "name": "Summit Interchange (Rahway Valley)",
             "position":[10078.8271,111.831856,-8998.729],
-            "usesContract": true,
+            "usesContract": false,
             "trackSpans": {
               "span-interchange": [
                 "Spsaxuknw|a|0.995483",
