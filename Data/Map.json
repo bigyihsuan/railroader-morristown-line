@@ -3,7 +3,7 @@
     "groups": {
       "00 West of Dover": {
         "enabled": true,
-        "available": false
+        "available": true
       },
       "01 Dover-Morristown": {
         "enabled": true,
@@ -11786,8 +11786,7 @@
       "position":[9146.657,68.72337,2543.84033],
       "rotation":[0.0,251.5036,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "crossing-east-frederick-place": {
       "kind": "RRWS.Crossing",
@@ -11848,8 +11847,7 @@
       "position":[12186.249,62.9351,2382.85913],
       "rotation":[0.0,290.7993,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "crossing-may-lane": {
       "kind": "RRWS.Crossing",
@@ -11864,8 +11862,7 @@
       "position":[10863.9219,63.60492,2452.2417],
       "rotation":[0.0,242.4994,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "crossing-parsippany-road": {
       "kind": "RRWS.Crossing",
@@ -11896,8 +11893,7 @@
       "position":[8641.633,60.4731827,2570.41187],
       "rotation":[0.0,330.7479,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "crossing-ridgedale-avenue-morristown": {
       "kind": "RRWS.Crossing",
@@ -11913,8 +11909,7 @@
       "position":[737.7195,89.74074,582.906555],
       "rotation":[0.0,296.1045,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "crossing-route-10": {
       "kind": "RRWS.Crossing",
