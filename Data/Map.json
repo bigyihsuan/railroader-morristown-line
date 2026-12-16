@@ -716,6 +716,10 @@
         "position":[-6367.321,171.337,9640.95],
         "rotation":[0.0,284.36,0.0]
       },
+      "Npsax5hip": {
+        "position":[12608.81,67.683,2427.138],
+        "rotation":[0.0,256.9978,0.0]
+      },
       "Npsax5iiz": {
         "position":[-745.224,160.922,8165.21],
         "rotation":[0.3367,167.1029,0.2438]
@@ -2630,6 +2634,10 @@
         "position":[8893.762,64.595,2557.035],
         "rotation":[0.9345,273.0099,-0.0003]
       },
+      "Npsaxlkkw": {
+        "position":[12274.2607,63.953,2383.727],
+        "rotation":[0.7444,269.0192,0.0182]
+      },
       "Npsaxll2t": {
         "position":[8069.661,55.52,2601.351],
         "rotation":[0.3854,273.0233,0.0]
@@ -2705,6 +2713,10 @@
       "Npsaxmne8": {
         "position":[-3.611,93.24,290.075],
         "rotation":[0.0,85.5,0.0]
+      },
+      "Npsaxmoc4": {
+        "position":[12352.48,64.967,2384.849],
+        "rotation":[0.9213,265.005,0.0]
       },
       "Npsaxmxin": {
         "position":[10021.0566,111.949,-8974.252],
@@ -2891,7 +2903,7 @@
         "rotation":[0.7473,81.86,-0.0213]
       },
       "Npsaxofxu": {
-        "position":[681.781,88.587,579.273],
+        "position":[681.773,89.178,579.273],
         "rotation":[0.7366,266.1693,0.0006],
         "flipSwitchStand": true
       },
@@ -2983,6 +2995,10 @@
       "Npsaxpjgq": {
         "position":[-273.65,106.067,1656.629],
         "rotation":[-0.4475,357.4888,0.0]
+      },
+      "Npsaxpk01": {
+        "position":[12274.334,63.92,2379.461],
+        "rotation":[0.6137,269.0194,0.0171]
       },
       "Npsaxpmcz": {
         "position":[-3222.859,169.956,9132.049],
@@ -3294,6 +3310,10 @@
       "Npsaxscr2": {
         "position":[9203.257,107.319,-8734.949],
         "rotation":[0.3696,286.5858,0.0]
+      },
+      "Npsaxsejv": {
+        "position":[12652.4824,68.388,2442.335],
+        "rotation":[0.8783,255.1805,0.0107]
       },
       "Npsaxsfm4": {
         "position":[13045.0244,59.874,-8027.329],
@@ -4281,6 +4301,12 @@
         "groupId": "80 Whippany Branch",
         "speedLimit": 25
       },
+      "Spsax1548": {
+        "a": "Npsax5hip",
+        "b": "Npsaxmoc4",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 25
+      },
       "Spsax15e0": {
         "a": "Npsaxpy7u",
         "b": "Npsax5t9v",
@@ -4318,6 +4344,12 @@
         "groupId": "80 Whippany Branch",
         "speedLimit": 15,
         "flags": 16
+      },
+      "Spsax1ck9": {
+        "a": "Npsaxsejv",
+        "b": "Npsaxxd2n",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 35
       },
       "Spsax1cpp": {
         "a": "Npsaxzxw1",
@@ -4908,6 +4940,12 @@
         "groupId": "80 Whippany Branch",
         "speedLimit": 35
       },
+      "Spsax5h9r": {
+        "a": "Npsaxej1t",
+        "b": "Npsaxofxu",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 35
+      },
       "Spsax5hkc": {
         "a": "Npsaxi6o9",
         "b": "Npsaxaztj",
@@ -5109,6 +5147,12 @@
         "b": "Npsax4x6x",
         "groupId": "01 Dover-Morristown"
       },
+      "Spsax6sm3": {
+        "a": "Npsax5hip",
+        "b": "Npsaxsejv",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 25
+      },
       "Spsax6tn0": {
         "a": "Npsaxhxul",
         "b": "Npsaxyzjh",
@@ -5172,12 +5216,6 @@
         "b": "Npsax7g7q",
         "groupId": "80 Whippany Branch",
         "speedLimit": 25
-      },
-      "Spsax78yy": {
-        "a": "Npsaxjqcv",
-        "b": "Npsaxxd2n",
-        "groupId": "80 Whippany Branch",
-        "speedLimit": 35
       },
       "Spsax79os": {
         "a": "Npsaxkr2h",
@@ -5354,6 +5392,12 @@
         "groupId": "80 Whippany Branch",
         "speedLimit": 25,
         "flags": 16
+      },
+      "Spsax8hoh": {
+        "a": "Npsaxkblt",
+        "b": "Npsaxlkkw",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 35
       },
       "Spsax8j44": {
         "a": "Npsaxy8sf",
@@ -5789,6 +5833,12 @@
         "b": "Npsaxdqkd",
         "groupId": "00 West of Dover"
       },
+      "Spsaxba0g": {
+        "a": "Npsaxmoc4",
+        "b": "Npsaxpk01",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 25
+      },
       "Spsaxbdnz": {
         "a": "Npsaxsh43",
         "b": "Npsaxge92",
@@ -5970,7 +6020,7 @@
         "b": "Npsaxjqcv",
         "groupId": "80 Whippany Branch",
         "speedLimit": 35,
-        "flags": 6
+        "flags": 536870918
       },
       "Spsaxceb7": {
         "a": "Npsaxk9v4",
@@ -6650,6 +6700,12 @@
         "speedLimit": 15,
         "flags": 16
       },
+      "Spsaxglhu": {
+        "a": "Npsaxl8tv",
+        "b": "Npsaxpk01",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 25
+      },
       "Spsaxgn79": {
         "a": "Npsax7vyg",
         "b": "Npsaxr8xo",
@@ -6737,12 +6793,6 @@
         "a": "Npsax3iao",
         "b": "Npsaxph1k",
         "groupId": "01 Dover-Morristown"
-      },
-      "Spsaxhbi8": {
-        "a": "Npsaxkblt",
-        "b": "Npsaxl8tv",
-        "groupId": "80 Whippany Branch",
-        "speedLimit": 35
       },
       "Spsaxhbkz": {
         "a": "Npsaxlb96",
@@ -7372,7 +7422,7 @@
         "b": "Npsax9q6g",
         "groupId": "80 Whippany Branch",
         "speedLimit": 35,
-        "flags": 6
+        "flags": 34537478
       },
       "Spsaxlcd8": {
         "a": "Npsaxm041",
@@ -8033,12 +8083,6 @@
         "b": "Npsaxkdgl",
         "groupId": "01 Dover-Morristown"
       },
-      "Spsaxpk31": {
-        "a": "Npsaxej1t",
-        "b": "Npsaxofxu",
-        "groupId": "80 Whippany Branch",
-        "speedLimit": 35
-      },
       "Spsaxpkec": {
         "a": "Npsax1bj4",
         "b": "Npsaxoy5u",
@@ -8342,6 +8386,12 @@
         "a": "Npsaxbtm9",
         "b": "Npsax42no",
         "groupId": ""
+      },
+      "Spsaxriww": {
+        "a": "Npsaxjqcv",
+        "b": "Npsaxsejv",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 35
       },
       "Spsaxrj1q": {
         "a": "Npsaxwcoz",
@@ -9406,7 +9456,7 @@
         "b": "Npsax6n6d",
         "groupId": "80 Whippany Branch",
         "speedLimit": 35,
-        "flags": 2
+        "flags": 33554438
       },
       "Spsaxy7ff": {
         "a": "Npsaxw5nj",
@@ -9625,6 +9675,12 @@
         "a": "Npsax6nu1",
         "b": "Npsax0qi1",
         "groupId": "02 Morristown-Summit"
+      },
+      "Spsaxzs3v": {
+        "a": "Npsaxlkkw",
+        "b": "Npsaxl8tv",
+        "groupId": "80 Whippany Branch",
+        "speedLimit": 35
       },
       "Spsaxzt8j": {
         "a": "Npsaxl2l0",
@@ -10056,35 +10112,63 @@
         "tagColor": "0f8554",
         "position":[12.3402824,103.299149,54.3027725],
         "industries": {
-          "industry-morristown-house": {
-            "name": "Morristown House Track",
-            "position":[-68.24875,101.121216,81.04578],
+          "industry-morristown-depot": {
+            "name": "Morristown Depot",
+            "position":[8.315308,103.107422,45.94658],
             "usesContract": false,
             "trackSpans": {
-              "span-morristown-house-track": [
-                "Spsax1z3y|a|0.5989575",
-                "Spsax1z3y|b|1.810318"
+              "span1": [
+                "Spsax1z3y|a|2.257057",
+                "Spsax1z3y|b|8.868858"
               ]
             },
             "components": {
               "teamtrack-morristown": {
                 "kind": "TeamTrack",
-                "idealCars": 1.0,
-                "profileEntries": [],
-                "name": "FR1",
-                "trackSpans": [
-                  "span-morristown-house-track"
+                "idealCars": 4.0,
+                "profileEntries": [
+                  {
+                    "tag": "a",
+                    "export": false,
+                    "loadId": "scold/boxcar-general-goods",
+                    "loadingTime": 1.0,
+                    "carTypeFilter": "XM*"
+                  },
+                  {
+                    "tag": "b",
+                    "export": false,
+                    "loadId": "scold/fuel-oil",
+                    "loadingTime": 1.33,
+                    "carTypeFilter": "T*"
+                  },
+                  {
+                    "tag": "c",
+                    "export": false,
+                    "loadId": "rr/building-supplies",
+                    "loadingTime": 2.0,
+                    "carTypeFilter": "XM*,FM*"
+                  },
+                  {
+                    "tag": "d",
+                    "export": false,
+                    "loadId": "rr/boxcar-generic",
+                    "loadingTime": 0.75,
+                    "carTypeFilter": "XM*,FM*"
+                  },
+                  {
+                    "tag": "e",
+                    "export": false,
+                    "loadId": "rr/boxcar-generic",
+                    "loadingTime": 1.5,
+                    "carTypeFilter": "XM*,FM*"
+                  }
                 ],
-                "carTypeFilter": "XM*,FM*"
+                "name": "Morristown Depot",
+                "trackSpans": [
+                  "span1"
+                ]
               }
             }
-          },
-          "industry-morristown-pax": {
-            "name": "Morristown",
-            "position":[8.315308,103.107422,45.94658],
-            "usesContract": false,
-            "trackSpans": {},
-            "components": {}
           },
           "industry-whippany-shops": {
             "name": "Whippany Branch Shops",
@@ -10878,7 +10962,7 @@
         "name": "Roseland",
         "radius": 1000.0,
         "tagColor": "666666",
-        "position":[12217.4521,63.0690346,2391.6875],
+        "position":[12213.2119,63.0690346,2391.6875],
         "industries": {
           "industry-givaudan": {
             "name": "Givaudan Flavors",
@@ -10969,7 +11053,7 @@
           },
           "industry-roseland": {
             "name": "Roseland",
-            "position":[12217.6973,63.0690346,2392.51831],
+            "position":[12213.457,63.0690346,2392.51831],
             "usesContract": false,
             "trackSpans": {},
             "components": {}
@@ -11139,19 +11223,23 @@
         "code": "MOR",
         "name": "Morristown",
         "passengerStop": {
-          "industry": "industry-morristown-pax",
+          "industry": "industry-morristown-depot",
           "trackSpans": {
-            "span1": [
+            "branch1": [
+              "Spsaxx16j|b|0.9589767",
+              "Spsax3l9w|b|9.82909"
+            ],
+            "branch2": [
+              "Spsaxp1mq|a|5.48545",
+              "Spsaxg4hx|b|17.07829"
+            ],
+            "main1": [
               "Spsaxicu2|a|2.965071",
               "Spsaxv5tm|a|4.066111"
             ],
-            "span2": [
+            "main2": [
               "Spsax98yz|a|1.986704",
               "Spsax1kx6|a|5.044873"
-            ],
-            "span3": [
-              "Spsaxx16j|b|0.9589767",
-              "Spsax3l9w|b|9.82909"
             ]
           },
           "basePopulation": 170
@@ -11183,7 +11271,7 @@
           "trackSpans": {
             "span1": [
               "Spsaxn4of|b|113.3651",
-              "Spsaxhbi8|a|125.9884"
+              "Spsaxn4of|a|0.7278181"
             ]
           },
           "basePopulation": 20
@@ -11604,8 +11692,7 @@
       "position":[6629.25244,56.0010376,2676.88647],
       "rotation":[0.0,308.1696,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "crossing-cedar-knolls-road": {
       "kind": "RRWS.Crossing",
@@ -11619,6 +11706,21 @@
       "soundHorn": true,
       "position":[2239.531,79.9909439,2377.02612],
       "rotation":[0.0,216.5896,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi"
+    },
+    "crossing-deforest-avenue": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 15.0,
+      "roadLength": 18.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[9146.657,68.72337,2543.84033],
+      "rotation":[0.0,251.5036,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxn1zi",
       "kind": "RRWS.Crossing"
@@ -11636,8 +11738,7 @@
       "position":[1769.04,81.21775,1741.10291],
       "rotation":[0.0,36.4349,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "crossing-east-hanover-ave": {
       "kind": "RRWS.Crossing",
@@ -11652,8 +11753,7 @@
       "position":[1251.12939,93.68834,1040.6853],
       "rotation":[0.0,19.0347,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "crossing-eden-lane/elm-place": {
       "kind": "RRWS.Crossing",
@@ -11667,6 +11767,38 @@
       "soundHorn": true,
       "position":[2731.39746,79.24866,2700.2627],
       "rotation":[0.0,20.2131,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi"
+    },
+    "crossing-eisenhower-parkway": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 30.0,
+      "roadLength": 18.0,
+      "padLength": 35.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[12186.249,62.9351,2382.85913],
+      "rotation":[0.0,290.7993,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
+    },
+    "crossing-may-lane": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 10.0,
+      "roadLength": 18.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[10863.9219,63.60492,2452.2417],
+      "rotation":[0.0,242.4994,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxn1zi",
       "kind": "RRWS.Crossing"
@@ -11684,6 +11816,39 @@
       "position":[4746.16064,62.4710541,2863.81348],
       "rotation":[0.0,293.2619,0.0],
       "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi"
+    },
+    "crossing-ridgedale-avenue-easthanover": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 12.0,
+      "roadLength": 18.0,
+      "padLength": 50.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[8641.633,60.4731827,2570.41187],
+      "rotation":[0.0,330.7479,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxn1zi",
+      "kind": "RRWS.Crossing"
+    },
+    "crossing-ridgedale-avenue-morristown": {
+      "kind": "RRWS.Crossing",
+      "roadWidth": 15.0,
+      "roadLength": 15.0,
+      "padLength": 22.0,
+      "approachLength": 400.0,
+      "lightsSeconds": 25.0,
+      "gatesSeconds": 20.0,
+      "automaticGates": false,
+      "crossbucks": true,
+      "soundHorn": true,
+      "position":[737.7195,89.74074,582.906555],
+      "rotation":[0.0,296.1045,0.0],
+      "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxn1zi",
       "kind": "RRWS.Crossing"
     },
@@ -11700,8 +11865,7 @@
       "position":[4960.44141,61.99086,2912.33984],
       "rotation":[0.0,204.5091,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "crossing-south-jefferson-road": {
       "kind": "RRWS.Crossing",
@@ -11716,8 +11880,7 @@
       "position":[3001.60718,79.984436,2740.09644],
       "rotation":[0.0,110.6755,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "crossing-troy-hills-road": {
       "kind": "RRWS.Crossing",
@@ -11732,8 +11895,7 @@
       "position":[5735.737,66.719,2814.392],
       "rotation":[0.0,281.4033,0.0],
       "scale":[1.0,1.0,1.0],
-      "folder": "Fpsaxn1zi",
-      "kind": "RRWS.Crossing"
+      "folder": "Fpsaxn1zi"
     },
     "curvemask": {
       "kind": "CurveMask",
@@ -11789,7 +11951,95 @@
       "flattenHeightmap": true,
       "position":[94.92863,98.45375,-51.37099],
       "rotation":[0.0,290.7273,0.0],
-      "scale":[1.0,1.0,1.0]
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
+    },
+    "deforest-avenue": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              -75.359375,
+              -0.036491394,
+              155.008789
+            ],
+            "rotation": [
+              0.0,
+              152.783813,
+              0.0
+            ]
+          },
+          "n": {
+            "position": [
+              -26.38086,
+              -0.0182495117,
+              71.52661
+            ],
+            "rotation": [
+              0.0,
+              148.321487,
+              0.0
+            ]
+          },
+          "p": {
+            "position": [
+              -1.20996094,
+              -0.00484466553,
+              5.715576
+            ],
+            "rotation": [
+              359.989227,
+              166.268387,
+              -1.042204E-10
+            ]
+          },
+          "r": {
+            "position": [
+              1.67578125,
+              -0.002571106,
+              -6.09277344
+            ],
+            "rotation": [
+              359.989227,
+              166.268387,
+              -1.042204E-10
+            ]
+          },
+          "u": {
+            "position": [
+              56.6084,
+              0.304618835,
+              -267.9253
+            ],
+            "rotation": [
+              359.949524,
+              167.283051,
+              0.00101304986
+            ]
+          },
+          "w": {
+            "position": [
+              118.793945,
+              0.839866638,
+              -528.175049
+            ],
+            "rotation": [
+              -0.09020212,
+              165.561081,
+              0.000133094378
+            ]
+          }
+        },
+        "width": 15.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[9146.388,68.51401,2543.84717],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
     },
     "den-rt53": {
       "kind": "Builtin",
@@ -11907,6 +12157,93 @@
       "rotation":[0.003,276.8961,-0.0021],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxkkxh"
+    },
+    "eagle-rock-avenue": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              40.14453,
+              2.11264038,
+              5.13110352
+            ],
+            "rotation": [
+              0.0,
+              262.1859,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              -64.2431641,
+              -2.77805328,
+              -9.287598
+            ],
+            "rotation": [
+              0.0,
+              265.650879,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              -330.7422,
+              -8.55423,
+              73.52783
+            ],
+            "rotation": [
+              1.19356239,
+              314.63504,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              -462.52832,
+              -12.6592522,
+              201.868408
+            ],
+            "rotation": [
+              1.29824674,
+              314.63504,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              -493.869141,
+              -13.6146736,
+              225.426758
+            ],
+            "rotation": [
+              0.848933458,
+              300.803162,
+              0.0
+            ]
+          },
+          "zn": {
+            "position": [
+              -675.2373,
+              -16.2700386,
+              318.896729
+            ],
+            "rotation": [
+              0.744511545,
+              304.472,
+              0.0
+            ]
+          }
+        },
+        "width": 15.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[13136.1191,74.10982,2410.02222],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
     },
     "east orange": {
       "kind": "Prop",
@@ -12285,6 +12622,141 @@
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxvqnx"
     },
+    "eisenhower-parkway": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "ah": {
+            "position": [
+              -654.5586,
+              -7.16663742,
+              -876.926758
+            ],
+            "rotation": [
+              -0.4103373,
+              25.52061,
+              359.313354
+            ]
+          },
+          "an": {
+            "position": [
+              -428.1543,
+              -3.024311,
+              -387.846558
+            ],
+            "rotation": [
+              -1.02743638,
+              25.3150253,
+              359.3225
+            ]
+          },
+          "b": {
+            "position": [
+              -295.1123,
+              6.37916565,
+              -223.124756
+            ],
+            "rotation": [
+              -2.110162,
+              60.5082855,
+              359.391785
+            ]
+          },
+          "c": {
+            "position": [
+              -180.881836,
+              9.75589,
+              -160.038086
+            ],
+            "rotation": [
+              0.264020115,
+              60.508297,
+              0.6491421
+            ]
+          },
+          "e": {
+            "position": [
+              -66.25,
+              5.13425446,
+              -80.8747559
+            ],
+            "rotation": [
+              3.1339736,
+              48.54825,
+              0.0
+            ]
+          },
+          "i": {
+            "position": [
+              -5.34472656,
+              0.0,
+              -10.6569824
+            ],
+            "rotation": [
+              2.48966885,
+              26.67286,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              5.5546875,
+              0.0,
+              11.0751953
+            ],
+            "rotation": [
+              1.485608,
+              26.6728611,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              84.8964844,
+              -4.69100571,
+              145.358887
+            ],
+            "rotation": [
+              0.652982354,
+              40.60981,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              261.6494,
+              -4.84188843,
+              347.142578
+            ],
+            "rotation": [
+              -0.0139785809,
+              42.34926,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              513.1289,
+              -4.537304,
+              607.114746
+            ],
+            "rotation": [
+              -0.04824409,
+              44.14284,
+              0.00100861292
+            ]
+          }
+        },
+        "width": 30.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[12186.09,62.67646,2382.49341],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
+    },
     "grove-st": {
       "kind": "Prop",
       "identifier": "rr/station-flag-stop",
@@ -12308,6 +12780,69 @@
       "rotation":[0.0,21.5734,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxprxr"
+    },
+    "may-lane": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              -132.255859,
+              8.461861,
+              168.650879
+            ],
+            "rotation": [
+              2.0681603,
+              141.891541,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              12.3447266,
+              0.0,
+              -15.7348633
+            ],
+            "rotation": [
+              1.73731875,
+              141.891541,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              36.3623047,
+              -0.120990753,
+              -57.8701172
+            ],
+            "rotation": [
+              0.6632624,
+              141.891541,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              131.160156,
+              -2.34408951,
+              -179.028076
+            ],
+            "rotation": [
+              0.0,
+              141.891541,
+              0.0
+            ]
+          }
+        },
+        "width": 10.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[10840.707,63.8752,2486.59033],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
     },
     "melanie-lane": {
       "kind": "Builtin",
@@ -12997,6 +13532,14 @@
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsax14gf"
     },
+    "prop-41": {
+      "kind": "Prop",
+      "identifier": "girderbridgeroad",
+      "position":[678.802551,87.94683,505.2571],
+      "rotation":[0.0,125.5014,0.0],
+      "scale":[1.931354,1.0,1.76255286],
+      "folder": "Fpsax7sfg"
+    },
     "prop-5": {
       "kind": "Prop",
       "identifier": "rr/power-house-large",
@@ -13093,7 +13636,7 @@
     "prop-roseville": {
       "kind": "Prop",
       "identifier": "rr/station-flag-stop",
-      "position":[12217.7715,63.0699234,2390.568],
+      "position":[12213.5313,63.0699234,2390.568],
       "rotation":[0.0,179.64,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsax7wx1"
@@ -13180,7 +13723,7 @@
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxkkxh"
     },
-    "ridgedale-ave": {
+    "ridgedale-avenue-cedarknolls": {
       "kind": "Builtin",
       "builtinId": "road",
       "params": {
@@ -13215,6 +13758,303 @@
         "capFalloffEnd": 10.0
       },
       "position":[2023.10608,87.51053,2557.5293],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
+    },
+    "ridgedale-avenue-easthanover": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              -544.3291,
+              0.6397896,
+              -138.795654
+            ],
+            "rotation": [
+              -359.5747,
+              73.54013,
+              -0.0340828076
+            ]
+          },
+          "r": {
+            "position": [
+              -42.6269531,
+              -0.433017731,
+              -8.519775
+            ],
+            "rotation": [
+              0.07082921,
+              78.12207,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              36.03418,
+              0.4161415,
+              7.4831543
+            ],
+            "rotation": [
+              -0.6060756,
+              78.12207,
+              0.0
+            ]
+          },
+          "y": {
+            "position": [
+              269.24707,
+              3.860489,
+              53.1914063
+            ],
+            "rotation": [
+              -0.9548437,
+              78.12207,
+              0.0
+            ]
+          },
+          "yn": {
+            "position": [
+              349.956055,
+              5.667816,
+              80.53613
+            ],
+            "rotation": [
+              -1.3423512,
+              63.81863,
+              0.276703119
+            ]
+          },
+          "z": {
+            "position": [
+              421.6621,
+              7.850754,
+              125.032715
+            ],
+            "rotation": [
+              -1.33591521,
+              48.2839546,
+              0.475067347
+            ]
+          },
+          "zn": {
+            "position": [
+              436.589844,
+              8.024822,
+              138.340088
+            ],
+            "rotation": [
+              -0.49870488,
+              48.2839546,
+              0.475067347
+            ]
+          },
+          "zu": {
+            "position": [
+              569.9033,
+              9.630432,
+              265.557373
+            ],
+            "rotation": [
+              0.327982873,
+              41.10406,
+              0.57486093
+            ]
+          },
+          "zx": {
+            "position": [
+              778.760742,
+              5.33673859,
+              528.852051
+            ],
+            "rotation": [
+              0.7317465,
+              41.10406,
+              0.57486093
+            ]
+          }
+        },
+        "width": 15.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[8640.966,60.473,2570.47876],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
+    },
+    "ridgedale-avenue-morristown-1": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              -8.614716,
+              -0.286315918,
+              -18.2768631
+            ],
+            "rotation": [
+              0.0,
+              24.6891956,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              39.99655,
+              1.69343567,
+              86.94212
+            ],
+            "rotation": [
+              -0.97855854,
+              24.6891956,
+              0.0
+            ]
+          },
+          "w": {
+            "position": [
+              92.12784,
+              2.15222931,
+              170.811462
+            ],
+            "rotation": [
+              1.367283,
+              41.03108,
+              359.72467
+            ]
+          },
+          "x": {
+            "position": [
+              222.054535,
+              -6.58805847,
+              324.973419
+            ],
+            "rotation": [
+              1.74177659,
+              40.202877,
+              359.7035
+            ]
+          },
+          "y": {
+            "position": [
+              371.408051,
+              -10.9904633,
+              500.642029
+            ],
+            "rotation": [
+              0.527989268,
+              39.6331673,
+              359.682281
+            ]
+          },
+          "z": {
+            "position": [
+              422.716522,
+              -9.2504425,
+              566.777466
+            ],
+            "rotation": [
+              -1.034481,
+              35.18831,
+              359.548828
+            ]
+          }
+        },
+        "width": 15.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[246.698639,98.0592651,-74.55359],
+      "rotation":[0.0,0.0,0.0],
+      "scale":[1.0,1.0,1.0],
+      "folder": "Fpsaxvqnx"
+    },
+    "ridgedale-avenue-morristown-2": {
+      "kind": "Builtin",
+      "builtinId": "road",
+      "params": {
+        "points": {
+          "i": {
+            "position": [
+              -19.4790649,
+              -0.165725708,
+              -26.90741
+            ],
+            "rotation": [
+              -0.645166,
+              36.035675,
+              0.0
+            ]
+          },
+          "r": {
+            "position": [
+              23.3304443,
+              0.540168762,
+              29.7103271
+            ],
+            "rotation": [
+              358.77597,
+              35.9744034,
+              2.66865143E-08
+            ]
+          },
+          "w": {
+            "position": [
+              34.6959839,
+              0.9535675,
+              45.3683472
+            ],
+            "rotation": [
+              358.77597,
+              35.9744034,
+              2.66865143E-08
+            ]
+          },
+          "y": {
+            "position": [
+              93.62549,
+              4.307541,
+              127.209961
+            ],
+            "rotation": [
+              0.0,
+              36.035675,
+              0.0
+            ]
+          },
+          "z": {
+            "position": [
+              136.720764,
+              8.670105,
+              267.9173
+            ],
+            "rotation": [
+              -1.65803134,
+              358.436035,
+              0.0
+            ]
+          },
+          "zn": {
+            "position": [
+              185.013184,
+              17.38005,
+              421.383484
+            ],
+            "rotation": [
+              -3.02057,
+              37.4425545,
+              358.9565
+            ]
+          }
+        },
+        "width": 15.0,
+        "capFalloffStart": 10.0,
+        "capFalloffEnd": 10.0
+      },
+      "position":[708.391846,88.92053,545.042969],
       "rotation":[0.0,0.0,0.0],
       "scale":[1.0,1.0,1.0],
       "folder": "Fpsaxvqnx"
@@ -14234,7 +15074,7 @@
       "params": {
         "station": "station-roseland"
       },
-      "position":[12217.8037,64.44785,2390.07275],
+      "position":[12213.5635,64.44785,2390.07275],
       "rotation":[0.0,359.36,0.0],
       "scale":[1.37631571,2.45892644,1.41366518],
       "folder": "Fpsax7wx1"

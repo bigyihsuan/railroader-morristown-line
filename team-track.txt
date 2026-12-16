@@ -1,0 +1,5 @@
+rr/boxcar-parts, 1, FM
+rr/lumber-dimensional, 0.5, XM
+rr/boxcar-generic, 1.5, XM
+rr/boxcar-generic, 0.75, XM
+rr/building-supplies, 2, XM
