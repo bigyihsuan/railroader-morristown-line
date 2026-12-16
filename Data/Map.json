@@ -636,8 +636,8 @@
         "rotation":[1.2004,164.3241,-0.0239]
       },
       "Npsax4x6j": {
-        "position":[11754.0771,58.462,2404.834],
-        "rotation":[0.137,273.1583,0.0]
+        "position":[11759.0361,58.471,2404.562],
+        "rotation":[0.0653,273.1227,-0.0001]
       },
       "Npsax4x6x": {
         "position":[-3640.363,169.107,9332.806],
@@ -3379,8 +3379,8 @@
         "rotation":[-0.0898,296.4592,0.0009]
       },
       "Npsaxst74": {
-        "position":[11825.7959,58.634,2400.999],
-        "rotation":[0.6967,273.1583,0.0]
+        "position":[11812.9932,58.515,2401.696],
+        "rotation":[0.3752,273.0763,-0.0007]
       },
       "Npsaxstfl": {
         "position":[438.161,106.727,-305.853],
@@ -7552,7 +7552,7 @@
         "b": "Npsaxst74",
         "groupId": "80 Whippany Branch",
         "speedLimit": 35,
-        "flags": 2
+        "flags": 33554438
       },
       "Spsaxm8t8": {
         "a": "Npsaxi7r1",
@@ -10990,38 +10990,24 @@
                 "kind": "FormulaicIndustryComponent",
                 "inputTerms": [
                   {
-                    "loadId": "scold/glass-bottles",
-                    "unitsPerDay": 30000.0
+                    "loadId": "scold/packaging-materials",
+                    "unitsPerDay": 25000.0
                   },
                   {
                     "loadId": "scold/fruit",
-                    "unitsPerDay": 30000.0
+                    "unitsPerDay": 25000.0
                   }
                 ],
                 "outputTerms": [
                   {
                     "loadId": "scold/produce",
-                    "unitsPerDay": 180000.0
+                    "unitsPerDay": 50000.0
                   }
                 ],
                 "name": "",
                 "trackSpans": []
               },
-              "input-generic": {
-                "kind": "IndustryUnloader",
-                "loadId": "scold/glass-bottles",
-                "carUnloadRate": 30000.0,
-                "storageConsumptionRate": 0.0,
-                "maxStorage": 30000.0,
-                "orderAwayEmpties": true,
-                "orderLoads": true,
-                "name": "Polaner P1",
-                "trackSpans": [
-                  "p1"
-                ],
-                "carTypeFilter": "XM*"
-              },
-              "input-grain": {
+              "input-fruit": {
                 "kind": "IndustryUnloader",
                 "loadId": "scold/fruit",
                 "carUnloadRate": 30000.0,
@@ -11035,7 +11021,21 @@
                 ],
                 "carTypeFilter": "XM*"
               },
-              "output-sugar": {
+              "input-packaging": {
+                "kind": "IndustryUnloader",
+                "loadId": "scold/packaging-materials",
+                "carUnloadRate": 50000.0,
+                "storageConsumptionRate": 0.0,
+                "maxStorage": 100000.0,
+                "orderAwayEmpties": true,
+                "orderLoads": true,
+                "name": "Polaner P1",
+                "trackSpans": [
+                  "p1"
+                ],
+                "carTypeFilter": "XM*"
+              },
+              "output-produce": {
                 "kind": "IndustryLoader",
                 "carLoadRate": 100000.0,
                 "orderAwayLoaded": true,
@@ -11072,7 +11072,71 @@
                 "Spsaxxfrz|a|2.68569"
               ]
             },
-            "components": {}
+            "components": {
+              "formula": {
+                "kind": "FormulaicIndustryComponent",
+                "inputTerms": [
+                  {
+                    "loadId": "scold/naptha",
+                    "unitsPerDay": 8000.0
+                  },
+                  {
+                    "loadId": "scold/additives",
+                    "unitsPerDay": 7500.0
+                  }
+                ],
+                "outputTerms": [
+                  {
+                    "loadId": "scold/lube-oil",
+                    "unitsPerDay": 10000.0
+                  }
+                ],
+                "name": "",
+                "trackSpans": []
+              },
+              "industryloader-lube": {
+                "kind": "IndustryLoader",
+                "carLoadRate": 16000.0,
+                "orderAwayLoaded": true,
+                "loadId": "scold/lube-oil",
+                "productionRate": 0.0,
+                "maxStorage": 16000.0,
+                "orderEmpties": true,
+                "name": "Royal Lubricants Lubricant",
+                "trackSpans": [
+                  "west-facing"
+                ],
+                "carTypeFilter": "T*"
+              },
+              "industryunloader-additives": {
+                "kind": "IndustryUnloader",
+                "loadId": "scold/additives",
+                "carUnloadRate": 30000.0,
+                "storageConsumptionRate": 0.0,
+                "maxStorage": 30000.0,
+                "orderAwayEmpties": true,
+                "orderLoads": true,
+                "name": "Royal Lubricants Additives",
+                "trackSpans": [
+                  "west-facing"
+                ],
+                "carTypeFilter": "HMR*"
+              },
+              "industryunloader-base-oil": {
+                "kind": "IndustryUnloader",
+                "loadId": "scold/naptha",
+                "carUnloadRate": 16000.0,
+                "storageConsumptionRate": 0.0,
+                "maxStorage": 8000.0,
+                "orderAwayEmpties": true,
+                "orderLoads": true,
+                "name": "Royal Lubricants Base Oil",
+                "trackSpans": [
+                  "east-facing"
+                ],
+                "carTypeFilter": "T*"
+              }
+            }
           }
         },
         "reportStation": "station-roseland"
