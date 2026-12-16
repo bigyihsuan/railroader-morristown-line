@@ -63,7 +63,7 @@ Specific track and building layouts for industries are somewhat hypothetical.
 
 Dover has a fictional interchange to the west, representing the rest of the DL&W's main line.
 
-The yard is based on the schematic in *Will Sheppard, Schematic Track Diagrams of the Erie Lackawanna Railway*.
+The yard itself is based on the schematic in *Will Sheppard, Schematic Track Diagrams of the Erie Lackawanna Railway*.
 
 A turntable is included.
 (TODO) engine service etc
@@ -83,7 +83,7 @@ The RoW is the present-day one, after the crossing elimination in 1903.
 A small yard and freight house adjacent to the station are sat on top of Lafayette Avenue.
 (Lafayette Ave was built with I-287, and the yard was demolished by then.)
 
-Passenger yard is included.
+Passenger yard to the west is included.
 
 ### Convent
 
@@ -145,11 +145,28 @@ A turntable is included for turning locomotives.
 
 ### Cedar Knolls
 
+- ABC Roofing: a roofing supply company. The present-day building is a commercial space, in-game it (will be) a materials storage yard.
+- Frederick Team Track: represents the M&E East Frederick Transload Facility. A contracted team track, mainly dealing with commodities and bulk materials.
+- Jefferson Petroleum: represents the M&E Jefferson Road Transload Faciltiy. Also a contracted team track, only dealing with tankers.
+- Morristown Lumber: A lumber and building supply company.
+
 ### Whippany
+
+- Channel Lumber
+- Eden Paper Mill: One of United Paperboard's pair of Whippany mills.
+- Hanover Brick Company: A (presently defunct) brick manufacturer in Bee Meadows.
+- McEwan Bros. Paperboard: The McEwan Bros' paperboard mill off Jefferson Road (present-day Veterans Park).
+- Melville Paperboard and Paper: One of United Paperboard's pair of Whippany mills.
+- Suburban Heating Oil: a representation of Suburban Propane.
+- Troy Hills Team Tracks: a representation of M&E's Troy Hills Bulk Transload Facility. Handles both bulk commodities and fluids.
 
 ### East Hanover
 
 ### Roseland
+
+- Givaudan Flavors: flavoring and perfume manufacturer.
+- Polaner Preserves: predecessor to present B&G Foods, produces canned goods.
+- Royal Lubricants
 
 ## Milestones
 
@@ -159,6 +176,7 @@ A turntable is included for turning locomotives.
 1. 1838: Orange to Morristown
    1. Orange to Summit
    1. Summit to Morristown
+1. 1895: Whippany Branch
 1. 1848: Morristown to Dover
 1. 1877: North Bergen Tunnel
 1. 1885: Hoboken Terminal

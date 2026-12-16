@@ -10389,8 +10389,8 @@
               "industryunloader": {
                 "kind": "IndustryUnloader",
                 "loadId": "rr/lumber-dimensional",
-                "carUnloadRate": 300000.0,
-                "storageConsumptionRate": 100000.0,
+                "carUnloadRate": 500000.0,
+                "storageConsumptionRate": 300000.0,
                 "maxStorage": 500000.0,
                 "orderAwayEmpties": true,
                 "orderLoads": true,
@@ -10403,9 +10403,9 @@
               "industryunloader-2": {
                 "kind": "IndustryUnloader",
                 "loadId": "scold/wood-shingles",
-                "carUnloadRate": 100000.0,
-                "storageConsumptionRate": 50000.0,
-                "maxStorage": 300000.0,
+                "carUnloadRate": 400000.0,
+                "storageConsumptionRate": 200000.0,
+                "maxStorage": 400000.0,
                 "orderAwayEmpties": true,
                 "orderLoads": true,
                 "name": "ABC Roofing",
@@ -10547,7 +10547,21 @@
               ]
             },
             "components": {
-              "industryunloader": {
+              "industryunloader-drywall": {
+                "kind": "IndustryUnloader",
+                "loadId": "scold/drywall",
+                "carUnloadRate": 200000.0,
+                "storageConsumptionRate": 50000.0,
+                "maxStorage": 200000.0,
+                "orderAwayEmpties": true,
+                "orderLoads": true,
+                "name": "Morristown Lumber",
+                "trackSpans": [
+                  "span1"
+                ],
+                "carTypeFilter": "XM*"
+              },
+              "industryunloader-lumber": {
                 "kind": "IndustryUnloader",
                 "loadId": "rr/lumber-dimensional",
                 "carUnloadRate": 400000.0,
@@ -10559,7 +10573,7 @@
                 "trackSpans": [
                   "span1"
                 ],
-                "carTypeFilter": "FM*,XM*"
+                "carTypeFilter": "FM*"
               }
             }
           }
@@ -10626,14 +10640,14 @@
             }
           },
           "industry-eden-paper": {
-            "name": "Eden Paper Mill",
+            "name": "(TODO)Eden Paper Mill",
             "position":[4185.45,67.3166962,2797.60913],
             "usesContract": true,
             "trackSpans": {},
             "components": {}
           },
           "industry-hanover-brick": {
-            "name": "Hanover Brick Company",
+            "name": "(TODO)Hanover Brick Company",
             "position":[5283.608,77.7931442,4241.4375],
             "usesContract": true,
             "trackSpans": {
@@ -10820,7 +10834,7 @@
             }
           },
           "industry-melville-paper": {
-            "name": "Melville Paperboard and Paper",
+            "name": "(TODO)Melville Paperboard and Paper",
             "position":[4932.621,61.1728973,2742.649],
             "usesContract": true,
             "trackSpans": {},
@@ -10889,7 +10903,7 @@
                   {
                     "tag": null,
                     "export": true,
-                    "loadId": "rr/debris",
+                    "loadId": "scold/scrap-metal",
                     "loadingTime": 2.0,
                     "carTypeFilter": "GB*"
                   }
@@ -10920,7 +10934,7 @@
                   {
                     "tag": "c",
                     "export": true,
-                    "loadId": "rr/tall-oil",
+                    "loadId": "scold/gasoline",
                     "loadingTime": 3.0,
                     "carTypeFilter": "T*"
                   }
@@ -10965,7 +10979,7 @@
         "position":[12213.2119,63.0690346,2391.6875],
         "industries": {
           "industry-givaudan": {
-            "name": "Givaudan Flavors",
+            "name": "(TODO)Givaudan Flavors",
             "position":[11141.92,56.50064,2235.70728],
             "usesContract": true,
             "trackSpans": {},
