@@ -115,7 +115,7 @@ Passenger yard to the west is included.
 
 ### South Orange
 
-- (TODO) Yard west of the station
+- (TODO) Yard west of the station @ waterlands park
 
 ### Mountain Station
 
@@ -141,13 +141,18 @@ Passenger yard to the west is included.
 
 ### Harrison
 
+- (TODO) Harrison branch
+- (TODO) Starting interchange with PRR
+
 ### West End
 
 - (TODO) Stub to Boonton branch
 
 ### Hoboken
 
-- (TODO) Interchange from the Erie
+- (TODO) Interchange with Erie
+- (TODO) Teleporting car ferry industry
+- (TODO) Grain and coal
 
 ## Whippany Branch
 

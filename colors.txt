@@ -1,3 +1,14 @@
+hsluv(30 + 40x, 100, 60)
+#927eff [dover]
+#009cca denville, mt tabor, morris plains
+#00a19f [morristown], convent, madison, chatham
+#00a572 cedar knolls, whippany, east hanover, roseland
+#6d9f00 [summit], short hills, millburn, maplewood
+#a98f00 [south orange], mountain, highland ave
+#e37100 [orange], brick church, east orange, grove street
+#ff479b roseville avenue, newark, [harrison]
+#ff04f8 [hoboken]
+
 #1D6996 [dover]
 #38A6A5 denville, mt tabor, morris plains
 #0F8554 [morristown], convent, madison, chatham
