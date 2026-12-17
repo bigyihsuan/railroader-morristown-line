@@ -4528,7 +4528,7 @@
       "Spsax063d": {
         "a": "Npsaxgse0",
         "b": "Npsaxalqu",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsax07kz": {
         "a": "Npsaxg5ld",
@@ -4545,7 +4545,7 @@
       "Spsax0bm4": {
         "a": "Npsax28yl",
         "b": "Npsax7l8y",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 2
       },
       "Spsax0dab": {
@@ -4578,7 +4578,7 @@
       "Spsax0nkm": {
         "a": "Npsax80os",
         "b": "Npsax22oh",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsax0p5r": {
         "a": "Npsaxha6j",
@@ -4617,7 +4617,7 @@
       "Spsax10xx": {
         "a": "Npsaxxrsh",
         "b": "Npsaxi32y",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -4711,7 +4711,7 @@
       "Spsax1kx6": {
         "a": "Npsax1xsz",
         "b": "Npsaxbc85",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 33554432
       },
       "Spsax1l9e": {
@@ -4775,7 +4775,7 @@
       "Spsax1z3y": {
         "a": "Npsaxieut",
         "b": "Npsaxuzjs",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -4808,7 +4808,7 @@
       "Spsax2519": {
         "a": "Npsax2upw",
         "b": "Npsaxvqhi",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsax27le": {
         "a": "Npsaxiq30",
@@ -5394,7 +5394,7 @@
       "Spsax62n9": {
         "a": "Npsaxgtqa",
         "b": "Npsaxvrjw",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -5615,7 +5615,7 @@
       "Spsax7dgv": {
         "a": "Npsaxkf0d",
         "b": "Npsax88ax",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 40108038
       },
       "Spsax7dzc": {
@@ -5632,7 +5632,7 @@
       "Spsax7f29": {
         "a": "Npsaxuzjs",
         "b": "Npsax2woi",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -5755,7 +5755,7 @@
       "Spsax8bnm": {
         "a": "Npsax9msn",
         "b": "Npsaxzc4n",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsax8g9v": {
         "a": "Npsaxdfao",
@@ -5785,7 +5785,7 @@
       "Spsax8k61": {
         "a": "Npsaxalqu",
         "b": "Npsaxi4g5",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsax8kd1": {
         "a": "Npsaxcy7m",
@@ -5815,7 +5815,7 @@
       "Spsax8o41": {
         "a": "Npsax5jja",
         "b": "Npsaxl2l0",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -5851,7 +5851,7 @@
       "Spsax8svi": {
         "a": "Npsax3tfp",
         "b": "Npsaxgse0",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 2
       },
       "Spsax8xl1": {
@@ -5911,7 +5911,7 @@
       "Spsax98yz": {
         "a": "Npsax9msn",
         "b": "Npsaxbc85",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsax99jn": {
         "a": "Npsaxgxfl",
@@ -6074,7 +6074,7 @@
       "Spsaxafj7": {
         "a": "Npsaxgtqa",
         "b": "Npsax2n8g",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -6336,7 +6336,7 @@
       "Spsaxbxi8": {
         "a": "Npsaxrezc",
         "b": "Npsaxwyc7",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 6
       },
       "Spsaxbyqa": {
@@ -6432,7 +6432,7 @@
       "Spsaxciv2": {
         "a": "Npsax7s98",
         "b": "Npsax17am",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxcl52": {
         "a": "Npsaxdgej",
@@ -6460,7 +6460,7 @@
       "Spsaxcogb": {
         "a": "Npsaxvk90",
         "b": "Npsaxxrsh",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -6647,7 +6647,7 @@
       "Spsaxdux1": {
         "a": "Npsaxru9p",
         "b": "Npsaxxr68",
-        "groupId": ""
+        "groupId": "01a Morristown Station"
       },
       "Spsaxdvqe": {
         "a": "Npsaxnxpx",
@@ -6795,7 +6795,7 @@
       "Spsaxekgn": {
         "a": "Npsax2n8g",
         "b": "Npsaxjbm3",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -6847,7 +6847,7 @@
       "Spsaxespm": {
         "a": "Npsaxvqhi",
         "b": "Npsax41q3",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 4
       },
       "Spsaxet67": {
@@ -7178,7 +7178,7 @@
       "Spsaxgxl2": {
         "a": "Npsaxvqhi",
         "b": "Npsaxru9p",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "speedLimit": 25,
         "flags": 2
       },
@@ -7320,7 +7320,7 @@
       "Spsaxi00z": {
         "a": "Npsax0iaf",
         "b": "Npsaxumb6",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 6
       },
       "Spsaxi09a": {
@@ -7339,7 +7339,7 @@
       "Spsaxi28j": {
         "a": "Npsaxxr68",
         "b": "Npsaxe0lu",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 2
       },
       "Spsaxi2es": {
@@ -7377,7 +7377,7 @@
       "Spsaxi5ys": {
         "a": "Npsaxaf3m",
         "b": "Npsax41q3",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxi736": {
         "a": "Npsax65ll",
@@ -7411,13 +7411,13 @@
       "Spsaxicu2": {
         "a": "Npsaxdosc",
         "b": "Npsaxiezs",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 4
       },
       "Spsaxicyn": {
         "a": "Npsax17am",
         "b": "Npsaxzfkb",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxif5v": {
         "a": "Npsaxkdgl",
@@ -7468,7 +7468,7 @@
       "Spsaxivvi": {
         "a": "Npsaxrezc",
         "b": "Npsax7s98",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxj2o8": {
         "a": "Npsax17ow",
@@ -7513,7 +7513,7 @@
       "Spsaxj60q": {
         "a": "Npsaxzqou",
         "b": "Npsaxdosc",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxj6tc": {
         "a": "Npsaxefs2",
@@ -7788,13 +7788,13 @@
       "Spsaxky2j": {
         "a": "Npsax7l8y",
         "b": "Npsaxo2f3",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 33554436
       },
       "Spsaxkzcv": {
         "a": "Npsax6rk6",
         "b": "Npsax7tg3",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 33554434
       },
       "Spsaxl1qp": {
@@ -7882,7 +7882,7 @@
       "Spsaxlddj": {
         "a": "Npsaxe0lu",
         "b": "Npsaxzqou",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxldkc": {
         "a": "Npsaxjlvj",
@@ -7956,7 +7956,7 @@
       "Spsaxlqie": {
         "a": "Npsaxoqik",
         "b": "Npsax22oh",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxlu05": {
         "a": "Npsaxrxmu",
@@ -8088,7 +8088,7 @@
       "Spsaxmklg": {
         "a": "Npsaxb1nq",
         "b": "Npsaxt8n6",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -8206,7 +8206,7 @@
       "Spsaxn7ux": {
         "a": "Npsaxxrsh",
         "b": "Npsaxt8n6",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -8272,7 +8272,7 @@
       "Spsaxnhnj": {
         "a": "Npsaxkf0d",
         "b": "Npsax1xsz",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 33554434
       },
       "Spsaxnkcg": {
@@ -8464,7 +8464,7 @@
       "Spsaxoyu6": {
         "a": "Npsaxp6lu",
         "b": "Npsax2n8g",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -8536,7 +8536,7 @@
       "Spsaxpfcg": {
         "a": "Npsaxi32y",
         "b": "Npsaxgtqa",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -8549,7 +8549,7 @@
       "Spsaxpgzw": {
         "a": "Npsaxzc4n",
         "b": "Npsax2upw",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 2
       },
       "Spsaxpi27": {
@@ -8573,7 +8573,7 @@
       "Spsaxpoll": {
         "a": "Npsaxurhw",
         "b": "Npsax80os",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 33554436
       },
       "Spsaxpp58": {
@@ -8595,7 +8595,7 @@
       "Spsaxpw4u": {
         "a": "Npsaxalqu",
         "b": "Npsaxzqou",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "speedLimit": 25
       },
       "Spsaxpzhr": {
@@ -8686,13 +8686,13 @@
       "Spsaxqjn0": {
         "a": "Npsaxaf3m",
         "b": "Npsax7s98",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "speedLimit": 25
       },
       "Spsaxqju3": {
         "a": "Npsax6rk6",
         "b": "Npsax28yl",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 40108038
       },
       "Spsaxqjzw": {
@@ -8829,7 +8829,7 @@
       "Spsaxr9xr": {
         "a": "Npsax0iaf",
         "b": "Npsax3tfp",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxrdfa": {
         "a": "Npsaxem52",
@@ -8930,7 +8930,7 @@
       "Spsaxrsn2": {
         "a": "Npsax1x4k",
         "b": "Npsaxvrjw",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -9043,7 +9043,7 @@
       "Spsaxshcy": {
         "a": "Npsax88ax",
         "b": "Npsaxurhw",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 2
       },
       "Spsaxskt3": {
@@ -9228,7 +9228,7 @@
       "Spsaxtw9g": {
         "a": "Npsax73xn",
         "b": "Npsaxwyc7",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "speedLimit": 25
       },
       "Spsaxtx2y": {
@@ -9246,7 +9246,7 @@
       "Spsaxty2o": {
         "a": "Npsaxjrdw",
         "b": "Npsaxru9p",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxtyoa": {
         "a": "Npsaxha6j",
@@ -9464,7 +9464,7 @@
       "Spsaxv5tm": {
         "a": "Npsax7tg3",
         "b": "Npsaxiezs",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "flags": 33554432
       },
       "Spsaxv6u6": {
@@ -9596,7 +9596,7 @@
       "Spsaxw3si": {
         "a": "Npsaxjbm3",
         "b": "Npsax2woi",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -9759,7 +9759,7 @@
       "Spsaxwzbz": {
         "a": "Npsaxi4g5",
         "b": "Npsaxvk90",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15
       },
       "Spsaxwzdk": {
@@ -9822,7 +9822,7 @@
       "Spsaxx51m": {
         "a": "Npsax73xn",
         "b": "Npsaxumb6",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxx6gq": {
         "a": "Npsax8a04",
@@ -9892,7 +9892,7 @@
       "Spsaxxq0z": {
         "a": "Npsaxi4g5",
         "b": "Npsaxdosc",
-        "groupId": "01 Dover-Morristown",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15
       },
       "Spsaxxqsf": {
@@ -10030,7 +10030,7 @@
       "Spsaxydqt": {
         "a": "Npsax3m0j",
         "b": "Npsaxp6lu",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -10199,7 +10199,7 @@
       "Spsaxzigy": {
         "a": "Npsaxo2f3",
         "b": "Npsaxhjea",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxzjvs": {
         "a": "Npsax4o0w",
@@ -10238,7 +10238,7 @@
       "Spsaxzt8j": {
         "a": "Npsaxl2l0",
         "b": "Npsaxi32y",
-        "groupId": "",
+        "groupId": "01a Morristown Station",
         "speedLimit": 15,
         "flags": 16
       },
@@ -10257,7 +10257,7 @@
       "Spsaxztwy": {
         "a": "Npsaxzfkb",
         "b": "Npsaxjrdw",
-        "groupId": "01 Dover-Morristown"
+        "groupId": "01a Morristown Station"
       },
       "Spsaxzujj": {
         "a": "Npsax6nss",
@@ -12665,10 +12665,10 @@
     },
     "curvemask": {
       "kind": "CurveMask",
-      "positionA":[1.14903069,-0.0110321045,-22.51709],
+      "positionA":[11.2260809,-0.0110321045,7.0415144],
       "rotationA":[0.0,0.0,0.0],
-      "sizeA": 1.0,
-      "positionB":[1.88396215,-0.212913513,54.824398],
+      "sizeA": 2.0,
+      "positionB":[4.503679,-0.212913513,60.13789],
       "rotationB":[0.0,180.0,0.0],
       "sizeB": 0.5,
       "radiusNoise": 0.0,
