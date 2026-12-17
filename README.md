@@ -50,6 +50,7 @@ This is a map mod modeling the DL&W's main line (present-day NJT Morristown line
 ### Recommendations
 
 - [Boonton Coaches](https://www.nexusmods.com/railroader/mods/2147) + dependencies
+- [Car Storage (MOW)](https://www.nexusmods.com/railroader/mods/2643)
 
 ## Time Period and Historicity
 
