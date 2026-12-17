@@ -172,10 +172,10 @@ A turntable is included for turning locomotives.
 ### Whippany
 
 - Channel Lumber
-- Eden Paper Mill: One of United Paperboard's pair of Whippany mills.
+- Eden Paper Mill: One of United Paperboard's pair of Whippany mills. 45T paperboard daily at T5.
 - Hanover Brick Company: A (presently defunct) brick manufacturer in Bee Meadows.
-- McEwan Bros. Paperboard: The McEwan Bros' paperboard mill off Jefferson Road (present-day Veterans Park).
-- Melville Paperboard and Paper: One of United Paperboard's pair of Whippany mills.
+- McEwan Bros. Paperboard: The McEwan Bros' paperboard mill off Jefferson Road (present-day Veterans Park). 100T paperboard daily at T5.
+- Melville Paperboard and Paper: One of United Paperboard's pair of Whippany mills. 45T paperboard daily at T5.
 - Suburban Heating Oil: a representation of Suburban Propane.
 - Troy Hills Team Tracks: a representation of M&E's Troy Hills Bulk Transload Facility. Handles both bulk commodities and fluids.
 
