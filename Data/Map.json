@@ -409,8 +409,8 @@
         "rotation":[0.6409,160.334,-0.1202]
       },
       "Npsax2tjt": {
-        "position":[-7695.938,178.748,9945.903],
-        "rotation":[-0.2474,329.5434,0.0]
+        "position":[-7713.268,178.748,9969.728],
+        "rotation":[-0.103,326.241,0.0]
       },
       "Npsax2upw": {
         "position":[-107.366,100.562,333.793],
@@ -654,7 +654,7 @@
         "rotation":[0.0,85.6562,0.0]
       },
       "Npsax4ecg": {
-        "position":[-7947.363,186.81,10997.8652],
+        "position":[-7947.577,186.81,10997.9951],
         "rotation":[-0.2296,339.2022,0.0]
       },
       "Npsax4hm3": {
@@ -685,12 +685,16 @@
         "position":[11255.3428,60.075,2431.526],
         "rotation":[-0.4431,273.0396,0.0]
       },
+      "Npsax4o9q": {
+        "position":[-7508.628,177.988,9719.792],
+        "rotation":[0.2968,132.9047,0.0]
+      },
       "Npsax4pzp": {
         "position":[10369.7217,110.232,-9117.009],
         "rotation":[-0.6151,300.0105,0.0]
       },
       "Npsax4qo5": {
-        "position":[-7803.977,179.179,10168.8672],
+        "position":[-7803.7,179.179,10168.8242],
         "rotation":[0.0003,351.0058,0.0]
       },
       "Npsax4qqx": {
@@ -751,8 +755,8 @@
         "rotation":[-0.398,17.8955,0.0]
       },
       "Npsax54lv": {
-        "position":[-7816.907,180.263,10308.9873],
-        "rotation":[0.0,350.9893,0.0]
+        "position":[-7818.872,180.295,10318.6846],
+        "rotation":[-0.4426,350.989,0.0]
       },
       "Npsax55cd": {
         "position":[4555.358,85.131,-3666.401],
@@ -859,6 +863,10 @@
       "Npsax5xbv": {
         "position":[894.065,91.45,597.246],
         "rotation":[0.7446,240.1694,0.0575]
+      },
+      "Npsax5xhz": {
+        "position":[-7502.425,178.034,9719.865],
+        "rotation":[0.4639,132.6463,0.0004]
       },
       "Npsax5xyk": {
         "position":[-6368.864,171.224,9644.199],
@@ -1005,6 +1013,11 @@
       "Npsax72m6": {
         "position":[-1994.313,159.619,9520.578],
         "rotation":[-0.0851,241.7216,-0.1125]
+      },
+      "Npsax72rc": {
+        "position":[-7505.724,178.071,9722.918],
+        "rotation":[0.6403,132.9045,0.0035],
+        "flipSwitchStand": true
       },
       "Npsax73ny": {
         "position":[10358.7061,110.342,-9115.573],
@@ -1241,7 +1254,7 @@
         "flipSwitchStand": true
       },
       "Npsax8wtz": {
-        "position":[-7850.547,181.874,10462.3936],
+        "position":[-7850.654,181.874,10462.376],
         "rotation":[0.5251,170.9919,0.0]
       },
       "Npsax8wzy": {
@@ -1265,8 +1278,8 @@
         "rotation":[0.0,340.61,0.0]
       },
       "Npsax93de": {
-        "position":[-7537.382,178.405,9753.213],
-        "rotation":[0.0,315.311,0.0]
+        "position":[-7537.093,178.405,9753.499],
+        "rotation":[0.0,315.314,0.0]
       },
       "Npsax958a": {
         "position":[-19.741,93.24,303.852],
@@ -1305,9 +1318,13 @@
         "position":[4917.277,80.955,-4298.854],
         "rotation":[-0.321,328.1519,0.0102]
       },
+      "Npsax9gqx": {
+        "position":[-7534.059,178.431,9756.5],
+        "rotation":[0.1123,135.314,0.0]
+      },
       "Npsax9hg9": {
-        "position":[-7702.085,178.649,9940.865],
-        "rotation":[-0.4082,324.6675,-0.002]
+        "position":[-7720.363,178.649,9964.985],
+        "rotation":[-0.4082,326.241,-0.002]
       },
       "Npsax9ils": {
         "position":[4336.445,77.964,3809.823],
@@ -1325,6 +1342,10 @@
         "position":[-39.345,102.157,181.406],
         "rotation":[0.5269,335.9381,0.0033]
       },
+      "Npsax9n48": {
+        "position":[-7472.788,177.77,9688.568],
+        "rotation":[0.2819,128.9745,-0.0155]
+      },
       "Npsax9p78": {
         "position":[5934.339,64.579,2760.495],
         "rotation":[0.4638,101.5407,0.0]
@@ -1338,7 +1359,7 @@
         "rotation":[-0.177,335.7625,0.0]
       },
       "Npsax9r4e": {
-        "position":[-7810.527,180.263,10295.2451],
+        "position":[-7811.722,180.263,10302.7832],
         "rotation":[0.0,350.9893,0.0]
       },
       "Npsax9sqn": {
@@ -1436,7 +1457,7 @@
         "rotation":[0.0669,265.91,0.0]
       },
       "Npsaxakh5": {
-        "position":[-7909.101,185.091,10832.5859],
+        "position":[-7909.254,185.091,10832.5615],
         "rotation":[-0.4998,351.0058,0.0]
       },
       "Npsaxalqu": {
@@ -1715,8 +1736,8 @@
         "rotation":[0.0,304.2789,0.0]
       },
       "Npsaxclaq": {
-        "position":[-7585.771,178.405,9802.13],
-        "rotation":[0.0,315.311,0.0]
+        "position":[-7585.479,178.405,9802.419],
+        "rotation":[0.0,315.314,0.0]
       },
       "Npsaxcnoo": {
         "position":[3996.69,94.045,-3067.929],
@@ -1761,6 +1782,11 @@
       "Npsaxct7b": {
         "position":[9912.383,111.771,-8950.875],
         "rotation":[0.1118,286.6002,0.0002],
+        "flipSwitchStand": true
+      },
+      "Npsaxcvcn": {
+        "position":[-7596.134,178.525,9821.38],
+        "rotation":[-0.1584,324.9265,-0.0153],
         "flipSwitchStand": true
       },
       "Npsaxcxlf": {
@@ -1857,10 +1883,6 @@
         "position":[2275.443,116.575,-1669.73],
         "rotation":[0.0,320.99,0.0]
       },
-      "Npsaxdqkd": {
-        "position":[-7636.219,178.464,9853.92],
-        "rotation":[0.0899,136.9556,-0.0104]
-      },
       "Npsaxdqs3": {
         "position":[7725.581,55.073,2619.349],
         "rotation":[0.1561,273.0417,0.0]
@@ -1902,7 +1924,7 @@
         "rotation":[-0.1079,308.7601,-0.1341]
       },
       "Npsaxe2hy": {
-        "position":[-7842.001,181.347,10408.7344],
+        "position":[-7842.054,181.347,10408.7266],
         "rotation":[-0.6258,350.9899,0.0],
         "flipSwitchStand": true
       },
@@ -2006,11 +2028,6 @@
         "position":[37379.0156,1.999,-6879.76],
         "rotation":[0.2557,89.2721,0.0]
       },
-      "Npsaxevy1": {
-        "position":[-7659.056,178.467,9882.839],
-        "rotation":[0.0813,330.3326,-0.0062],
-        "flipSwitchStand": true
-      },
       "Npsaxexoc": {
         "position":[8471.365,99.282,-8708.963],
         "rotation":[-0.6264,89.6936,0.0]
@@ -2060,7 +2077,7 @@
         "rotation":[0.4857,54.2616,0.0]
       },
       "Npsaxf8hw": {
-        "position":[-7856.257,182.119,10498.7266],
+        "position":[-7856.436,182.119,10498.6982],
         "rotation":[-0.5038,351.0058,0.0]
       },
       "Npsaxf9eo": {
@@ -2119,10 +2136,6 @@
         "position":[10356.3643,110.348,-9119.629],
         "rotation":[0.5957,120.0103,0.0722]
       },
-      "Npsaxfoka": {
-        "position":[-7594.864,178.405,9805.831],
-        "rotation":[-0.0113,315.2549,0.0016]
-      },
       "Npsaxfp0x": {
         "position":[-6371.012,171.224,9630.222],
         "rotation":[0.0,250.61,0.0]
@@ -2169,8 +2182,8 @@
         "rotation":[-0.8822,242.8438,-0.1273]
       },
       "Npsaxfxfd": {
-        "position":[-7698.64,178.701,9943.04],
-        "rotation":[0.0,324.67,0.0001]
+        "position":[-7716.815,178.701,9967.356],
+        "rotation":[-0.108,326.241,0.0001]
       },
       "Npsaxfxhr": {
         "position":[7752.507,73.872,-7328.876],
@@ -2235,10 +2248,6 @@
       "Npsaxg96u": {
         "position":[7843.488,58.64,2176.851],
         "rotation":[0.5222,333.5903,0.0]
-      },
-      "Npsaxg9n1": {
-        "position":[-7677.871,178.501,9901.075],
-        "rotation":[0.1365,140.6167,-0.0101]
       },
       "Npsaxgajv": {
         "position":[-4272.196,168.901,9191.465],
@@ -2470,11 +2479,6 @@
       "Npsaxhku3": {
         "position":[-788.425,160.725,9661.318],
         "rotation":[0.0021,90.621,0.0001]
-      },
-      "Npsaxho2f": {
-        "position":[-7671.569,178.53,9904.454],
-        "rotation":[0.2912,149.6223,0.003],
-        "flipSwitchStand": true
       },
       "Npsaxhsgd": {
         "position":[7581.207,54.652,2524.999],
@@ -2760,8 +2764,8 @@
         "rotation":[0.0782,278.1918,0.0068]
       },
       "Npsaxk8oz": {
-        "position":[-7794.952,179.18,10170.5342],
-        "rotation":[0.0,350.9893,0.0]
+        "position":[-7795.368,179.18,10170.4678],
+        "rotation":[-0.4426,350.989,0.0]
       },
       "Npsaxk9v4": {
         "position":[-7832.517,180.848,10365.4658],
@@ -2851,6 +2855,10 @@
         "position":[7877.73,74.85,-6537.595],
         "rotation":[0.0177,329.2431,0.0193]
       },
+      "Npsaxkrtf": {
+        "position":[-7470.104,177.751,9691.886],
+        "rotation":[0.4639,128.9745,-0.0251]
+      },
       "Npsaxkt0r": {
         "position":[-74.056,100.035,280.051],
         "rotation":[-0.8618,322.7003,-0.3808]
@@ -2868,7 +2876,7 @@
         "rotation":[0.6686,195.7167,0.0]
       },
       "Npsaxkybm": {
-        "position":[-7790.853,179.18,10171.18],
+        "position":[-7791.153,179.18,10171.1318],
         "rotation":[0.0,350.9893,0.0]
       },
       "Npsaxkym8": {
@@ -2910,10 +2918,6 @@
       "Npsaxlb96": {
         "position":[7267.628,80.282,-8683.865],
         "rotation":[0.5731,321.7356,0.3456]
-      },
-      "Npsaxlboo": {
-        "position":[-7755.758,178.971,10052.09],
-        "rotation":[-0.1531,335.7855,-0.0056]
       },
       "Npsaxlcho": {
         "position":[13058.4912,72.974,2586.686],
@@ -3191,8 +3195,12 @@
         "rotation":[0.0,36.2379,0.0]
       },
       "Npsaxnuwk": {
-        "position":[-7824.763,180.42,10328.5869],
+        "position":[-7826.326,180.533,10338.4424],
         "rotation":[0.6499,170.9893,0.0]
+      },
+      "Npsaxnwub": {
+        "position":[-7505.316,177.97,9716.727],
+        "rotation":[0.2559,132.6462,-0.0011]
       },
       "Npsaxnxpx": {
         "position":[-3785.216,168.962,9324.542],
@@ -3300,6 +3308,10 @@
       "Npsaxoj0i": {
         "position":[2286.094,79.693,2436.309],
         "rotation":[-0.2012,220.3766,-0.0237]
+      },
+      "Npsaxol3e": {
+        "position":[-7630.204,178.701,9860.276],
+        "rotation":[0.0,316.549,0.0]
       },
       "Npsaxomgy": {
         "position":[7410.476,74.409,-7835.133],
@@ -3730,8 +3742,8 @@
         "rotation":[0.0558,300.5921,0.0032]
       },
       "Npsaxsbct": {
-        "position":[-7723.528,178.792,9963.36],
-        "rotation":[0.1555,146.7259,0.0001]
+        "position":[-7723.911,178.792,9962.614],
+        "rotation":[0.1555,146.2409,0.0001]
       },
       "Npsaxsbmu": {
         "position":[5340.771,60.762,2908.992],
@@ -4170,8 +4182,8 @@
         "rotation":[0.0,81.86,0.0]
       },
       "Npsaxvmbk": {
-        "position":[-7646.402,178.489,9864.927],
-        "rotation":[-0.1019,317.5472,0.0114],
+        "position":[-7636.399,178.47,9854.407],
+        "rotation":[-0.0923,316.5489,0.0107],
         "flipSwitchStand": true
       },
       "Npsaxvmbx": {
@@ -4345,6 +4357,10 @@
         "position":[-5727.383,168.228,9679.84],
         "rotation":[-0.1596,318.041,0.0]
       },
+      "Npsaxx9jr": {
+        "position":[-7582.446,178.524,9805.42],
+        "rotation":[0.0145,135.314,0.0]
+      },
       "Npsaxxbw9": {
         "position":[18011.873,48.365,-5610.711],
         "rotation":[0.1184,210.9458,0.0]
@@ -4385,6 +4401,10 @@
       "Npsaxxh6h": {
         "position":[3132.858,108.181,-2401.865],
         "rotation":[0.7432,123.6742,0.0]
+      },
+      "Npsaxxhh8": {
+        "position":[-7627.106,178.726,9863.211],
+        "rotation":[-0.2474,316.549,0.0]
       },
       "Npsaxxk74": {
         "position":[-14.493,93.24,274.461],
@@ -4501,10 +4521,6 @@
         "position":[-6193.446,170.94,9699.398],
         "rotation":[0.1941,251.2334,-0.0147]
       },
-      "Npsaxydpe": {
-        "position":[-7591.954,178.406,9808.372],
-        "rotation":[0.0097,135.245,-0.0016]
-      },
       "Npsaxydto": {
         "position":[-6183.75,171.048,9707.15],
         "rotation":[0.1655,81.86,0.0]
@@ -4611,7 +4627,7 @@
         "rotation":[0.5565,335.9548,0.0001]
       },
       "Npsaxzcvb": {
-        "position":[-7358.394,176.628,9624.928],
+        "position":[-7358.283,176.628,9624.761],
         "rotation":[0.0,292.5164,0.0]
       },
       "Npsaxzdw3": {
@@ -4651,8 +4667,8 @@
         "rotation":[0.641,160.3319,-0.1202]
       },
       "Npsaxzl0w": {
-        "position":[-7675.937,178.534,9906.1],
-        "rotation":[0.1122,140.729,0.0091]
+        "position":[-7633.302,178.534,9857.342],
+        "rotation":[0.0498,136.5489,0.0091]
       },
       "Npsaxzl1p": {
         "position":[5743.834,66.719,2812.91],
@@ -4752,6 +4768,11 @@
         "groupId": "00a Dover Yard",
         "speedLimit": 25,
         "flags": 16
+      },
+      "Spsax058w": {
+        "a": "Npsax06n9",
+        "b": "Npsax00pa",
+        "groupId": "00 West of Dover"
       },
       "Spsax063d": {
         "a": "Npsaxgse0",
@@ -4949,12 +4970,6 @@
         "speedLimit": 25,
         "flags": 16
       },
-      "Spsax1loq": {
-        "a": "Npsaxlboo",
-        "b": "Npsaxkybm",
-        "groupId": "00 West of Dover",
-        "speedLimit": 25
-      },
       "Spsax1lpa": {
         "a": "Npsaxliqk",
         "b": "Npsax16yd",
@@ -5057,6 +5072,11 @@
         "speedLimit": 15,
         "flags": 16
       },
+      "Spsax2978": {
+        "a": "Npsax72rc",
+        "b": "Npsax5xhz",
+        "groupId": "00 West of Dover"
+      },
       "Spsax2a7p": {
         "a": "Npsax1w3w",
         "b": "Npsaxywpm",
@@ -5082,12 +5102,6 @@
       "Spsax2f9p": {
         "a": "Npsax04lw",
         "b": "Npsaxk9v4",
-        "groupId": "00 West of Dover",
-        "speedLimit": 25
-      },
-      "Spsax2g4r": {
-        "a": "Npsaxevy1",
-        "b": "Npsaxzl0w",
         "groupId": "00 West of Dover",
         "speedLimit": 25
       },
@@ -5410,6 +5424,12 @@
         "b": "Npsax3a4l",
         "groupId": ""
       },
+      "Spsax4db2": {
+        "a": "Npsaxzl0w",
+        "b": "Npsaxx9jr",
+        "groupId": "00 West of Dover",
+        "speedLimit": 25
+      },
       "Spsax4fet": {
         "a": "Npsaxyffj",
         "b": "Npsaxyjyy",
@@ -5615,6 +5635,11 @@
         "b": "Npsaxzova",
         "groupId": "80 Whippany Branch",
         "speedLimit": 25
+      },
+      "Spsax5nwz": {
+        "a": "Npsax93de",
+        "b": "Npsax72rc",
+        "groupId": "00 West of Dover"
       },
       "Spsax5o4l": {
         "a": "Npsaxvh96",
@@ -5952,12 +5977,6 @@
         "b": "Npsaxqbmt",
         "groupId": ""
       },
-      "Spsax7iz0": {
-        "a": "Npsaxho2f",
-        "b": "Npsax2tjt",
-        "groupId": "00 West of Dover",
-        "speedLimit": 25
-      },
       "Spsax7kuh": {
         "a": "Npsaxgy0h",
         "b": "Npsax7mce",
@@ -6007,6 +6026,11 @@
         "groupId": "80 Whippany Branch",
         "speedLimit": 35
       },
+      "Spsax7xw0": {
+        "a": "Npsaxvmbk",
+        "b": "Npsaxclaq",
+        "groupId": "00 West of Dover"
+      },
       "Spsax7y1v": {
         "a": "Npsaxpvnc",
         "b": "Npsaxrcp7",
@@ -6055,6 +6079,12 @@
         "b": "Npsaxpy7u",
         "groupId": "02 Morristown-Summit",
         "flags": 2
+      },
+      "Spsax8b68": {
+        "a": "Npsaxcvcn",
+        "b": "Npsaxxhh8",
+        "groupId": "00 West of Dover",
+        "speedLimit": 25
       },
       "Spsax8bfd": {
         "a": "Npsax22dq",
@@ -6147,6 +6177,13 @@
         "groupId": "",
         "flags": 16
       },
+      "Spsax8qxt": {
+        "a": "Npsaxx9jr",
+        "b": "Npsax9gqx",
+        "groupId": "00 West of Dover",
+        "speedLimit": 25,
+        "flags": 2
+      },
       "Spsax8rkm": {
         "a": "Npsaxu4dq",
         "b": "Npsaxnmll",
@@ -6188,6 +6225,12 @@
         "a": "Npsaxf4i1",
         "b": "Npsaxnyhp",
         "groupId": "02a Summit Station"
+      },
+      "Spsax9337": {
+        "a": "Npsax9gqx",
+        "b": "Npsax72rc",
+        "groupId": "00 West of Dover",
+        "speedLimit": 25
       },
       "Spsax93mm": {
         "a": "Npsaxt960",
@@ -6254,12 +6297,6 @@
         "b": "Npsax36r6",
         "groupId": "01 Dover-Morristown"
       },
-      "Spsax9fn5": {
-        "a": "Npsaxvmbk",
-        "b": "Npsaxevy1",
-        "groupId": "00 West of Dover",
-        "speedLimit": 25
-      },
       "Spsax9fyq": {
         "a": "Npsaxjpkv",
         "b": "Npsaxe1bd",
@@ -6300,11 +6337,6 @@
         "speedLimit": 15,
         "flags": 16
       },
-      "Spsax9s7v": {
-        "a": "Npsax06n9",
-        "b": "Npsaxfoka",
-        "groupId": "00 West of Dover"
-      },
       "Spsax9tb9": {
         "a": "Npsaxodlm",
         "b": "Npsaxo9kv",
@@ -6337,6 +6369,11 @@
         "b": "Npsaxwbii",
         "groupId": "80 Whippany Branch",
         "speedLimit": 25
+      },
+      "Spsaxa1ct": {
+        "a": "Npsax5xhz",
+        "b": "Npsaxkrtf",
+        "groupId": "00 West of Dover"
       },
       "Spsaxa21n": {
         "a": "Npsaxzh1u",
@@ -6409,12 +6446,6 @@
         "b": "Npsaxzh1u",
         "groupId": "01 Dover-Morristown",
         "flags": 4
-      },
-      "Spsaxahh5": {
-        "a": "Npsax2tjt",
-        "b": "Npsaxlboo",
-        "groupId": "00 West of Dover",
-        "speedLimit": 25
       },
       "Spsaxahms": {
         "a": "Npsaxpmcz",
@@ -6562,11 +6593,6 @@
         "b": "Npsax0xta",
         "groupId": "02 Morristown-Summit"
       },
-      "Spsaxb7y3": {
-        "a": "Npsaxvmbk",
-        "b": "Npsaxdqkd",
-        "groupId": "00 West of Dover"
-      },
       "Spsaxba0g": {
         "a": "Npsaxmoc4",
         "b": "Npsaxpk01",
@@ -6593,17 +6619,18 @@
         "speedLimit": 25,
         "flags": 16
       },
+      "Spsaxbgv4": {
+        "a": "Npsax5xhz",
+        "b": "Npsax9n48",
+        "groupId": "00 West of Dover",
+        "speedLimit": 25
+      },
       "Spsaxbk8z": {
         "a": "Npsax34iq",
         "b": "Npsax72h7",
         "groupId": "80 Whippany Branch",
         "speedLimit": 25,
         "flags": 16
-      },
-      "Spsaxbknf": {
-        "a": "Npsaxdqkd",
-        "b": "Npsaxydpe",
-        "groupId": "00 West of Dover"
       },
       "Spsaxbl2y": {
         "a": "Npsaxno7h",
@@ -6827,6 +6854,11 @@
         "b": "Npsaxiiqs",
         "groupId": "02 Morristown-Summit"
       },
+      "Spsaxcpth": {
+        "a": "Npsax9n48",
+        "b": "Npsaxj46e",
+        "groupId": "00 West of Dover"
+      },
       "Spsaxcqay": {
         "a": "Npsaxh0xq",
         "b": "Npsax381m",
@@ -6888,6 +6920,12 @@
         "a": "Npsaxgx4q",
         "b": "Npsaxaztj",
         "groupId": "80 Whippany Branch",
+        "speedLimit": 25
+      },
+      "Spsaxd3yr": {
+        "a": "Npsaxcvcn",
+        "b": "Npsaxol3e",
+        "groupId": "00 West of Dover",
         "speedLimit": 25
       },
       "Spsaxd42d": {
@@ -6979,6 +7017,12 @@
         "a": "Npsaxe96o",
         "b": "Npsaxufuw",
         "groupId": "02 Morristown-Summit"
+      },
+      "Spsaxdjwx": {
+        "a": "Npsaxkybm",
+        "b": "Npsax2tjt",
+        "groupId": "00 West of Dover",
+        "speedLimit": 25
       },
       "Spsaxdlhj": {
         "a": "Npsaxt45p",
@@ -7792,12 +7836,6 @@
         "b": "Npsax2iat",
         "groupId": ""
       },
-      "Spsaxia5d": {
-        "a": "Npsaxevy1",
-        "b": "Npsaxho2f",
-        "groupId": "00 West of Dover",
-        "speedLimit": 25
-      },
       "Spsaxic30": {
         "a": "Npsaxqleg",
         "b": "Npsax3ite",
@@ -8355,11 +8393,6 @@
         "speedLimit": 25,
         "flags": 16
       },
-      "Spsaxlhxy": {
-        "a": "Npsaxu3az",
-        "b": "Npsaxj46e",
-        "groupId": "00 West of Dover"
-      },
       "Spsaxlihx": {
         "a": "Npsaxknly",
         "b": "Npsax0ad3",
@@ -8641,11 +8674,6 @@
         "b": "Npsaxoh01",
         "groupId": ""
       },
-      "Spsaxmz8s": {
-        "a": "Npsaxsbct",
-        "b": "Npsaxg9n1",
-        "groupId": "00 West of Dover"
-      },
       "Spsaxmzi5": {
         "a": "Npsaxkflr",
         "b": "Npsaxqfa2",
@@ -8719,6 +8747,12 @@
         "groupId": "00a Dover Yard",
         "speedLimit": 25,
         "flags": 16
+      },
+      "Spsaxnbdh": {
+        "a": "Npsaxx9jr",
+        "b": "Npsaxcvcn",
+        "groupId": "00 West of Dover",
+        "speedLimit": 25
       },
       "Spsaxncdv": {
         "a": "Npsaxsmru",
@@ -8822,6 +8856,12 @@
         "speedLimit": 25,
         "flags": 16
       },
+      "Spsaxnq2t": {
+        "a": "Npsax2tjt",
+        "b": "Npsaxxhh8",
+        "groupId": "00 West of Dover",
+        "speedLimit": 25
+      },
       "Spsaxnqe1": {
         "a": "Npsaxiiqs",
         "b": "Npsaxn34g",
@@ -8896,6 +8936,11 @@
         "groupId": "80 Whippany Branch",
         "speedLimit": 35
       },
+      "Spsaxo6qc": {
+        "a": "Npsaxu3az",
+        "b": "Npsax4o9q",
+        "groupId": "00 West of Dover"
+      },
       "Spsaxobem": {
         "a": "Npsaxn73p",
         "b": "Npsaxf642",
@@ -8913,12 +8958,6 @@
         "a": "Npsaxkms2",
         "b": "Npsaxd6wy",
         "groupId": "01a Morristown Station",
-        "speedLimit": 25
-      },
-      "Spsaxoobk": {
-        "a": "Npsaxdqkd",
-        "b": "Npsaxfoka",
-        "groupId": "00 West of Dover",
         "speedLimit": 25
       },
       "Spsaxoq0h": {
@@ -9045,11 +9084,6 @@
         "b": "Npsaxnacx",
         "groupId": "",
         "flags": 16
-      },
-      "Spsaxpe8n": {
-        "a": "Npsaxfoka",
-        "b": "Npsax00pa",
-        "groupId": "00 West of Dover"
       },
       "Spsaxpewe": {
         "a": "Npsaxiq30",
@@ -9194,11 +9228,6 @@
         "a": "Npsax4x6x",
         "b": "Npsaxd9y7",
         "groupId": "01 Dover-Morristown"
-      },
-      "Spsaxqewx": {
-        "a": "Npsaxg9n1",
-        "b": "Npsaxvmbk",
-        "groupId": "00 West of Dover"
       },
       "Spsaxqfk9": {
         "a": "Npsax35x2",
@@ -9632,6 +9661,11 @@
         "groupId": "80 Whippany Branch",
         "speedLimit": 25
       },
+      "Spsaxsp5y": {
+        "a": "Npsaxkrtf",
+        "b": "Npsaxzcvb",
+        "groupId": "00 West of Dover"
+      },
       "Spsaxspdt": {
         "a": "Npsaxoprx",
         "b": "Npsaxurda",
@@ -9845,16 +9879,16 @@
         "groupId": "01a Morristown Station",
         "speedLimit": 25
       },
-      "Spsaxtyss": {
-        "a": "Npsax93de",
-        "b": "Npsaxzcvb",
-        "groupId": "00 West of Dover"
-      },
       "Spsaxtz7u": {
         "a": "Npsaxcp3r",
         "b": "Npsax4rgy",
         "groupId": "80 Whippany Branch",
         "speedLimit": 35
+      },
+      "Spsaxtzob": {
+        "a": "Npsaxnwub",
+        "b": "Npsax9n48",
+        "groupId": "00 West of Dover"
       },
       "Spsaxu029": {
         "a": "Npsaxym8w",
@@ -10061,12 +10095,6 @@
         "b": "Npsax2zfp",
         "groupId": "80 Whippany Branch",
         "speedLimit": 35
-      },
-      "Spsaxv0zt": {
-        "a": "Npsaxfxfd",
-        "b": "Npsaxho2f",
-        "groupId": "00 West of Dover",
-        "speedLimit": 25
       },
       "Spsaxv2pj": {
         "a": "Npsaxegna",
@@ -10459,6 +10487,11 @@
         "groupId": "02 Morristown-Summit",
         "flags": 2
       },
+      "Spsaxx3sk": {
+        "a": "Npsaxsbct",
+        "b": "Npsaxvmbk",
+        "groupId": "00 West of Dover"
+      },
       "Spsaxx3um": {
         "a": "Npsax3g6i",
         "b": "Npsaxuc54",
@@ -10731,11 +10764,6 @@
         "speedLimit": 15,
         "flags": 16
       },
-      "Spsaxyhku": {
-        "a": "Npsaxydpe",
-        "b": "Npsaxclaq",
-        "groupId": "00 West of Dover"
-      },
       "Spsaxyhlo": {
         "a": "Npsax55ff",
         "b": "Npsaxgbux",
@@ -10799,6 +10827,11 @@
         "a": "Npsaxubgj",
         "b": "Npsax76m9",
         "groupId": "02a Summit Station"
+      },
+      "Spsaxyxdb": {
+        "a": "Npsax4o9q",
+        "b": "Npsaxnwub",
+        "groupId": "00 West of Dover"
       },
       "Spsaxz0hm": {
         "a": "Npsaxxwel",
@@ -10868,6 +10901,12 @@
         "b": "Npsaxorm9",
         "groupId": "",
         "flags": 16
+      },
+      "Spsaxzdly": {
+        "a": "Npsaxfxfd",
+        "b": "Npsaxol3e",
+        "groupId": "00 West of Dover",
+        "speedLimit": 25
       },
       "Spsaxzeua": {
         "a": "Npsaxoj0i",
@@ -11214,16 +11253,16 @@
             "usesContract": false,
             "trackSpans": {
               "span1": [
-                "Spsax36ig|a|2.497782",
-                "Spsax0msr|a|1.776993"
+                "Spsax0msr|a|1.776993",
+                "Spsax4db2|b|36.72555"
               ],
               "span2": [
-                "Spsaxv0zt|b|19.66327",
-                "Spsaxp27e|b|2.219574"
+                "Spsaxp27e|b|2.219574",
+                "Spsaxzdly|b|1.320816"
               ],
               "span3": [
-                "Spsaxahh5|a|6.94942",
-                "Spsaxmmgf|b|2.595528"
+                "Spsaxmmgf|b|2.595528",
+                "Spsaxnq2t|b|1.796326"
               ]
             },
             "components": {
